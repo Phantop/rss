@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GameBanana - The Legend of Zelda: Breath of the Wild (WiiU)</title>
+    <description>GameBanana - The Legend of Zelda: Breath of the Wild (WiiU)</description>
+    <link>https://gamebanana.com/games/5866</link>
+    <atom:link rel="alternate" type="text/html" href="https://gamebanana.com/games/5866"/>
+    <atom:link rel="self" type="application/atom+xml" href="http://"/>
+    <image>
+      <url>https://images.gamebanana.com/static/img/favicon/favicon.ico</url>
+      <title>GameBanana - The Legend of Zelda: Breath of the Wild (WiiU)</title>
+      <link>https://gamebanana.com/games/5866</link>
+    </image>
+    <item>
+      <title>Rune Wheel (TotK Style)</title>
+      <author>K4t</author>
+      <link>https://gamebanana.com/mods/767942</link>
+      <comments>https://gamebanana.com/mods/767942#PostsListModule</comments>
+      <guid isPermaLink="false">2d4eaf3a855f203c0e70c396d1fdb0e2a1dc6a8f</guid>
+      <pubDate>Fri, 01 Jan 2027 22:49:07 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b371fafd1022.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b3738fe2cba0.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; TotK-Style Pointer, Equipped Rune Marker &amp; Smooth &lt;br&gt;&lt;p&gt;&lt;strong&gt;Rune Wheel (TotK Style) v1.1.0&lt;/strong&gt; brings a major visual and fluidity overhaul to make the radial wheel look and feel much closer to &lt;em&gt;Tears of the Kingdom&lt;/em&gt;!&lt;/p&gt;&lt;p&gt;The cursor now features a &lt;strong&gt;golden guide line&lt;/strong&gt; from the center that smoothly morphs into a &lt;strong&gt;TotK-style double triangle pointer&lt;/strong&gt; at the wedge edge, your &lt;strong&gt;currently equipped rune stays marked&lt;/strong&gt; in dark navy while browsing, and all motion (stick cursor, icon zoom, and wheel open) is now smoothly interpolated using FPS++-independent timing.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;strong&gt;&lt;span class="RedColor"&gt;How to Update:&lt;/span&gt;&lt;/strong&gt; Both files were updated for &lt;strong&gt;v1.1.0&lt;/strong&gt;.&lt;br&gt;1. Replace your &lt;code&gt;Cemu/graphicPacks/BreathOfTheWild_RuneWheel/&lt;/code&gt; folder with the new &lt;code&gt;.zip&lt;/code&gt;.&lt;br&gt;2. Reinstall the new &lt;code&gt;RuneWheel_TotK_UI_UKMM.bnp&lt;/code&gt; (&lt;strong&gt;v1.1.0&lt;/strong&gt;) in &lt;strong&gt;UKMM&lt;/strong&gt; (or BCML) and click &lt;strong&gt;Deploy&lt;/strong&gt; to get the new guide line, double-triangle arrow, and equipped rune marker.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;&lt;/p&gt;&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added a golden TotK-style guide line extending smoothly from the center of the wheel to the stick pointer Added a smooth circle-to-double-triangle arrow morph as the pointer approaches the active wedge Added an Equipped Rune Marker (dark navy wedge with cyan outline) so your currently equipped rune stays highlighted while browsing Refined the active golden wedge with a crisper border and subtle 1.04x pop-out scale Added FPS++-independent real-time smoothing (via OSGetSystemTime) for stick movement, icon hover zoom, and wheel opening animation Added ±5° angular hysteresis to prevent accidental flicker near 45° sector borders Updated optional RuneWheel_TotK_UI_UKMM.bnp to v1.1.0 (fully backwards-compatible / null-safe if using older .bnp or Minimal Icons Only)&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;h2&gt;Overview&lt;/h2&gt;&#13;
+&lt;b&gt;Rune Wheel (TotK Style)&lt;/b&gt; replaces &lt;i&gt;Breath of the Wild&lt;/i&gt;'s vanilla horizontal Sheikah Slate rune bar with a fast, smooth &lt;b&gt;8-direction radial wheel&lt;/b&gt; inspired by &lt;i&gt;Tears of the Kingdom&lt;/i&gt;.&lt;br&gt;&lt;br&gt;&#13;
+It works &lt;b&gt;100% standalone&lt;/b&gt; as a Cemu Graphic Pack (PowerPC ASM) and includes an &lt;b&gt;optional UKMM/BCML visual package (&lt;code&gt;.bnp&lt;/code&gt;)&lt;/b&gt; that adds the native TotK-style dark segmented ring, highlighted golden/cyan wedge, and continuous analog stick indicator — without touching &lt;code&gt;MainShortCut_00.bflyt&lt;/code&gt;.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;hr&gt;&#13;
+&#13;
+&lt;h2&gt;Key Features&lt;/h2&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;8-Direction Radial Selection:&lt;/b&gt; Instantly select any of the 8 Sheikah Slate runes (Remote Bombs, Magnesis, Stasis, Cryonis, Camera, Master Cycle Zero, amiibo) with the analog stick instead of scrolling horizontally.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Optional TotK Ring UI (&lt;code&gt;.bnp&lt;/code&gt;):&lt;/b&gt; Native UI hosting inside &lt;code&gt;PaShortCutIcon_00.bflyt&lt;/code&gt; featuring a dark 8-segment ring, smoky inner core, high-contrast active wedge (designed so both Remote Bomb icons stay crisp and readable), icon pop scaling, and a smooth continuous yellow stick dot. Fully compatible with &lt;b&gt;Pro HUD&lt;/b&gt;.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Optional TotK-Style "Hold L" Activation:&lt;/b&gt; &lt;span class="GreenColor"&gt;Disabled by default&lt;/span&gt; (vanilla &lt;b&gt;D-Pad Up&lt;/b&gt; out of the box), toggleable in Graphic Pack presets:&#13;
+    &lt;ul&gt;&#13;
+      &lt;li&gt;&lt;b&gt;Short tap L:&lt;/b&gt; Uses or detonates your equipped rune normally.&lt;/li&gt;&#13;
+      &lt;li&gt;&lt;b&gt;Hold L (140 / 180 / 240 ms):&lt;/b&gt; Opens the Rune Wheel without firing the equipped rune or accidentally detonating a placed Remote Bomb. Releasing L equips the selected rune without activating it.&lt;/li&gt;&#13;
+      &lt;li&gt;&lt;b&gt;Smart 0 ms Bypass:&lt;/b&gt; Instant vanilla L behavior in Pause Menu, Map, Camera, Dialogues, or while actively aiming a rune.&lt;/li&gt;&#13;
+      &lt;li&gt;&lt;b&gt;FPS++-Independent Timing:&lt;/b&gt; Uses native &lt;code&gt;OSGetSystemTime&lt;/code&gt; (62,156,250 Hz), so hold duration stays accurate at 30, 60, or 144+ FPS.&lt;/li&gt;&#13;
+    &lt;/ul&gt;&#13;
+  &lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Zero Interference with Other Categories:&lt;/b&gt; Weapons, Bows, Shields, and Arrows remain completely untouched and keep their vanilla layouts, equip boxes, and guides.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;100% Standalone &amp; Null-Safe:&lt;/b&gt; Don't want to install the &lt;code&gt;.bnp&lt;/code&gt;? The Graphic Pack detects its absence automatically and falls back cleanly to &lt;b&gt;Minimal Icons Only&lt;/b&gt; mode.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;hr&gt;&#13;
+&#13;
+&lt;h2&gt;Graphic Pack Presets&lt;/h2&gt;&#13;
+&lt;span class="RedColor"&gt;&lt;b&gt;Important:&lt;/b&gt; Always change Graphic Pack presets before launching BotW (with the game closed) to avoid Cemu ASM hot-reload crashes.&lt;/span&gt;&lt;br&gt;&lt;br&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Activation Input:&lt;/b&gt;&#13;
+    &lt;ul&gt;&#13;
+      &lt;li&gt;&lt;code&gt;D-Pad Up Only (Vanilla - Default)&lt;/code&gt; — Keeps L 100% vanilla.&lt;/li&gt;&#13;
+      &lt;li&gt;&lt;code&gt;Hold L (TotK Style) + D-Pad Up&lt;/code&gt; — Enables Hold L while keeping D-Pad Up as a backup.&lt;/li&gt;&#13;
+      &lt;li&gt;&lt;code&gt;Hold L Only (TotK Style)&lt;/code&gt; — Opens the wheel via Hold L only (D-Pad Up still works normally in menus, map, and camera).&lt;/li&gt;&#13;
+    &lt;/ul&gt;&#13;
+  &lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Hold L Threshold:&lt;/b&gt; &lt;code&gt;Fast (140 ms)&lt;/code&gt; / &lt;code&gt;Normal (180 ms)&lt;/code&gt; (Default) / &lt;code&gt;Relaxed (240 ms)&lt;/code&gt;&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Control Stick:&lt;/b&gt; &lt;code&gt;Right Stick (TotK / Vanilla Style)&lt;/code&gt; (Default) or &lt;code&gt;Left Stick&lt;/code&gt;&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Wheel Radius:&lt;/b&gt; &lt;code&gt;Compact (105 px)&lt;/code&gt; / &lt;code&gt;Normal (124 px)&lt;/code&gt; (Default) / &lt;code&gt;Large (145 px)&lt;/code&gt;&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Stick Deadzone:&lt;/b&gt; Configurable deadzone (Default: &lt;code&gt;Normal (0.40)&lt;/code&gt;)&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Sticky Selection:&lt;/b&gt; Keeps the last hovered rune highlighted when releasing the stick (Default: &lt;code&gt;Yes&lt;/code&gt;)&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Visual Style:&lt;/b&gt; &lt;code&gt;TotK Ring (requires optional .bnp)&lt;/code&gt; / &lt;code&gt;Minimal Icons Only&lt;/code&gt;&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Icon Boxes &amp; Focus Brackets:&lt;/b&gt; Cleanly hide vanilla boxes, blue equip square, and focus brackets when using the TotK Ring (restored automatically in Weapons/Bows/Shields).&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;hr&gt;&#13;
+&#13;
+&lt;h2&gt;Compatibility&lt;/h2&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;BotW Version:&lt;/b&gt;&lt;/span&gt; Wii U &lt;b&gt;v208 (v1.5.0)&lt;/b&gt; on Cemu (tested on Cemu 2.6).&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/761128"&gt;Quick Sort &amp; Drop (TotK-Style Quick Swap)&lt;/a&gt;:&lt;/b&gt;&lt;/span&gt; Fully compatible (including cancelling the Rune Wheel with &lt;b&gt;B&lt;/b&gt; while holding L without re-opening loops, and zero UI guide conflicts).&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/754159"&gt;Item Pickup Multiplier (2x / 3x / 4x / 8x)&lt;/a&gt;:&lt;/b&gt;&lt;/span&gt; Fully compatible.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;Durability UI &amp; FPS++:&lt;/b&gt;&lt;/span&gt; Zero hook collisions; tested at 144 FPS and 1440p.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;UKMM / BCML &amp; Button Icon Packs:&lt;/b&gt;&lt;/span&gt; The optional &lt;code&gt;.bnp&lt;/code&gt; does &lt;b&gt;not&lt;/b&gt; edit &lt;code&gt;MainShortCut_00.bflyt&lt;/code&gt;, avoiding conflicts with PlayStation/Xbox/Switch button icon mods and other HUD mods.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;hr&gt;&#13;
+&#13;
+&lt;h2&gt;My Other BotW Mods&lt;/h2&gt;&#13;
+If you like &lt;i&gt;Tears of the Kingdom&lt;/i&gt;-style quality-of-life improvements for &lt;i&gt;Breath of the Wild&lt;/i&gt; on Cemu, check out my other Graphic Packs (all 100% compatible with Rune Wheel):&lt;br&gt;&lt;br&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/761128"&gt;Quick Sort &amp; Drop (TotK-Style Quick Swap)&lt;/a&gt;&lt;/b&gt; — Adds quick sorting, quick dropping, B-to-cancel, and full-pouch swapping for chests and ground pickups right from the quick menu.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/754159"&gt;Item Pickup Multiplier (2x / 3x / 4x / 8x)&lt;/a&gt;&lt;/b&gt; — Multiply picked-up materials and arrows with configurable Cemu presets.&lt;/li&gt;&#13;
+&lt;/ul&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/breathofthewild_runewheel_4fed1.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/runewheel_totk_ui_ukmm_f7a93.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/breathofthewild_runewheel.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/runewheel_totk_ui_ukmm.bnp" type="application/octet-stream"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>burger king guy sleigh shirt</title>
+      <author>cheddarbob</author>
+      <link>https://gamebanana.com/mods/768041</link>
+      <comments>https://gamebanana.com/mods/768041#PostsListModule</comments>
+      <guid isPermaLink="false">0c2d5b321cca9486849be513f96aa2df4dbe56c4</guid>
+      <pubDate>Fri, 01 Jan 2027 07:51:27 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b375a111dddc.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b375a13b51ab.jpg"/&gt;&lt;br&gt;this mod ads a goofy shirt to link  this   mod replaces the Nintendo switch shirt for my custom shirt</description>
+      <media:content url="https://files.gamebanana.com/mods/ktnbotp__v7.bnp" type="application/octet-stream"/>
+      <category>Player</category>
+      <category>Player</category>
+    </item>
+    <item>
+      <title>OoT Switch 2 Remake Tunic</title>
+      <author>yvngxkvn_</author>
+      <link>https://gamebanana.com/mods/766530</link>
+      <comments>https://gamebanana.com/mods/766530#PostsListModule</comments>
+      <guid isPermaLink="false">b98bcd0113978b6aa1e2439eae95585cfb738137</guid>
+      <pubDate>Fri, 01 Jan 2027 06:14:24 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b34ebbd96cb4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b374397b4064.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b34ebc00b216.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b34ebc0e043d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b34ebc427146.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Slimmer Waist Update&lt;br&gt;&lt;p&gt;I made the waist slimmer so the tunic fits Link better. Check out the before and after comparison!&lt;/p&gt;&lt;p&gt;The standalone version has the slim waist too.&lt;/p&gt;&lt;p&gt;Which one do you like better, slim or original? Let me know in the comments!&lt;/p&gt;&lt;br&gt;&lt;em&gt;Change&lt;/em&gt;: Slimmed down the waist on the tunic model Improved body proportions. Standalone version now includes the slim waist&lt;br&gt;&lt;hr&gt;&lt;br&gt;This mod brings the iconic green tunic from the Ocarina of Time Switch 2 remake into The Legend of Zelda: Breath of the Wild (WiiU / Cemu).&lt;br&gt;&lt;br&gt;Features:&lt;br&gt;&lt;br&gt;- Replaces the Tunic of Time Set&lt;br&gt;&lt;br&gt;- Adjusted rigging and textures to fit BotW's cel-shaded style&lt;br&gt;&lt;br&gt;Installation:&lt;br&gt;&lt;br&gt;- Install easily using UKMM or BCML (recommended), or extract the folder directly into your Cemu "graphicPacks" directory and enable it in the Graphic Packs menu.&lt;br&gt;&lt;br&gt;Notes:&lt;br&gt;&lt;br&gt;- This is my very first mod, so there might still be some minor visual quirks or trial-and-error elements. Any feedback or bug reports are greatly appreciated!&lt;br&gt;&lt;br&gt;Credits:&lt;br&gt;&lt;br&gt;- Original 3D Model "Ocarina of Time remake - Link (adult)" by Dola (@HY2245) on Sketchfab:&lt;br&gt;&lt;br&gt;https://sketchfab.com/3d-models/ocarina-of-time-remake-link-adult-bb047151f49d48f9924ee625dd113197&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/oot_switch_2_remake_tunic_1a3c9.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/oot_switch_2_remake_tunic_update_texture.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/oot_switch_2_remake_standalone.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/oot_switch_2_remake_tunic_slim.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/oot_switch_2_remake_tunic_default_waist.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/oot_tunic_standalone_slim.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/oot_tunic_standalone_default_waist.zip" type="application/zip"/>
+      <category>Armor</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Quick Sort &amp; Drop (TotK-Style Quick Swap)</title>
+      <author>K4t</author>
+      <link>https://gamebanana.com/mods/761128</link>
+      <comments>https://gamebanana.com/mods/761128#PostsListModule</comments>
+      <guid isPermaLink="false">92243c3bd35a2b2321a489117dabe74001d98354</guid>
+      <pubDate>Thu, 31 Dec 2026 19:33:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b29daf70eb40.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b29dad0972d0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b29de3a5bdaf.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2a8a433b0b2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2a8a4dd8a02.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Configurable Drop Sound &amp; Volume Control&lt;br&gt;&lt;p&gt;This update fixes the silent drop sound effect and adds a configurable &lt;strong&gt;Drop Sound Volume&lt;/strong&gt; preset in the Cemu Graphic Pack (&lt;strong&gt;100%&lt;/strong&gt; by default, from &lt;strong&gt;0%&lt;/strong&gt; mute up to &lt;strong&gt;200%&lt;/strong&gt; amplification).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Drop &amp;amp; Swap SFX only:&lt;/strong&gt; Affects only the &lt;code&gt;mc_discard&lt;/code&gt; sound for Quick Drop (&lt;strong&gt;X&lt;/strong&gt;) and Quick Swap (&lt;strong&gt;A / X&lt;/strong&gt;). Quick Sort (&lt;strong&gt;Y&lt;/strong&gt;) and Quick Back (&lt;strong&gt;B&lt;/strong&gt;) audio stay unchanged.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Live volume changes:&lt;/strong&gt; In Cemu, &lt;strong&gt;Drop Sound Volume&lt;/strong&gt; usually applies live without restarting — just change it during normal gameplay (outside the quick menu or swap modal). If you don't hear the change or adjust it many times in one session, relaunch the game.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Updating:&lt;/strong&gt; Replace only the &lt;code&gt;BreathOfTheWild_QuickSortDrop&lt;/code&gt; folder inside &lt;code&gt;Cemu/graphicPacks/&lt;/code&gt; (&lt;strong&gt;do not&lt;/strong&gt; install the &lt;code&gt;.zip&lt;/code&gt; with BCML, 1-Click Install, or UKMM). The optional &lt;code&gt;QuickSortDrop_UI_Guides_UKMM.bnp&lt;/code&gt; did not change.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed the drop/swap sound effect (mc_discard) not playing during Quick Drop (X) and Quick Swap (A / X) by emitting it through UI_PauseMenu_00 instead of UI_MainShortCut_00 (with a safe fallback to mc_EquipDecide).&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added a new "Drop Sound Volume" preset in the Cemu Graphic Pack: Disabled (0%), 10% to 100% (Default) in 10% steps, plus 125%, 150%, and 200% amplification. Affects only discard/swap sounds (Sort and Back audio stay unchanged).&lt;br&gt;&lt;hr&gt;&lt;br&gt;A native-feeling &lt;b&gt;Cemu Graphic Pack&lt;/b&gt; (PowerPC assembly) for &lt;b&gt;The Legend of Zelda: Breath of the Wild (Wii U v1.5.0 / v208)&lt;/b&gt; that upgrades the D-Pad quick-select menu with &lt;b&gt;Quick Sort&lt;/b&gt;, &lt;b&gt;Quick Drop&lt;/b&gt;, customizable drop audio, and &lt;b&gt;Tears of the Kingdom–style Full-Pouch Quick Swap&lt;/b&gt; for both &lt;b&gt;chests&lt;/b&gt; and &lt;b&gt;ground pickups&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;blockquote&gt;&#13;
+  &lt;b&gt;Important:&lt;/b&gt; Wii U / Cemu only (not compatible with Switch emulators). &lt;b&gt;Do NOT install the &lt;code&gt;.zip&lt;/code&gt; with BCML, 1-Click Install, or UKMM&lt;/b&gt; — extract it straight into &lt;code&gt;Cemu/graphicPacks/&lt;/code&gt;. See &lt;b&gt;Installation Instructions&lt;/b&gt; below for both files.&#13;
+&lt;/blockquote&gt;&#13;
+&#13;
+&lt;h2&gt;Features&lt;/h2&gt;&#13;
+&#13;
+&lt;h3&gt;D-Pad Quick Menu Enhancements&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Quick Sort (Y):&lt;/b&gt; Sort Weapons, Bows, and Shields directly from the quick menu without pausing (configurable cycle mode and slot-1 focus in Cemu presets).&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Quick Drop (X):&lt;/b&gt; Drop Weapons, Bows, and Shields straight from the quick menu. Protects &lt;code&gt;Important&lt;/code&gt; items (such as the Master Sword), the One-Hit Obliterator, and the &lt;code&gt;Unequip&lt;/code&gt; slot, with optional equipped-item protection.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Quick Back (B):&lt;/b&gt; Cleanly close the quick menu at any time across all 5 categories (Weapons, Shields, Bows, Arrows, and Runes).&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Configurable Drop Sound Volume:&lt;/b&gt; Restores the vanilla &lt;code&gt;mc_discard&lt;/code&gt; SFX for drops and swaps with a Graphic Pack preset from &lt;b&gt;Disabled (0%)&lt;/b&gt; and &lt;b&gt;10%–100% (Default)&lt;/b&gt; up to &lt;b&gt;125% / 150% / 200%&lt;/b&gt; amplification. Sort and Back SFX are unaffected. &lt;i&gt;(In Cemu, volume changes usually apply live outside the quick menu or swap modal.)&lt;/i&gt;&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h3&gt;TotK-Style Full-Pouch Quick Swap (Chests &amp;amp; Ground)&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Chests &amp;amp; Ground Pickups:&lt;/b&gt; Opening a chest or picking up equipment while your pouch is full opens a quick-swap modal instead of cancelling the pickup.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Native Preview Card (&lt;code&gt;MessageGet_00&lt;/code&gt;):&lt;/b&gt; Shows the incoming item's full card at the top — base stats, weapon modifiers (&lt;i&gt;Attack Up&lt;/i&gt;, &lt;i&gt;Durability Up&lt;/i&gt;, &lt;i&gt;Critical Hit&lt;/i&gt;, etc.), and comparison arrows against your equipped gear — with the quick-select carousel below.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Sort Before Swapping:&lt;/b&gt; Press &lt;b&gt;Y&lt;/b&gt; inside the modal to sort your pouch before choosing what to drop.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Undiscovered (&lt;code&gt;???&lt;/code&gt;) Items Supported:&lt;/b&gt; Brand-new ground weapons, bows, and shields open the swap modal on the first try and register their discovery normally afterward.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Modifier &amp;amp; Durability Preservation:&lt;/b&gt; Swapped ground gear keeps its exact original durability and modifiers without the dropped item stealing pickup focus.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Vanilla When Not Needed:&lt;/b&gt; Free pouch slots and non-equipment items (rupees, arrows, materials, armor) behave normally.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h3&gt;Optional On-Screen Button Guides (&lt;code&gt;.bnp&lt;/code&gt;)&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;code&gt;QuickSortDrop_UI_Guides_UKMM.bnp&lt;/code&gt;&lt;/b&gt; adds dynamically centered button prompts (&lt;i&gt;Sort&lt;/i&gt;, &lt;i&gt;Drop / Swap&lt;/i&gt;, &lt;i&gt;Back&lt;/i&gt;) that automatically match your active controller icon mod.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Completely optional:&lt;/b&gt; The Graphic Pack is null-safe and works without installing the &lt;code&gt;.bnp&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h2&gt;Controls&lt;/h2&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;D-Pad Quick Menu:&lt;/b&gt; &lt;b&gt;Y&lt;/b&gt; = Sort · &lt;b&gt;X&lt;/b&gt; = Drop · &lt;b&gt;B&lt;/b&gt; = Close&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Full-Pouch Swap Modal:&lt;/b&gt; &lt;b&gt;A / X&lt;/b&gt; = Drop &amp;amp; swap · &lt;b&gt;Y&lt;/b&gt; = Sort pouch · &lt;b&gt;B&lt;/b&gt; = Cancel&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h2&gt;Compatibility&lt;/h2&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/767942"&gt;Rune Wheel (TotK Style)&lt;/a&gt;:&lt;/b&gt; Fully compatible — zero hook collisions, Quick Back (&lt;b&gt;B&lt;/b&gt;) cleanly cancels the radial Rune Wheel (even while using Hold L), and both optional &lt;code&gt;.bnp&lt;/code&gt; UI add-ons work side-by-side without conflicts.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/754159"&gt;Item Pickup Multiplier (2x / 3x / 4x / 8x)&lt;/a&gt;:&lt;/b&gt; Fully compatible.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/331094"&gt;More Weapon Slots&lt;/a&gt;:&lt;/b&gt; Automatic runtime compatibility with 2-page, 3-page, and modpacks using the same expanded weapon slots patch (no extra preset needed).&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;Standalone Graphic Pack:&lt;/b&gt; Compatible with most UKMM/BCML content mods, overhauls, and controller icon packs.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;HUD / UI Mods:&lt;/b&gt; The optional &lt;code&gt;.bnp&lt;/code&gt; only touches quick-menu prompt layout and merges cleanly with mods like &lt;b&gt;Durability UI&lt;/b&gt; (if prompts don't show up, raise its load-order priority).&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;High FPS:&lt;/b&gt; Tested with &lt;b&gt;FPS++&lt;/b&gt;.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h2&gt;Changelog&lt;/h2&gt;&#13;
+&#13;
+&lt;h3&gt;v1.0.2&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;Fixed the drop/swap sound effect (&lt;code&gt;mc_discard&lt;/code&gt;) not playing by emitting it through &lt;code&gt;UI_PauseMenu_00&lt;/code&gt; instead of &lt;code&gt;UI_MainShortCut_00&lt;/code&gt; (with a safe fallback to &lt;code&gt;mc_EquipDecide&lt;/code&gt;).&lt;/li&gt;&#13;
+  &lt;li&gt;Added the &lt;b&gt;Drop Sound Volume&lt;/b&gt; preset: Disabled (0%), 10%–100% (Default) in 10% steps, plus 125%, 150%, and 200% amplification.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h3&gt;v1.0.1&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;Added automatic runtime compatibility with &lt;b&gt;More Weapon Slots&lt;/b&gt; (2-page, 3-page, and matching modpacks).&lt;/li&gt;&#13;
+  &lt;li&gt;Fixed the Quick Drop (&lt;b&gt;X&lt;/b&gt;) prompt disappearing and crashes when sorting or dropping weapons with expanded weapon slots active.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h3&gt;v1.0.0&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;Initial public release with Quick Sort (&lt;b&gt;Y&lt;/b&gt;), Quick Drop (&lt;b&gt;X&lt;/b&gt;), Quick Back (&lt;b&gt;B&lt;/b&gt;), Full-Pouch Quick Swap (chests &amp;amp; ground with &lt;code&gt;MessageGet_00&lt;/code&gt; preview), and optional &lt;code&gt;QuickSortDrop_UI_Guides_UKMM.bnp&lt;/code&gt; button prompts.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h2&gt;My Other BotW Mods&lt;/h2&gt;&#13;
+&lt;p&gt;Check out my other &lt;i&gt;Breath of the Wild&lt;/i&gt; Cemu Graphic Packs (all 100% compatible with each other):&lt;/p&gt;&#13;
+&lt;ul&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/767942"&gt;Rune Wheel (TotK Style)&lt;/a&gt;&lt;/b&gt; — Replaces the horizontal rune bar with a &lt;i&gt;Tears of the Kingdom&lt;/i&gt;-inspired 8-direction radial wheel, optional TotK ring UI (&lt;code&gt;.bnp&lt;/code&gt;), and optional Hold L activation.&lt;/li&gt;&#13;
+  &lt;li&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/mods/754159"&gt;Item Pickup Multiplier (2x / 3x / 4x / 8x)&lt;/a&gt;&lt;/b&gt; — Multiply picked-up materials and arrows with configurable Cemu presets.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;hr&gt;&#13;
+&lt;i&gt;This is the second mod I've released! Hope you enjoy it — feedback, compatibility notes, and bug reports are always welcome in the comments.&lt;/i&gt;&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/breathofthewild_quicksortdrop_b5162.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quicksortdrop_ui_guides_ukmm.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/breathofthewild_quicksortdrop_093f0.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/breathofthewild_quicksortdrop.zip" type="application/zip"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>Champion Abilities NO Voice+Ghost</title>
+      <author>Myojace</author>
+      <link>https://gamebanana.com/mods/767328</link>
+      <comments>https://gamebanana.com/mods/767328#PostsListModule</comments>
+      <guid isPermaLink="false">96ac688b8e78d2618bab060bf2a3ff136edefcd5</guid>
+      <pubDate>Thu, 31 Dec 2026 09:04:06 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b3619374c5e7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b3619542c95c.jpg"/&gt;&lt;br&gt;Completely removes all champion abilities voice lines and their ghosts when used&lt;br&gt;&lt;br&gt;Originally from&amp;nbsp;&lt;a href="https://gamebanana.com/mods/55682"&gt;Champions Themes and Fx&lt;/a&gt;&amp;nbsp;where they also had the option to turn off voice and ghost alongside changing their visual effects (but the mod makes Cemu crash when starting the game up using BCML and is also 6 years old), this mod only removes their voices and ghosts, no changing of visual effects to different colors&lt;br&gt;&lt;br&gt;This mod may be useful for those who frequently use infinite daruk's protection cheat in Cemu and is tired of the loud effects (like me)&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&amp;gt;&amp;gt;&amp;gt; USE BCML TO INSTALL MOD &amp;lt;&amp;lt;&amp;lt;&lt;/span&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/nochampionghostsorvoices_10.bnp" type="application/octet-stream"/>
+      <category>Effects</category>
+      <category>Effects</category>
+    </item>
+    <item>
+      <title>Unofficial Community Bugfix</title>
+      <author>ceil</author>
+      <link>https://gamebanana.com/mods/765915</link>
+      <comments>https://gamebanana.com/mods/765915#PostsListModule</comments>
+      <guid isPermaLink="false">a3d4864ed9ae7b01a2698ed62095445a0c866016</guid>
+      <pubDate>Tue, 29 Dec 2026 13:40:15 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3e0c4a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3ca7d0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3dfc6a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3e1b7e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3e43db.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3e7882.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc3ed2fa.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33afc4013a2.jpg"/&gt;&lt;br&gt;This community patch combines several existing fixes with additional corrections into a single, convenient package. It includes 490 modified text entries alongside world-map and visual fixes.&lt;br&gt;&lt;br&gt;&lt;h2&gt;Dialogue and localization&lt;/h2&gt;&lt;ul data-spread="false"&gt;&lt;li&gt;&lt;strong&gt;Grammar and spelling:&lt;/strong&gt; Corrects typos, grammatical errors, duplicated words, punctuation, and inconsistent terminology throughout the game.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;First-person quest journal:&lt;/strong&gt; Restores quest dialogs to first-person, like the Japanese had. Largely sourced from &lt;a href="https://gamebanana.com/members/1665922"&gt;polarbunny&lt;/a&gt;'s '&lt;a href="https://gamebanana.com/mods/49801"&gt;First-person Quest Dialogs&lt;/a&gt;', however there were spelling, grammar, and gaps resolved by myself.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ganon's motivation:&lt;/strong&gt; Corrects the Dark Beast Ganon subtitle mistranslation concerning his determination to reincarnate.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Link's scars:&lt;/strong&gt; Revises dialogue to acknowledge that Link's injuries largely healed during the Slumber of Restoration while preserving Robbie's recognition of his scars. Removes need for scar-covered models to fix the inconsistency.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Finley's quest:&lt;/strong&gt;&amp;nbsp;Original Japanese made this quest feel more like a child's crush or infatuation and Sasan's response as someone who wants to not let her down. The American translation leans full romance, which is not the intent or spirit of the dialog. The relationship between Finley and Sasan is thus reset to a platonic friendship inspired by adventure instead. Reduces need for model swaps.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Geographical consistency:&lt;/strong&gt; Corrects references to Hyrule Hills in lightning weapon descriptions to Hyrule Ridge.&amp;nbsp;Restores Malin Bay to Marin Bay, acknowledging its reference to Link's Awakening.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;World and visual fixes&lt;/h2&gt;&lt;ul data-spread="false"&gt;&lt;li&gt;&lt;strong&gt;Unobtainable chests:&lt;/strong&gt; Fixes five previously unobtainable treasure chests while preserving their original contents, this is the updated version of &lt;a href="https://gamebanana.com/members/1610048"&gt;Arararua&lt;/a&gt;'s '&lt;a href="https://gamebanana.com/mods/149511"&gt;[Community Patch] Unobtainable Chest Fix (Wii U)&lt;/a&gt;' mod.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hairless mannequins:&lt;/strong&gt;&amp;nbsp;Fixes hair issue on the seven mannequin models. Sourced directly from &lt;a href="https://gamebanana.com/members/1702472"&gt;H2714&lt;/a&gt;'s '&lt;a href="https://gamebanana.com/mods/308502"&gt;Hairless Mannequins&lt;/a&gt;' mod.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Version number:&lt;/strong&gt; Updates the title screen cosmetically to display version 1.6.1 as an unofficial community patch identifier. Used the method from &lt;a href="https://gamebanana.com/members/1724541"&gt;DeathScyther&lt;/a&gt;'s '&lt;a href="https://gamebanana.com/mods/33517"&gt;Custom Version&lt;/a&gt;' mod.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Final notes&lt;/h2&gt;&lt;ul data-spread="false"&gt;&lt;li&gt;Tested on an actual WiiU and CEMU.&lt;/li&gt;&lt;li&gt;Available in SDCafiine and UKMM formats.&lt;br&gt;&lt;/li&gt;&lt;li&gt;DLC is required for the included chest-location fixes.&lt;/li&gt;&lt;li&gt;Original voice acting is unchanged, so some corrected subtitles may differ from spoken dialogue.&lt;/li&gt;&lt;li&gt;Compiled using Codex / ChatGPT&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;br&gt;&lt;h2&gt;Development status&lt;/h2&gt;Initial release. Package integrity and file-level changes have been verified.&lt;br&gt;Please report any remaining errors, inconsistencies, or compatibility issues.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/unofficial_community_bugfix_ukmm.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/unofficial_community_bugfix_sdcafiine.zip" type="application/zip"/>
+      <category>Other/Misc</category>
+      <category>Maps</category>
+    </item>
+    <item>
+      <title>Shadow Slide — Sprint to Stealth</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/761910</link>
+      <comments>https://gamebanana.com/mods/761910#PostsListModule</comments>
+      <guid isPermaLink="false">81c6be8989f4212dab08712af9e4e09ecdbaa265</guid>
+      <pubDate>Mon, 28 Dec 2026 17:31:50 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b9aa51edef.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b9aa5209ef.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Fix&lt;br&gt;&lt;p&gt;Fixed excessive downhill acceleration. Slide speed now increases gradually based on slope steepness and distance traveled, with a maximum speed cap to prevent excessive acceleration.&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;Adds a smooth forward slide when crouching while running or sprinting, allowing you to seamlessly transition into stealth.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/slide_v2_2.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/slide_v2.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/slide_1bfa3.zip" type="application/zip"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>Linkle Old Outfit replacement</title>
+      <author>i2m</author>
+      <link>https://gamebanana.com/mods/167668</link>
+      <comments>https://gamebanana.com/mods/167668#PostsListModule</comments>
+      <guid isPermaLink="false">47297aa833a92e3fef62eebef323296416545f1a</guid>
+      <pubDate>Sun, 27 Dec 2026 22:04:14 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/626daf78382cb.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724b45e13a2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724e5a1ec5d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724e5a6c11c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724e5aada9c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724e5b56bc1.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724e5d5eb11.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/5f724e5d66b4d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/626dada3ef50e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/626dada400392.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Version 4&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Fixed the skin texture for good&lt;/strong&gt;&lt;br&gt;&lt;span style="color: rgb(153, 153, 153); font-size: 16px;"&gt;&lt;span class="GreyColor"&gt;This mod was heavily dependant on Linkle 2 base body skin, and some glitches were present around the body due the Linkle 3 different skin texture. So for this version I included the whole skin texture (not only the hands, as I did in version 3). I also simplified the download options, so now you have only two files: with colored fingernails, or with default ones.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;b&gt;&lt;span class="GreenColor"&gt;Description&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;hr&gt;This was my first mod. It replaced the&amp;nbsp;&lt;b&gt;Old-Shirt&lt;/b&gt; and &lt;b&gt;Well-Worn Trousers&lt;/b&gt; by an &lt;b&gt;Old Top&lt;/b&gt; (based on the Nintendo Switch Shirt) and an &lt;b&gt;Old Mini Skirt&lt;/b&gt;. This old replacement version is archived in the downloads section.&lt;br&gt;&lt;br&gt;Right now the mod is&amp;nbsp;&lt;b&gt;&lt;u&gt;standalone&lt;/u&gt;&lt;/b&gt;&amp;nbsp;and purchasable in the&amp;nbsp;&lt;b&gt;Akkala Ancient Tech Lab oven&lt;/b&gt;: it has&amp;nbsp;better physics,&amp;nbsp;new heeled sandals, a custom belt and optional pale pink nails.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;Setup&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;hr&gt;Install with BCML only one of the available files:&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;span class="GreenColor SelectedElement"&gt;linkle_old_outfit_nails_v4.bnp:&lt;/span&gt;&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;i&gt;The outfit, with &lt;b&gt;pale pink nails&lt;/b&gt;.&lt;/i&gt;&lt;/li&gt;&lt;li&gt;&lt;span class="GreenColor"&gt;linkle_old_outfit_NO_nails_v4.bnp:&lt;/span&gt;&amp;nbsp;&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;i&gt; The outfit, with &lt;b&gt;regular nails&lt;/b&gt;.&lt;/i&gt;&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;&lt;span class="GreenColor"&gt;Other mods of mine&lt;/span&gt;&lt;/b&gt;&lt;o:p&gt;&lt;/o:p&gt;&lt;br&gt;&lt;hr&gt;&lt;ul type="square"&gt;&lt;li class="MsoNormal"&gt;Get the Stylish Linkle (makeup, earrings, glasses)&amp;nbsp;&lt;a href="https://gamebanana.com/mods/331562"&gt;here&lt;/a&gt;.&lt;/li&gt;&lt;li class="MsoNormal"&gt;Get the newest Girly Animation Pack&amp;nbsp;&lt;a href="https://gamebanana.com/mods/49763"&gt;here&lt;/a&gt;&amp;nbsp;(several options).&lt;/li&gt;&lt;li class="MsoNormal"&gt;Get the Clear Camera UI&amp;nbsp;&lt;a href="https://gamebanana.com/mods/296638"&gt;here&lt;/a&gt;&amp;nbsp;(used to get the screenshots).&lt;/li&gt;&lt;li class="MsoNormal"&gt;Get the Linkle mod with a different hairstyle&amp;nbsp;&lt;a href="https://gamebanana.com/mods/356075"&gt;here&lt;/a&gt;.&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;Ko-Fi:&lt;/b&gt;&lt;/span&gt;&amp;nbsp;&lt;a href="https://ko-fi.com/i2mods" target="_blank"&gt;https://ko-fi.com/i2mods&lt;/a&gt;&amp;nbsp;&lt;br&gt;&lt;i&gt;You can&amp;nbsp;support my works by buying me a&amp;nbsp;&lt;/i&gt;?&lt;i&gt;&lt;a href="https://ko-fi.com/i2mods" target="_blank"&gt;coffee&lt;/a&gt;&amp;nbsp;&lt;/i&gt;:)&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_nails_v4.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_no_nails_v4.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_nails_v3.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_nails_v3__hands.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_no_nails_v3.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_no_nails_v3__hands.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_standalone_v2_nails.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_standalone_v2_no_nails.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/linkle_old_outfit_v2.bnp" type="application/octet-stream"/>
+      <category>Armor</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Second Wind Icons for Linkle</title>
+      <author>CinderBlock</author>
+      <link>https://gamebanana.com/mods/762715</link>
+      <comments>https://gamebanana.com/mods/762715#PostsListModule</comments>
+      <guid isPermaLink="false">840946f341d1a9abebdee6dca5da50573e9c885c</guid>
+      <pubDate>Thu, 24 Dec 2026 15:24:02 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d362f3d8ed.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d36622a81b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d3673e7149.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d368440571.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d368c23a04.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d3695123b7.jpg"/&gt;&lt;br&gt;&lt;b&gt; A full year, after i said i would make this mod, it is finally here.&lt;/b&gt;&lt;br&gt;&lt;br&gt; This mod adds proper icons for all of the armor pieces Linkle can wear thanks to &lt;a href="https://gamebanana.com/members/2030041"&gt;Palio Polio&lt;/a&gt;'s &lt;a href="https://gamebanana.com/mods/433004"&gt;Linkle - Second Wind Unofficial Patch&lt;/a&gt;. Which means that this mod is pretty much just an addon to his, so go download that before you install this.&lt;br&gt;&lt;br&gt; This mod is complete for now, it has full Dye and Logical Braids compatibility.&lt;br&gt;&lt;br&gt;&lt;b&gt;&lt;span class="GreenColor"&gt;&lt;i&gt;Enjoy!&lt;/i&gt;&lt;/span&gt;&lt;/b&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/secondwindiconsforlinkle_b3707.bnp" type="application/octet-stream"/>
+      <category>Icons</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Restored Gerudo Sirwal for Linkle</title>
+      <author>CinderBlock</author>
+      <link>https://gamebanana.com/mods/751798</link>
+      <comments>https://gamebanana.com/mods/751798#PostsListModule</comments>
+      <guid isPermaLink="false">2be6c59a0eaf8a2ec76625a4cec41bc108db244a</guid>
+      <pubDate>Thu, 24 Dec 2026 14:50:55 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d2eb59bb68.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d2ee435ff9.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2d31bc5164e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1507774a80a.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Small Fixes (And New option)&lt;br&gt;&lt;p&gt;The red cloth had a problem where if you dyed the armor purple, some of it's pieces changed form red to purple. Meanwhile, the slippers had some minor clipping, where some of Linkle's skin would clip through it while talking or walking.&lt;br&gt;&lt;br&gt;Both are now fixed.&lt;br&gt;&lt;br&gt;I also added GiornoGiorni's request, so now you can play with Linkle's default outfit and the slippers.&lt;/p&gt;&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added the Normal Linkle Model with it's Skirt + Slippers.&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed the UV Map on the Upper Armor Piece.&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed minor Slipper Clipping.&lt;br&gt;&lt;hr&gt;&lt;br&gt;As per request of&lt;a href="https://gamebanana.com/members/1437551"&gt; Borkiee&lt;/a&gt;, i have herby present to you, hours of sleep deprived work!&lt;br&gt;&lt;br&gt;&lt;h3&gt;&lt;i&gt; what can i say, the idea was good....&lt;/i&gt;&lt;/h3&gt;&lt;br&gt; This mod restores the original pants of the Gerudo Outfit as well as adding the red cloth from the upper part of the set.  As always this mod comes with &lt;a href="//https://gamebanana.com/mods/420394"&gt;Logical Braids&lt;/a&gt; support and with options for footwear.&lt;br&gt;&lt;br&gt; This mod also has icons to accompany it now, which means that it is now complete&lt;br&gt;&lt;br&gt; Enjoy!&lt;br&gt;&lt;br&gt;&lt;a href="//https://gamebanana.com/members/1437551"&gt;Borkiee's&lt;/a&gt; request: &lt;span class="GreenColor"&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/requests/100482"&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; Linkle: Gerudo Sirwal Restored &lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;/a&gt;&lt;/b&gt;&lt;/span&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/restoredgerudosirwalforlinkle_12.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/restoredgerudosirwal-skirtwithslippers.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/restoredgerudosirwalforlinkle_11.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/restoredgerudosirwalforlinkle.bnp" type="application/octet-stream"/>
+      <category>Linkle</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Summon Blood Moons</title>
+      <author>Fenris_3202</author>
+      <link>https://gamebanana.com/mods/762228</link>
+      <comments>https://gamebanana.com/mods/762228#PostsListModule</comments>
+      <guid isPermaLink="false">35c4519de127b55c8b76bef358608aa9cb5e3fb8</guid>
+      <pubDate>Thu, 24 Dec 2026 08:57:55 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c37444a2c6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2ccfd881339.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2ccfd95beb9.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2ccfd921f72.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2ccfd9b780e.jpg"/&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;&lt;u&gt;&lt;span class="GreenColor"&gt;Mod:&lt;/span&gt;&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Adds in the Corrupted Sword, which can be acquired after beating the game. When held, it will drain Link's hearts and summon a blood moon.&lt;br&gt;&lt;br&gt;If you want to use the item for testing or something, select  the Shrine of resurrection option for Sword Spawn, or select None and add it however you like. Same if you just don't like the spawn options I chose. The actor ID for the sword is Weapon_Sword_Corrupt.&lt;br&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;b&gt;&lt;span class="GreenColor"&gt;&lt;span class="GreenColor"&gt;&lt;span class="GreenColor"&gt;&lt;u&gt;&lt;span class="GreenColor"&gt;Options&lt;/span&gt;:&lt;/u&gt;&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Sword Spawn:&lt;br&gt;&lt;/b&gt;&lt;ul&gt;&lt;li&gt;Hyrule Castle: The sword will spawn in a chest above the Sanctum once the game is beaten.&lt;/li&gt;&lt;li&gt;Kilton: The sword can be bought from Kilton for 10,000 mon after the game is beaten&lt;/li&gt;&lt;li&gt;Shrine of Resurrection: Easy and immediate access&lt;/li&gt;&lt;li&gt;None: Put it wherever you like yourself&lt;/li&gt;&lt;/ul&gt;&lt;b&gt;First Time Cutscene&lt;/b&gt; (applies only to Hyrule Castle option):&lt;br&gt;&lt;ul&gt;&lt;li&gt;Skip: Link loses no health and no cutscene plays&lt;/li&gt;&lt;li&gt;Minimal: Link loses health quickly, no cutscene&lt;/li&gt;&lt;li&gt;Fast: Plays a cutscene, slightly faster than Normal option&lt;/li&gt;&lt;li&gt;Normal: Plays a little cutscene of Link losing health&lt;/li&gt;&lt;/ul&gt;&lt;b&gt;Normal Use:&lt;br&gt;&lt;/b&gt;&lt;ul&gt;&lt;li&gt;same options as First Time Cutscene, selected separately&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;span class="RedColor"&gt;Known Issues:&lt;br&gt;&lt;br&gt;After first obtaining the sword, if Link teleports or loads a save, subsequent uses of the sword won't have the effects for Link losing health. Purely visual issue, but I can't find a fix.&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;hr&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/summonbloodmoons_2ccab.bnp" type="application/octet-stream"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>Better Master Cycle</title>
+      <author>NeahMulai</author>
+      <link>https://gamebanana.com/mods/761802</link>
+      <comments>https://gamebanana.com/mods/761802#PostsListModule</comments>
+      <guid isPermaLink="false">a9ba3cef50240fe1d84ab36d441674af22073357</guid>
+      <pubDate>Wed, 23 Dec 2026 04:39:11 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b4ca15c0df.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b4ca11a625.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b4ca120698.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b4ca15f651.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b4ca14a0b1.jpg"/&gt;&lt;br&gt;&lt;b&gt;Better Master Cycle&lt;/b&gt; turns the Master Cycle Zero into a fast off-road bike that is fun to ride everywhere in Hyrule. It is a Cemu graphic pack, and most features can be changed or turned off.&lt;h2&gt;On the ground&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Top speed up to 200 km/h (also 150, 120 or 100), with stronger acceleration&lt;/li&gt;&lt;li&gt;4 gears, shown on screen, with the buttons in the control bar&lt;/li&gt;&lt;li&gt;Tighter turns, more tire grip and off-road suspension&lt;/li&gt;&lt;li&gt;Long wheelies&lt;/li&gt;&lt;li&gt;Ramming damage and knockback grow with your speed (5 to 20 damage)&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;In the air&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Much higher Zero Jumps&lt;/li&gt;&lt;li&gt;Spin the bike with the left stick&lt;/li&gt;&lt;li&gt;Backflips and front flips&lt;/li&gt;&lt;li&gt;Jump off the bike and Link keeps its momentum&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;On water&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;The bike floats and rides like a jet ski, up to 100 km/h, with engine sound&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Everywhere&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Energy lasts 3 times longer (about 18 minutes of throttle on a full tank)&lt;/li&gt;&lt;li&gt;Can be summoned in any region, including Gerudo Desert and Death Mountain (Link still needs fire protection there!)&lt;/li&gt;&lt;li&gt;Link is not thrown off the bike&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Controls&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Press the right stick: gear up&lt;/li&gt;&lt;li&gt;D-pad down: gear down&lt;/li&gt;&lt;li&gt;In the air, left stick left/right: spin&lt;/li&gt;&lt;li&gt;In the air, left stick back/forward: flip&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Requirements&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Cemu 2.x (made and tested on Cemu 2.6, at 30 FPS and at 60 FPS with FPS++)&lt;/li&gt;&lt;li&gt;Game update v208 (1.5.0) and the DLC&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Installation&lt;/h2&gt;&lt;ol&gt;&lt;li&gt;In Cemu, open File &amp;gt; Open Cemu folder, then "graphicPacks".&lt;/li&gt;&lt;li&gt;Copy the folder BotW_BetterMasterCycle there and restart Cemu.&lt;/li&gt;&lt;li&gt;Enable it in Options &amp;gt; Graphic packs &amp;gt; Breath of the Wild &amp;gt; Mods &amp;gt; Better Master Cycle.&lt;/li&gt;&lt;/ol&gt;&lt;h2&gt;Compatibility&lt;/h2&gt;This is a Cemu graphic pack, not a BNP: do not install it with UKMM or BCML.&lt;br&gt;Turn off other mods that change the motorcycle's speed, energy or handling. This pack replaces GameROMMotorcycle.sbactorpack, so it conflicts with mods that replace the same file. The on-screen gear text is available in English and Spanish.&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/botw_bettermastercycle_v100.zip" type="application/zip"/>
+      <category>Motorcycle</category>
+      <category>Mounts</category>
+    </item>
+    <item>
+      <title>4K HD Fonts + Stretch Fix</title>
+      <author>Sithishade</author>
+      <link>https://gamebanana.com/mods/756086</link>
+      <comments>https://gamebanana.com/mods/756086#PostsListModule</comments>
+      <guid isPermaLink="false">2c3a8ee98cd4af0e0f955c2f5671c1966ec3e403</guid>
+      <pubDate>Wed, 23 Dec 2026 04:33:27 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df20dbd2c2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24c0b896.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24c21644.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24c6ced9.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24cec8ac.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Xbox version and regional support&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added support for EU and JP versions and languages&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: UI Text Capture: *many* new HUD and UI elements added&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: UI Text Capture: added 2.5x and 8x presets&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Added many missing characters and improved the sizing and spacing of several existing ones&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Corrected the (too small) size of several elements&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: UI Text Capture: fixed missing shadows and glows&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Hotfix: 1.1.0hf versions fix a faint vertical line running through the stamina wheel&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Hotfix 2: Fixed viewfinder recognition and compendium addition&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;font color="#5ad1e6"&gt;&lt;b&gt;Sharper fonts for Breath of the Wild, even at 4K, with no stretching!&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;Breath of the Wild stores its fonts as images, and those images are sized for 1280x720 output. At higher resolutions, Cemu has to scale those low-res images up, so text across the game becomes soft and blurry. This mod replaces the font images with higher-resolution versions, so that text is as clear as possible.&lt;br&gt;&lt;br&gt;It is built on top of paeyn's &lt;a href="https://gamebanana.com/mods/331274" target="_blank"&gt;BOTW HD Fonts&lt;/a&gt;. This release upscales most of the fonts to 3x for sharpness at 4K, includes button prompts, and fixes the stretching for every font.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;What's in the download&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;4K HD Fonts + Stretch Fix&lt;/b&gt; - A UKMM package containing the new fonts and the stretch fix. Displays the Wii U controller. Use only one.&lt;br&gt;--OR--&lt;br&gt;&lt;b&gt;4K HD Fonts + Stretch Fix (Xbox)&lt;/b&gt; - A UKMM package containing the new fonts and the stretch fix. Displays an Xbox controller. Uses an A/B-swapped layout. Use only one.&lt;br&gt;&lt;br&gt;&lt;b&gt;UI Text Capture Resolution&lt;/b&gt; - A Cemu graphic pack that fixes more text, including map labels, button guides, quick-swap names, and dialog boxes.&lt;br&gt;&lt;br&gt;(BotW creates some UI elements off-screen at 720p and then scales them up into the UI. The sharper fonts don't fix these cases, because the text is blurred again by the scaling. This pack forces the game to draw those images at your output resolution instead.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Font list&lt;/b&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Normal&lt;/b&gt; - 3x. Headers. Seen in NPC dialogue, the inventory, the map, and loading screens.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Caption&lt;/b&gt; - 3x. Small text. Seen in the inventory and quest menus, plus the title screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ancient&lt;/b&gt; - 3x. Sheikah script, used around the map and in the Hyrule Compendium.&lt;/li&gt;&lt;li&gt;&lt;b&gt;External&lt;/b&gt; - 3x. Button prompts.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Special&lt;/b&gt; - 2.3x. Large title lettering, such as location names when you enter an area.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NormalS&lt;/b&gt; - 3x. Small text in the HUD, menus, and map.&lt;/li&gt;&lt;/ul&gt;&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;The stretch fix&lt;/font&gt;&lt;/h1&gt;With bigger fonts installed, some of the game's text boxes start stretching or squishing their text sideways. The cause is a text-scaling setting in the game's layout files.&lt;br&gt;&lt;br&gt;Under the hood, every text box in BotW's UI is a text pane in a layout file. Many of those panes have a custom user-data entry called &lt;b&gt;TextScaleOn&lt;/b&gt;, composed of two numbers. It appears that the game uses those two numbers to fit text into boxes. The first number is measured against the font's original glyph size, so when you make the glyphs 2x or 3x larger, the fitment math comes out wrong by 2x or 3x also. Thus, the text gets drawn stretched or squished.&lt;br&gt;&lt;br&gt;The fix, then, is pretty simple: for every pane that uses &lt;b&gt;TextScaleOn&lt;/b&gt;, divide that first number by each font's upscale factor, and the text comes out normal!&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Requirements&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Cemu&lt;/b&gt;&lt;br&gt;&lt;b&gt;UKMM&lt;/b&gt;&lt;br&gt;&lt;b&gt;Breath of the Wild&lt;/b&gt; - all regions are now supported!&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Install&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;1.&lt;/b&gt; If you already use BOTW HD Fonts or another font mod, disable it in UKMM first.&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; In UKMM, install the &lt;i&gt;4K HD Fonts + Stretch Fix&lt;/i&gt; package and apply.&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Copy the &lt;i&gt;UI Text Capture Resolution&lt;/i&gt; folder into Cemu's &lt;i&gt;graphicPacks&lt;/i&gt; folder.&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; In Cemu's graphic packs window, enable it under &lt;i&gt;Breath of the Wild &gt; Mods&lt;/i&gt;.&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Pick the preset that matches the Resolution you chose in the &lt;i&gt;Graphics&lt;/i&gt; pack.&lt;br&gt;&lt;br&gt;&lt;font color="#ff9a3c"&gt;&lt;b&gt;Install the fonts through UKMM only.&lt;/b&gt;&lt;/font&gt; The stretch fix edits Bootup.pack. Many other mods also edit that archive. UKMM will merge many mods' changes into one Bootup.pack; copying the files in by hand replaces the whole archive and wipes out the other mods' changes.&lt;br&gt;&lt;br&gt;&lt;b&gt;To uninstall:&lt;/b&gt; disable the package in UKMM and apply, then disable the graphic pack in Cemu. Delete the UI Text Capture Resolution folder also.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Compatibility&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Conflicts with&lt;/b&gt; other font mods and with button-UI mods that replace the same layouts. Use one or the other.&lt;br&gt;&lt;br&gt;If you still see stretched text anywhere, please post a screenshot in the comments!&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Credits&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;paeyn&lt;/b&gt; - Made &lt;a href="https://gamebanana.com/mods/331274" target="_blank"&gt;BOTW HD Fonts&lt;/a&gt;, which this is built on.&lt;br&gt;&lt;b&gt;Torphedo, bi_soy_sauce&lt;/b&gt; - Helped paeyn find the original font files for BOTW HD Fonts.&lt;br&gt;&lt;b&gt;Self Deletus&lt;/b&gt; - Created the vector Sheikah alphabet used for the Ancient font.&lt;br&gt;&lt;b&gt;N8endo&lt;/b&gt; - Made HD Icons and Map, which this mod pairs well with, and who inspired both me and paeyn.&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/4k_hd_fonts_stretch_fix.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ui_text_capture_resolution.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ui_text_capture_resolution_7d9a9.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/4k_hd_fonts_stretch_fix_110.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/4k_hd_fonts_stretch_fix_xbox_110.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ui_text_capture_resolution_11hf.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/4k_hd_fonts_stretch_fix_11hf.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/4k_hd_fonts_stretch_fix_xbox_11hf.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ui_text_capture_resolution_11hf2.zip" type="application/zip"/>
+      <category>Font</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Collector's Map - Functional Map and Minimap Icons</title>
+      <author>Sithishade</author>
+      <link>https://gamebanana.com/mods/756126</link>
+      <comments>https://gamebanana.com/mods/756126#PostsListModule</comments>
+      <guid isPermaLink="false">536d6e6e3b5f4df8d7a4c0b441d146f508d3f359</guid>
+      <pubDate>Wed, 23 Dec 2026 04:15:56 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e01f988f90.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e020625ba4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e022a3a4d4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e022edfacb.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e0236b2a9e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e02370af3d.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; memory fixes and regional support&lt;br&gt;&lt;em&gt;Feature&lt;/em&gt;: New option to show each memory's title on hover (vs. "Captured Memories")&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added support for EU and JP versions of the game&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added 11 missing bombable walls&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Memory icons no longer vanish during "Locked Mementos" (existing saves will fix themselves)&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Added missing icon for the Spring of Power memory&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed a few icons near region borders that followed the wrong tower&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Tech lab icons no longer shrink when hovered&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Tech lab icons no longer blink when the map opens zoomed out&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Hotfix: the HF version of the graphic pack fixes a bug with non-hover icons that would show seeds for most new icons&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;font color="#5ad1e6"&gt;&lt;b&gt;Collect everything you haven't found, right on the map and minimap.&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;Collector's Map adds icons to the map and minimap for the completionists out there (hi!): undiscovered shrines and towers, Korok seeds, notable chests, Medal of Honor bosses, and more. The icons behave like vanilla: you can hover over one to see what it is, and most of them disappear or fade once you've found them.&lt;br&gt;&lt;br&gt;Every category can be turned on and off separately. An optional Ubisoft-style mode will hide each region's icons until you've activated its tower.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Available icons&lt;/font&gt;&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Undiscovered shrines, DLC shrines, towers and tech labs&lt;/b&gt; - Once you find them, the vanilla icon appears so you can still teleport.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Korok seeds&lt;/b&gt; - Unfound seeds (plus the ones you've found, optionally).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Notable chests&lt;/b&gt; - Any chest containing armor, DLC gear, unique weapons, or rare treasure. Optionally, the icon can display what's in the chest on hover.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Hinox, Taluses and Molduga&lt;/b&gt; - For the Medals of Honor. They disappear when defeated.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Lynels&lt;/b&gt; - Always present when turned on, for farming purposes.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Goddess statues&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Named places&lt;/b&gt; - Unvisited ones (plus visited ones, optionally). If a place already has an icon in vanilla, the custom icon disappears once you've found it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Great Fairy Fountains&lt;/b&gt; - Missing ones (plus found ones, optionally).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Memory locations&lt;/b&gt; - Only the ones you haven't found yet.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Bombable walls&lt;/b&gt; - In testing at least, these icons only disappear once you've looted whatever's behind them.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Master Mode support&lt;/b&gt; - Master Mode chests and the Master Mode-only Lynel.&lt;/li&gt;&lt;/ul&gt;&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Options&lt;/font&gt;&lt;/h1&gt;You can configure the Collector's Map in Cemu's Graphic Packs window, under &lt;i&gt;Breath of the Wild &gt; Mods &gt; Collector's Map&lt;/i&gt;.&lt;br&gt;&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Requirements&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Cemu&lt;/b&gt;&lt;br&gt;&lt;b&gt;UKMM&lt;/b&gt;&lt;br&gt;&lt;b&gt;Breath of the Wild&lt;/b&gt; - now supports all regions!&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Install&lt;/font&gt;&lt;/h1&gt;The mod comes in two parts. You need to install both. One's a Cemu graphic pack and one's a UKMM mod.&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; In UKMM, install the &lt;i&gt;UKMM Collectors Map - Art&lt;/i&gt; zip and build.&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Unzip the &lt;i&gt;CEMU Collectors Map Patches&lt;/i&gt; folder, and place the &lt;i&gt;Collectors Map - Functional Map and Minimap Icons&lt;/i&gt; folder inside into Cemu's &lt;i&gt;graphicPacks&lt;/i&gt; folder (usually in %appdata%\Cemu\graphicPacks).&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; In Cemu's graphic packs window, enable it under &lt;i&gt;Breath of the Wild &gt; Mods&lt;/i&gt; and configure whatever options you want.&lt;br&gt;&lt;br&gt;&lt;font color="#ff9a3c"&gt;&lt;b&gt;Install the art through UKMM only.&lt;/b&gt;&lt;/font&gt; It edits Bootup.pack, which many other mods also edit. UKMM will merge multiple mods' changes into one Bootup.pack; copying the files in by hand replaces the whole archive and wipes out the other mods' changes.&lt;br&gt;&lt;br&gt;&lt;b&gt;To uninstall:&lt;/b&gt; disable the Art mod in UKMM and apply, then disable the graphic pack in Cemu and delete its folder.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Compatibility&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Works with&lt;/b&gt; &lt;a href="https://gamebanana.com/mods/33468"&gt;HD Icons and Map&lt;/a&gt; (put Collector's Map above it in UKMM) and &lt;a href="https://gamebanana.com/mods/756086" target="_blank"&gt;4K HD Fonts + Stretch Fix&lt;/a&gt;. (I definitely recommend both!)&lt;br&gt;&lt;br&gt;&lt;b&gt;May conflict with&lt;/b&gt; other mods that change the map icons or patch the game's map code.&lt;br&gt;&lt;br&gt;If an icon doesn't show, doesn't disappear, or shows in the wrong place, please post a screenshot in the comments!</description>
+      <media:content url="https://files.gamebanana.com/mods/cemu_collectors_map_-_patches.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ukmm_collector_s_map_-_art.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/cemu_collectors_map_-_patches_25ef3.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/cemu_11_collectors_map_-_functional_map_and_minimap_icons.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ukmm_11_collector_s_map_-_functional_map_and_minimap_icons_-_art_110.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/cemu_11hf_collectors_map_-_functional_map_and_minimap_icons.zip" type="application/zip"/>
+      <category>Maps</category>
+      <category>Maps</category>
+    </item>
+    <item>
+      <title>Royal Guard Uniform - Hyrule Rebalanced</title>
+      <author>Quonton</author>
+      <link>https://gamebanana.com/mods/760677</link>
+      <comments>https://gamebanana.com/mods/760677#PostsListModule</comments>
+      <guid isPermaLink="false">ddcb13c29327d81fb71808def62c40f45daf05ef</guid>
+      <pubDate>Mon, 21 Dec 2026 08:20:48 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b28e0dda87c1.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b28e0b177eac.jpg"/&gt;&lt;br&gt;The Royal Guard uniform with a Rito-ish twist. &lt;br&gt;&lt;br&gt;Can be bought at the Snowfield Stable by Beetle.&lt;br&gt;&lt;br&gt;~~~~~~~~~~~~~~~~~~&lt;br&gt;&lt;br&gt;I updated the amazing Royal Snow Gear mod! (Link Here:https://gamebanana.com/mods/389470)&lt;br&gt;This version is intended to be used with Hyrule Rebalanced, as the armor has been balanced around that mod&lt;br&gt;&lt;br&gt;The armor is both upgradable and dyeable&lt;br&gt;&lt;br&gt;I hope people enjoy my work!&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/snowy_guard_gear_rebalanced.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/snowy_guard_gear_rebalanced_7e81f.zip" type="application/zip"/>
+      <category>Upper</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>The Rise of the Phantoms</title>
+      <author>Little Zelda guy</author>
+      <link>https://gamebanana.com/mods/760331</link>
+      <comments>https://gamebanana.com/mods/760331#PostsListModule</comments>
+      <guid isPermaLink="false">7a5561be5a9d51e2d16b4d500ac2a85b8723edec</guid>
+      <pubDate>Sun, 20 Dec 2026 18:53:34 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b281ff521d2d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2820042c13a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2822fa4165b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b28237843a11.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b28238900d12.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b28239e8ff59.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2823b210af6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2823d452a82.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2823efc5b5e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2823fed5e4f.jpg"/&gt;&lt;br&gt;&lt;span class="RedColor"&gt;Note:&lt;/span&gt; My mods from here on out will have a storyline or a connected lore between them, so I'll let you know when the mods are cannon. This one is. This series is going to be named: The Forgotten War.&lt;br&gt;So I would kindly reccomend you pay special attention to lore descriptions, dialogues, and notebooks from here on out. The mods that are already part of this series are The Twilight Island and Horrors of Hyrule, and for better understanding of the story bits found throughout this chapter, I would reccomend playing The Twilight Island. Thanks again for the support, everyone!&lt;br&gt;&lt;br&gt;This mod adds a new quest to the game, it starts off with a stone sign in the temple of time that teleports you to the phantom trial, a trial waiting for a hero in the phantom realm. In this trial you will fight your way through waves of phantom monsters and learn that they all serve a king, and that they are keeping the ancient phantom sage's weapons with them. In this trial, be sure to explore well the room, as there are diaries and an armor set waiting to be found.&lt;br&gt;&lt;br&gt;After you complete this trial, the Phantom King himself (which is a green ghostly version of phantom ganon from ocarina of time) will call you to meet him at mekar island.&lt;br&gt;And when you enter mekar island, a cutscene will play and you will fight the phantom spirit/king along with its demon stals. This fight is a whole new fight with new animations, enemy AI, and mechanics, so it's really fun.&lt;br&gt;After you defeat the Phantom King, another cutscene will play explaining a little more of the story, and then you will receive the Phantom Spirit set (green ghostly phantom ganon set) with gorgeous visuals, stunning effects, new animations and new movement. You will also receive the phantom trident, which shoots out farosh's electric balls and has a custom charging animations.&lt;br&gt;&lt;br&gt;Big thanks to SaltySalty, even though he's not around anymore, the whole idea of this mod came from him, after I saw some phantom ganon unreleased mods on his youtube channel, and got this idea, and remade it from scratch, adding a lot of new elements.</description>
+      <media:content url="https://files.gamebanana.com/mods/the_rise_of_the_phantoms.bnp" type="application/octet-stream"/>
+      <category>Quests</category>
+      <category>Quests</category>
+    </item>
+    <item>
+      <title>Streamlined Repetitive Events</title>
+      <author>Vaccaria</author>
+      <link>https://gamebanana.com/mods/760233</link>
+      <comments>https://gamebanana.com/mods/760233#PostsListModule</comments>
+      <guid isPermaLink="false">099ec253907d8f15be91ed5c1da6972c993294ec</guid>
+      <pubDate>Sun, 20 Dec 2026 16:10:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b27ed083e1f2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b27ed0c03331.jpg"/&gt;&lt;br&gt;This is a collection of mods that greatly speeds up repetitive events in the game.&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Koroks no longer have dialogue, and give you the seed instantly.&lt;/li&gt;&lt;li&gt;Shrines have had their cutscenes for opening, entering, exiting, and completing the shrine shortened.&lt;/li&gt;&lt;li&gt;Chests no longer have an animation to open.&lt;/li&gt;&lt;li&gt;Shops no longer thank you for buying or selling, and there's no longer a price confirmation. Please note this also applies to singular items, which means you instantly buy or sell things like armor without a prompt if you have enough money.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;There are several other repetitive events I've chosen not to make a mod for because they already exist, so I'll list them here for your convenience.&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/290840"&gt;Guaranteed amiibo items from chests&lt;/a&gt;, removing the need for save scumming if you want the exclusive items.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/427201"&gt;Faster Trial of the Sword transitions&lt;/a&gt; between each stage of the trials. &lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/49852"&gt;Faster Great Fairy cutscenes&lt;/a&gt; when upgrading armor.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/436867"&gt;Faster cooking cutscene&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/358920"&gt;No pre-recorded cutscenes&lt;/a&gt;, including the blood moon cutscene.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/525488"&gt;No drop animation&lt;/a&gt; for getting runes, unlocking towers, or upgrading the slate. This overlaps with the faster main quests mod below, but can be used as a standalone if you don't want the broader changes of that mod, or if the changes from that mod are incompatible with your modpack.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/353164"&gt;Faster new item notification&lt;/a&gt; when picking up things. The original mod has been taken down, I've reuploaded it as a part of this mod.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/502731"&gt;No control tutorials&lt;/a&gt; for moving, using a sword, shield, bow, etc. when starting the game. Does not remove control tutorials in shrines.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/415792"&gt;Faster warping animation&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/705967"&gt;Faster Hestu upgrading&lt;/a&gt; by allowing bulk upgrades.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/704309"&gt;Faster Goddess Statue upgrading&lt;/a&gt; by allowing bulk upgrades.&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/mods/721695"&gt;Faster main quests&lt;/a&gt;, including memory cutscenes, dialogue, and more. This contains a lot of changes, and likely will conflict with larger mods, use with caution.&lt;/li&gt;&lt;/ul&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/quickkorokseeds.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/quickshrines.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/quickchests.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmerchants.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/disablenewitemsnotifications.bnp" type="application/octet-stream"/>
+      <category>Other/Misc</category>
+      <category>Other/Misc</category>
+    </item>
+    <item>
+      <title>Reactive HUD</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/754266</link>
+      <comments>https://gamebanana.com/mods/754266#PostsListModule</comments>
+      <guid isPermaLink="false">26020062f66a81fc35b3883dca4e5d3d26c7efb3</guid>
+      <pubDate>Mon, 14 Dec 2026 22:25:40 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1afd6709d74.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1afd67a4e03.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; version 4&lt;br&gt;&lt;p&gt;Added settings&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;strong&gt;Reactive HUD&lt;/strong&gt; shows hearts after damage or healing, weather and temperature when conditions change, and equipment icons and D-pad hints when used. Each element stays visible for six seconds, fading out during the final second. Keep HUD Mode set to &lt;strong&gt;Normal&lt;/strong&gt;.&lt;br&gt;&lt;br&gt;&lt;ol&gt;&#13;
+&lt;li&gt;Download and extract the ZIP for each mod you want to use.&lt;/li&gt;&#13;
+&lt;li&gt;Copy each extracted &lt;code&gt;BreathOfTheWild_...&lt;/code&gt; folder into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder. Each mod folder should contain its own &lt;code&gt;rules.txt&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;li&gt;In Cemu, open &lt;strong&gt;Options → Graphic Packs → The Legend of Zelda: Breath of the Wild → Mods&lt;/strong&gt; and enable the packs you want.&lt;/li&gt;&#13;
+&lt;li&gt;Launch the game. If it was already running when you copied the files, restart it once so Cemu can load them.&lt;/li&gt;&#13;
+&lt;/ol&gt;&#13;
+These packs are for &lt;strong&gt;Breath of the Wild on Wii U, version 1.5.0 (v208)&lt;/strong&gt;. You can use each pack independently or enable all three together. UKMM is optional.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/reactive_hud_80370.zip" type="application/zip"/>
+      <category>UI</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Diamond Hair for Linkle</title>
+      <author>CinderBlock</author>
+      <link>https://gamebanana.com/mods/751873</link>
+      <comments>https://gamebanana.com/mods/751873#PostsListModule</comments>
+      <guid isPermaLink="false">386ad5f78cd0b7ae0cd0d78720635a76834ab15d</guid>
+      <pubDate>Mon, 14 Dec 2026 05:06:58 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b153a76ea0b4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b153a8198617.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Fixed Normals&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: Replaced the hair normals, which had been left untouched, causing minor texture inconsistencies.&lt;br&gt;&lt;hr&gt;&lt;br&gt;The hair Linkle has when wearing the diamond circlet is simply my favorite, and i often found myself switching to it while exploring, even when another armor piece would benefit me more.&lt;br&gt;&lt;br&gt; A while back i attempted to turn this hairstyle into the default one of Linkle, much like what &lt;a href="https://gamebanana.com/members/2164950"&gt;Benna96&lt;/a&gt; did, with the Logical Braids mod. Unfortunately i encountered a hiccup, and decided to abandon the idea.&lt;br&gt;&lt;br&gt; This mod was made in an hour and i not in any way shape or form an attempt at delivering the request of &lt;a href="https://gamebanana.com/members/2611645"&gt;Daemonwii&lt;/a&gt;, it is simply a taste of what a full mod could be like in the future.&lt;br&gt;&lt;br&gt; Have fun! And consider taking a look at &lt;a href="https://gamebanana.com/members/2611645"&gt;Daemonwii&lt;/a&gt;'s Request in case you wish to tackle this challenge yourself.&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;a href="https://gamebanana.com/requests/100520"&gt;&gt;&gt;&gt;REQUEST&lt;&lt;&lt;&lt;/a&gt;&lt;/h1&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/diamondhairforlinkle_11.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/diamondhairforlinkle.bnp" type="application/octet-stream"/>
+      <category>Linkle</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Durability Tooltip UI</title>
+      <author>ajsea1sy</author>
+      <link>https://gamebanana.com/mods/704317</link>
+      <comments>https://gamebanana.com/mods/704317#PostsListModule</comments>
+      <guid isPermaLink="false">9636498e76a66a6a0e2b8c6ab831f005cbb8c80f</guid>
+      <pubDate>Sun, 13 Dec 2026 14:06:49 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7fd7f36c871.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7f82aeb9e10.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7f82ae8b397.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7f82aed39d4.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; 1.0.4&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: Changed inconsistencies with the name, all instances of "Durability UI" should appear as "Durability Tooltip UI"&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: .asm patch properly named&lt;br&gt;&lt;em&gt;Optimization&lt;/em&gt;: Made brackets conditional (r10), via flags 1 = yes or 0 = no&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed Durability-Only config option appearing as "#]", it will now appear as "#"&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed a rare edge-case crashing in the inventory or the tooltip dissapearing completely by making sure game knows where the tooltip text ends.&lt;br&gt;&lt;hr&gt;&lt;br&gt;This is a heavily modified and improved version of &lt;a href="https://gamebanana.com/mods/49876"&gt;dragbe's Durability UI&lt;/a&gt;, with &lt;a class="MemberLink" href="https://gamebanana.com/members/2712563" data-id="member_2712563"&gt;Grherihar&lt;/a&gt;'s changes aswell. Support them too!&lt;br&gt;&lt;br&gt;A simple patch that gives you a little more precise stats on your weapon's well-being. But only in the Equipment Quick menu.</description>
+      <media:content url="https://files.gamebanana.com/mods/durability_tooltip_ui_103_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/durability_tooltip_ui_104.zip" type="application/zip"/>
+      <category>Inventory</category>
+      <category>UI</category>
+    </item>
+  </channel>
+</rss>

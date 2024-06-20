@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GameBanana - The Legend of Zelda: Tears of the Kingdom</title>
+    <description>GameBanana - The Legend of Zelda: Tears of the Kingdom</description>
+    <link>https://gamebanana.com/games/7617</link>
+    <atom:link rel="alternate" type="text/html" href="https://gamebanana.com/games/7617"/>
+    <atom:link rel="self" type="application/atom+xml" href="http://"/>
+    <image>
+      <url>https://images.gamebanana.com/static/img/favicon/favicon.ico</url>
+      <title>GameBanana - The Legend of Zelda: Tears of the Kingdom</title>
+      <link>https://gamebanana.com/games/7617</link>
+    </image>
+    <item>
+      <title>Zonai Conduit</title>
+      <author>eudaemon</author>
+      <link>https://gamebanana.com/mods/768783</link>
+      <comments>https://gamebanana.com/mods/768783#PostsListModule</comments>
+      <guid isPermaLink="false">c580488a2c1ad360913f636d60e4321d33cfc4d5</guid>
+      <pubDate>Sat, 02 Jan 2027 08:37:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b38b6f1439e1.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b38b6e0d1884.jpg"/&gt;&lt;br&gt;Allows Link's Energy Cell to recharge while Zonai devices are actively draining it.&lt;br&gt;&lt;br&gt;&lt;b&gt;How It Works&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Bypasses the post-drain recharge lockout so recharge can run alongside active device drain.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;b&gt;Requirements &amp;amp; Compatibility&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Game Version:&lt;/b&gt; 1.4.3 only (ExeFS patch; build-specific).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Installation:&lt;/b&gt; Requires &lt;b&gt;TKMM&lt;/b&gt; to merge and apply.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;b&gt;Testing &amp;amp; Notes&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Tested on Ryujinx and Recomp.&lt;/li&gt;&lt;li&gt;Still disables zonai devices if you run out.&lt;/li&gt;&lt;/ul&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/zonai-conduit-v001.7z" type="application/x-7z-compressed"/>
+      <category>Player</category>
+      <category>Effects</category>
+    </item>
+    <item>
+      <title>Shinobi no Satori</title>
+      <author>Catzy123</author>
+      <link>https://gamebanana.com/mods/641335</link>
+      <comments>https://gamebanana.com/mods/641335#PostsListModule</comments>
+      <guid isPermaLink="false">cc6f09c8ac0f900f6eed8dcd4e29aec734f29ad4</guid>
+      <pubDate>Sat, 02 Jan 2027 06:08:46 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/694a82c1cec3e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd38eb2e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd3b9624.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd365a23.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd367669.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd364f84.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd36b2a1.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd39f91f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd36677c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd361a8d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd36f0b0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd384776.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd3a1980.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd39fd6f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd3a25d4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694aabd39f89a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694ac25134432.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694ac6cab1f05.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/694ac74da6ff8.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/699b5abfbd326.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; New option and Fixes&lt;br&gt;&lt;em&gt;Feature&lt;/em&gt;: Added a option to allow double jumping inside Shrines&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Updated the ELink file, meaning some bugged visuals shouldnt be bugged anymore&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed Small visual bug when repeatedly jumping in a row&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Small run speed consistancy fix for when running without a weapon (wasnt really noticeable)&lt;br&gt;&lt;hr&gt;&lt;br&gt;Shinobi Mod that turns Link into a Real Shinobi, took a ton of time and effort and learning and creativity to make this but now its complete.&lt;br&gt;&lt;br&gt;Once you wear a specific armor piece- Link gains abilities, i will List what each armor piece gives for a ability&lt;br&gt;&lt;br&gt;&lt;h1&gt;                                      &lt;span class="GreenColor"&gt;        UPDATE&lt;/span&gt;&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;The Sword Equip and Unequip has Improved Visuals&lt;/li&gt;&lt;/ul&gt;&lt;img src="https://files.gamebanana.com/bitpit/equip.gif"&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Now works on Switch with Version &lt;span class="GreenColor"&gt;1.1.0 - 1.4.3&lt;/span&gt; With Tkmm and also without Tkmm (tested)&lt;/li&gt;&lt;li&gt;Talisman effect is now&lt;span class="GreenColor"&gt; standalone&lt;/span&gt;, so the yiga will keep their Red Talisman always&lt;/li&gt;&lt;li&gt;The World &lt;span class="GreenColor"&gt;doesnt pause&lt;/span&gt; anymore when De/Activating the Master Sword&lt;/li&gt;&lt;li&gt;Added &lt;span class="GreenColor"&gt;Speed Wind effect&lt;/span&gt; lines to all the Shinobi actions (like running and double jumping, more visible while in shadows)&lt;/li&gt;&lt;li&gt;Fixed all Bugs like the &lt;span class="GreenColor"&gt;T-posing during backflip&lt;/span&gt; and the Raurus arm glow after every cutscene&lt;/li&gt;&lt;li&gt;Landing in Water also &lt;span class="GreenColor"&gt;resets&lt;/span&gt; double jumps now&lt;/li&gt;&lt;li&gt;No Double Jumps in &lt;span class="RedColor"&gt;Shrines&lt;/span&gt; anymore -_-&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;Shinobi Mask-&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;img src="https://files.gamebanana.com/bitpit/tp.gif"&gt;&lt;br&gt;A headband that gives temporary Sheikah knowledge.&lt;br&gt;it grants the &lt;span class="GreenColor"&gt;ability to double jump, air dodge with&lt;/span&gt; &lt;b&gt;&lt;u&gt;L&lt;/u&gt;&lt;/b&gt;&lt;span class="GreenColor"&gt;, or leap forward with&lt;/span&gt; &lt;b&gt;&lt;u&gt;A&lt;/u&gt;&lt;/b&gt;&lt;span class="GreenColor"&gt;, the hood can be lowered by double-tapping&lt;/span&gt; &lt;b&gt;&lt;u&gt;A&lt;/u&gt;&lt;/b&gt; &lt;span class="GreenColor"&gt;while standing still and holding&lt;/span&gt; &lt;u&gt;&lt;b&gt;B&lt;/b&gt;&lt;/u&gt; (The Hylian Hood can also be lowered this way).&lt;br&gt;It &lt;span class="GreenColor"&gt;Enables&lt;/span&gt; Master Sword Beams without full health too.&lt;br&gt;&lt;img src="https://files.gamebanana.com/bitpit/tp2.gif"&gt;&lt;br&gt;It also gives Link a whole Sheikah movement overhaul like with my other mod &lt;a href="https://gamebanana.com/mods/450989"&gt;Sheikah Techniques&lt;/a&gt; but its not as much.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;Shinobi Chest Guard-&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;img src="https://files.gamebanana.com/bitpit/ms_e91a9.gif"&gt;&lt;br&gt;An ancient chest piece made of Sheikah wisdom and &lt;br&gt;Zonai power, its fabric is torn and worn, yet it lets the&lt;br&gt;wearer &lt;span class="GreenColor"&gt;unleash the Master Sword's true power by&lt;br&gt;holding&lt;/span&gt; &lt;u&gt;&lt;b&gt;ZL&lt;/b&gt;&lt;/u&gt; &lt;span class="GreenColor"&gt;while standing still and double-tapping&lt;/span&gt; &lt;u&gt;&lt;b&gt;A&lt;/b&gt;&lt;/u&gt;&lt;br&gt;It has Master Sword beam dmg &lt;span class="GreenColor"&gt;up&lt;/span&gt; too.&lt;br&gt;&lt;br&gt;&lt;b&gt;The Zonai and Sheikah arm are also both &lt;span class="GreenColor"&gt;Reactive&lt;/span&gt; to the new abilities.&lt;/b&gt;&lt;br&gt;&lt;br&gt;(The sword goes into the Ultimate form, 60 Dmg but still breakable)&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&lt;b&gt;Shinobi Tight's-&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;img src="https://files.gamebanana.com/bitpit/wr_a676c.gif"&gt;&lt;br&gt;Sheikah wisdom is mixed with Zonai power in these &lt;br&gt;tights, enabling the wearer to sprint swiftly&lt;br&gt;&lt;span class="GreenColor"&gt;across the surface of water.&lt;/span&gt;&lt;br&gt;It &lt;span class="GreenColor"&gt;prevents&lt;/span&gt; fall dmg too.&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;h1&gt;&lt;b&gt;How do you get the armor?&lt;/b&gt;&lt;/h1&gt;Once you get the PurahPad inside your inventory, you will automatically get a quest when you are in game, follow the quest and you will obtain it.&lt;br&gt;&lt;br&gt;&lt;b&gt;And once you beat the quest you will get a Talisman that will give the same abilities also to some Vanilla Armor&lt;/b&gt;&lt;br&gt;&lt;br&gt;And if you sell the armor then you can buy it again in &lt;span class="GreenColor"&gt;CeCe’s&lt;/span&gt; shop.&lt;br&gt;&lt;br&gt;&lt;b&gt;How Compatible is the mod?&lt;/b&gt;&lt;br&gt;This mod is mostly standalone and works with everything if placed at the top of TKMM. &lt;b data-path-to-node="1" data-index-in-node="87"&gt;&lt;span class="RedColor"&gt;However&lt;/span&gt;&lt;/b&gt;, because it uses a custom ASB file to control its unique animations, it will clash with big mods like Challenge Mode or DAR. Since ASB files are a nightmare to merge manually, those mods will likely lose some of their animation or attack edits if used together. Same with Ainb- but that file controls more like abilities like other Armor ability mods&lt;br&gt;&lt;br&gt;For Sheikah Techniques, you shouldn't play them together, it will feel messy, i recommend to chose only one or the other here.&lt;br&gt;&lt;br&gt;&lt;hr&gt;&lt;h1 class="SelectedElement"&gt;&lt;b&gt;The Mod Supports both &lt;span class="GreenColor"&gt;English and German&lt;/span&gt;, and for Game versions its only &lt;span class="GreenColor"&gt;1.1.0 - 1.4.3&lt;/span&gt; Both with and without Tkmm and on Switch (Tested)&lt;/b&gt;&lt;/h1&gt;&lt;span class="RedColor"&gt;Install Insturctions&lt;/span&gt;:&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Emulator&lt;/span&gt;: Open the zip file and then right click totk and place the mod in Mod Data Location&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Switch&lt;/span&gt;: Open the zip and search the "romfs" folder and place it in "atmosphere\content\0100F2C0115B6000" on your sdcard, and then search the exefs folder and convert the .pxhtxt file for the version you're playing on with &lt;a href="https://github.com/3096/ipswitch" target="_blank"&gt;ipswitch&lt;/a&gt; and make sure you're on atmosphere 1.12.1 or higher. (TKMM would do this all automatically)&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;To merge with other mods&lt;/span&gt;, download the mod merger: &lt;a href="https://gamebanana.com/linkfilter?url=https%3A%2F%2Ftotkmods.github.io%2Ftkmm%2Fdownloads%2F&amp;follow=true" target="_blank"&gt;TKMM&lt;/a&gt;&lt;br&gt;&lt;br&gt;Theres also options for different talisman color or disable the Glow/God-Voices/Cape, but for that you will need to install the .tkcl with &lt;a href="https://gamebanana.com/tools/17165"&gt;TKMM&lt;/a&gt;.&lt;br&gt;&lt;br&gt;&lt;b&gt;Watch the whole Video if you want to see everything that the Armor does but there's two small things i didn't say and that's that Link is also able to Jump cancel out of Sword Flurry Rushes and that 2 Handed Swords are faster.&lt;/b&gt;&lt;br&gt;&lt;br&gt;My &lt;a href="https://ko-fi.com/catzy123" target="_blank"&gt;Ko-fi&lt;/a&gt;, if you want to support me making more mods like these &lt;br&gt;&lt;br&gt;Have fun with the mod!</description>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_87a9f.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_2e376.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_b6f0a.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_da118.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_be2bb.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_153bf.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_0e8ca.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_-_english.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_-_german.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_06c9e.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/shinobi_no_satori_62e1a.rar" type="application/vnd.rar"/>
+      <category>Armor set</category>
+      <category>Models</category>
+    </item>
+    <item>
+      <title>See Enemy HP using Champions Leathers</title>
+      <author>Minus Ten</author>
+      <link>https://gamebanana.com/mods/768510</link>
+      <comments>https://gamebanana.com/mods/768510#PostsListModule</comments>
+      <guid isPermaLink="false">64cacf1f6ddebca538d0dd19cc499361a55c5320</guid>
+      <pubDate>Fri, 01 Jan 2027 23:38:51 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b383902e14df.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b3838f415884.jpg"/&gt;&lt;br&gt;Tested on Ryujinx and Switch on 1.4.3. I am conflicted, I originally asked AI to see if it was possible to show enemy HP, it told me how to do it, I tried it and failed and then it told me how to fix it, so did I really make it?</description>
+      <media:content url="https://files.gamebanana.com/mods/see_enemy_hp_with_champion_s_leathers.7z" type="application/x-7z-compressed"/>
+      <category>Gameplay</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>Hearty Durian in Tears of the Kingdom</title>
+      <author>Maxas</author>
+      <link>https://gamebanana.com/mods/768339</link>
+      <comments>https://gamebanana.com/mods/768339#PostsListModule</comments>
+      <guid isPermaLink="false">f3513970a5ac0265638f915e209b310890deb741</guid>
+      <pubDate>Fri, 01 Jan 2027 18:54:45 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37f4d03e033.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37f3ce6e185.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37f3dbcaf3f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37f3ec48c8e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37f3efd7bb8.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37f3e9afd4f.jpg"/&gt;&lt;br&gt;The &lt;b&gt;Hearty Durian&lt;/b&gt; was one of the best cooking ingredients in Breath of the Wild, but it never made it into Tears of the Kingdom. This mod adds it back as a &lt;b&gt;new item&lt;/b&gt;. It does not replace anything.&lt;br&gt;&lt;br&gt;&#13;
+&lt;h2&gt;What you get&lt;/h2&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;&lt;b&gt;Fruit&lt;/b&gt;&lt;br&gt;Hearty Durian and Roasted Hearty Durian with their original BOTW models, textures and icons.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;72 durian trees&lt;/b&gt;&lt;br&gt;They stand at their original BOTW locations, most of them in the Faron region. You can chop them down, and you can pick, hold and fuse the fruit.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Cooking like in BOTW&lt;/b&gt;&lt;br&gt;You get a full recovery plus 4 extra yellow hearts per durian, so 2 durians give you 8 and 5 give you 20.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Hyrule Compendium entry&lt;/b&gt;&lt;br&gt;It comes with the original BOTW picture. You can also register it with the camera.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;All 14 game languages&lt;/b&gt;&lt;br&gt;Names and descriptions come from BOTW where possible. Japanese, Korean and Chinese were translated by Claude.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;h2&gt;Supported versions&lt;/h2&gt;&#13;
+The mod supports &lt;b&gt;1.0.0, 1.1.0, 1.1.1, 1.2.0 and 1.2.1&lt;/b&gt;. It was briefly tested in game on all of them using Ryujinx, but not on a real Switch.&lt;br&gt;&lt;br&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;TKMM itself needs 1.1.0 or newer, so use the manual version on 1.0.0.&lt;/li&gt;&#13;
+&lt;li&gt;Newer versions like 1.4.x are untested. Do not use the manual version there. The TKMM version may work.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;h2&gt;Important&lt;/h2&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;&lt;b&gt;Use only ONE of the two downloads.&lt;/b&gt; Either the TKMM version or the manual version, never both.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Changed your game version? Hit Merge again in TKMM.&lt;/b&gt; With an old merge the durian shows up as MsgNotFound and you can fall through the ground near the trees.&lt;/li&gt;&#13;
+&lt;li&gt;The manual version conflicts with mods that edit the same files, like item tables, texts and some map files. Use the TKMM version in that case.&lt;/li&gt;&#13;
+&lt;li&gt;Materials after No. 205 in the Compendium move up by one number.&lt;/li&gt;&#13;
+&lt;li&gt;Back up your save before installing, just in case.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;i&gt;Corrections for the Japanese, Korean and Chinese texts are welcome!&lt;/i&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/totk_durian_manual.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/totk_durian_tkmm.zip" type="application/zip"/>
+      <category>Item</category>
+      <category>Item</category>
+    </item>
+    <item>
+      <title>Buliara Unleashed</title>
+      <author>ZombeeRitual</author>
+      <link>https://gamebanana.com/mods/767817</link>
+      <comments>https://gamebanana.com/mods/767817#PostsListModule</comments>
+      <guid isPermaLink="false">1b994abd8f80e77c91ce06f52ecb9306ed40fa53</guid>
+      <pubDate>Fri, 01 Jan 2027 00:19:24 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b37280840694.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b372ad3822fc.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b372ad3b0284.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b372ad3cb150.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b372ad40e27b.jpg"/&gt;&lt;br&gt;I saw that Buliara still hadn't received any love, so I made this mod as one of my first attempts. I tried to keep her musculature as best I could with some other additions. It ain't perfect, so expect clipping in some of her animations. I still haven't been able to really monitor the physics in game since she's mostly standing guard so expect fixes for that later. &lt;br&gt;&lt;br&gt;As usual, I have only tested in 1.2.1 and not any other versions. I tested on Eden and her model loaded in fine. If you spot any issues, feel free to let me know and I'll try to resolve. &lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/buliara_v1_20631.7z" type="application/x-7z-compressed"/>
+      <category>NPC</category>
+      <category>Models</category>
+    </item>
+    <item>
+      <title>Quick Meals</title>
+      <author>JuicyDumper</author>
+      <link>https://gamebanana.com/mods/764398</link>
+      <comments>https://gamebanana.com/mods/764398#PostsListModule</comments>
+      <guid isPermaLink="false">9de58311b6588a4eccb4721db584653538088b63</guid>
+      <pubDate>Thu, 31 Dec 2026 21:47:25 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8af1f53.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8b23b05.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8b2aee5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8acedf8.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8ad6f96.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8a8e29b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8b18a4e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36ff8ae3714.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Food and Drink Confirmation Fixes&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed the confirmation prompt showing the right stick instead of A next to Select when your hearts are full or blocked by gloom.&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Pressing Y no longer closes the confirmation or interrupts an answer. Pressing A and Y together won't confirm by accident.&lt;br&gt;&lt;hr&gt;&lt;br&gt;I always thought it was odd that you could quickly switch weapons, shields and materials, but had to open your inventory every time you wanted to eat something.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+Quick Meals adds a food menu to D-Pad Down that works just like the other quick menus. Hold Down to browse your food and elixirs, then release to consume. Tapping Down retains its normal functionality, including whistling.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;h3&gt;Features&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;Native-style quick menu using the game's existing interface.&lt;/li&gt;&#13;
+&lt;li&gt;Animated heart recovery previews.&lt;/li&gt;&#13;
+&lt;li&gt;Food effects, buff durations, stamina recovery and bonus hearts displayed directly in the menu.&lt;/li&gt;&#13;
+&lt;li&gt;Sort by pouch order, healing or effect.&lt;/li&gt;&#13;
+&lt;li&gt;Additional Food Columns sorting with Material Columns installed.&lt;/li&gt;&#13;
+&lt;li&gt;Confirmation prompts when already at full health.&lt;/li&gt;&#13;
+&lt;li&gt;Native eating and drinking sounds.&lt;/li&gt;&#13;
+&lt;li&gt;Localization support.&lt;/li&gt;&#13;
+&lt;li&gt;Preserves normal whistling functionality.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h3&gt;Controls&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;&lt;b&gt;Hold D-Pad Down&lt;/b&gt; - Open Quick Meals.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Right Stick&lt;/b&gt; - Browse food and elixirs.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Release D-Pad Down&lt;/b&gt; - Eat or drink.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Y&lt;/b&gt; - Change sorting.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;B&lt;/b&gt; - Cancel.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;b&gt;Tap D-Pad Down&lt;/b&gt; - Whistle as usual.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&#13;
+&lt;h3&gt;Compatibility&lt;/h3&gt;&#13;
+Requires Tears of the Kingdom 1.4.3 or 1.2.1.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+Developed for TotK PC Recomp and Nintendo Switch hardware (Atmosphere). Tested with Recomp 0.5.4. Emulator compatibility is currently unverified.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+Works standalone and includes support for Better Inventory, Material Columns, Fast Quick Menu, The Second Quest and Linkle. No additional mods required.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;h3&gt;Installation&lt;/h3&gt;&#13;
+&#13;
+&lt;b&gt;PC Recomp&lt;/b&gt;&lt;br&gt;&#13;
+Extract the Quick Meals folder into your Recomp mods directory and allow the game to rebuild when prompted.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;b&gt;Nintendo Switch (Atmosphere)&lt;/b&gt;&lt;br&gt;&#13;
+Extract the atmosphere folder from the Switch download to the root of your SD card, merging with the existing folder.&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;b&gt;Download only the version for your platform.&lt;/b&gt;&lt;br&gt;&lt;br&gt;&#13;
+&#13;
+&lt;h3&gt;Development&lt;/h3&gt;&#13;
+Developed with AI coding assistance. Source code is included as a separate download.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-050-totk-143-recomp.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-050-totk-143-switch.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-050-source.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-04-totk-143_d6c4a.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-04-source_9ff23.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-060-totk-121-143-recomp.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-060-totk-121-143-switch.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-060-source.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-061-totk-121-143-recomp.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-061-source.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-061-totk-121-143-switch.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-070-source.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-070-totk-121-143-switch.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-070-totk-121-143-recomp.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-071-totk-121-143-switch_1e727.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-071-source_be68d.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/quickmeals-071-totk-121-143-recomp_4528b.zip" type="application/zip"/>
+      <category>Gameplay</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>HD Ground Color Fix for HDTexture Pack</title>
+      <author>Neimex23</author>
+      <link>https://gamebanana.com/mods/767545</link>
+      <comments>https://gamebanana.com/mods/767545#PostsListModule</comments>
+      <guid isPermaLink="false">bfc1bf8909de0d0c3c165e0f607f618da488986e</guid>
+      <pubDate>Thu, 31 Dec 2026 16:43:24 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b3683fa61a55.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36836c46890.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b36832df0d01.jpg"/&gt;&lt;br&gt;Playing TotK Recomp with the HD/4K texture pack and seeing a strange pink/purple pattern on sand, snow and other ground? This fixes it.&lt;br&gt;&lt;br&gt;WHAT WAS WRONG&lt;br&gt;&lt;br&gt;The pack's ground texture file (MaterialAlb.txtg, 121 textures in one) has a colour shift baked in. On sand and snow it is a pink band along one edge, with a green tint on the rest. The ground repeats that texture, so the band turns into a pattern. It is not a bug in the port.&lt;br&gt;&lt;br&gt;WHAT THIS DOES&lt;br&gt;&lt;br&gt;- Corrects the colour of all 121 ground textures, using the game's original texture as reference&lt;br&gt;&lt;br&gt;- Keeps the pack's 2048x2048 resolution and detail&lt;br&gt;&lt;br&gt;- Changes only that one file&lt;br&gt;&lt;br&gt;REQUIREMENTS&lt;br&gt;&lt;br&gt;- TotK Recomp (made and tested on 0.6.0, game version 1.4.3)&lt;br&gt;&lt;br&gt;- The HD/4K texture pack, already installed: [https://gamebanana.com/mods/616822]&lt;br&gt;&lt;br&gt;NOTES&lt;br&gt;&lt;br&gt;- Only ground textures are corrected, not rocks, objects or characters.&lt;br&gt;&lt;br&gt;- Not tested on emulators.&lt;br&gt;&lt;br&gt;- The installer is a plain-text PowerShell script (fix.ps1), so you can read it before running it.&lt;br&gt;&lt;br&gt;CREDITS&lt;br&gt;&lt;br&gt;- [&lt;a class="MemberLink" href="https://gamebanana.com/members/2480324" data-id="member_2480324"&gt;HDTexturePacks&lt;/a&gt;: HD/4K texture pack&lt;br&gt;&lt;br&gt;- Nintendo: original textures&lt;br&gt;&lt;br&gt;- valentderah and contributors: TotK Recomp&lt;br&gt;&lt;br&gt;- Arm: astcenc texture encoder&lt;br&gt;&lt;br&gt;- Diagnosis, colour correction and installer made with Claude Code&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/hd-ground-color-fix.zip" type="application/zip"/>
+      <category>Visual Overhaul</category>
+      <category>Visual Overhaul</category>
+    </item>
+    <item>
+      <title>Paya - Extra Thicc Edition</title>
+      <author>ZombeeRitual</author>
+      <link>https://gamebanana.com/mods/765001</link>
+      <comments>https://gamebanana.com/mods/765001#PostsListModule</comments>
+      <guid isPermaLink="false">9af9d434feac5753367af54a0a60cb22b58c6ed1</guid>
+      <pubDate>Wed, 30 Dec 2026 22:25:17 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b31f890dda37.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b31f890b2fb6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b31f890a3ff5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b31f890d28d2.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Paya Unbound&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed breast mesh clipping through the front neckline and under-bust during movement and animations.&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: Adjusted breast physics for 30 FPS to feel firmer and more cohesive, reducing excessive wobble along the upper chest while keeping natural bounce.&lt;br&gt;&lt;em&gt;Improvement&lt;/em&gt;: Updated the body skin texture to clean up shading/haloing and restore intended details&lt;br&gt;&lt;hr&gt;&lt;br&gt;Paya practiced walking out the door in this for a week,&amp;nbsp;P-please don't stare...&lt;br&gt;&lt;br&gt;For version 1.2.1. Not tested on 1.4.3, nor have I tested on original hardware. Was tested on Eden and she did load in. Most testing done using TOTK-Recomp.&amp;nbsp;&lt;br&gt;&lt;br&gt;She still needs a lot of work, so I am aware of some of the issues and will try to address them as they come. Her original model in game is made for her robed attire so I had to tweak/patch her animations and skeleton. It isn't perfect and I am still learning. I also gave her breast physics and tried to tune them so they don't have a mind of their own.&amp;nbsp;&lt;br&gt;&lt;br&gt;&#13;
+&lt;strong&gt;Install&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&#13;
+&lt;ol start="1"&gt;&lt;li dir="auto"&gt;Extract the zip.&lt;/li&gt;&lt;li dir="auto"&gt;In your emulator, right-click the game and choose &lt;strong&gt;Open Mod Data Location&lt;/strong&gt;.&lt;/li&gt;&lt;li dir="auto"&gt;Make a folder named &lt;code dir="ltr"&gt;Paya&lt;/code&gt; and put &lt;code dir="ltr"&gt;romfs&lt;/code&gt; inside it.&lt;/li&gt;&lt;/ol&gt;&#13;
+May conflict with other mods that change Paya or include a &lt;code dir="ltr"&gt;ResourceSizeTable&lt;/code&gt; file.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/paya_unbound_-6s9GWm.7z" type="application/x-7z-compressed"/>
+      <media:content url="https://files.gamebanana.com/mods/paya_unbound_v103.7z" type="application/x-7z-compressed"/>
+      <category>NPC</category>
+      <category>Models</category>
+    </item>
+    <item>
+      <title>No Near-Camera Character Fade</title>
+      <author>ZombeeRitual</author>
+      <link>https://gamebanana.com/mods/766940</link>
+      <comments>https://gamebanana.com/mods/766940#PostsListModule</comments>
+      <guid isPermaLink="false">bc01f5931323fea45852a961b67380fd6375eae6</guid>
+      <pubDate>Wed, 30 Dec 2026 21:50:56 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b357a3b7a204.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b357a3b6e38a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b357a895bd06.jpg"/&gt;&lt;br&gt;For version 1.2.1 only. This is an ExeFS patch, so it should play nice with RomFS mods.&lt;br&gt;&lt;br&gt;This is something I made while working on NPC edits. I know people were wanting something like this so I figured I'd make it into a shareable mod. I only play using the 1.2.1 update. I may consider updating for 1.4.3 eventually.&amp;nbsp;&lt;br&gt;&lt;br&gt;The mod is pretty self-explanatory. Your player model no longer disappears or fades away if you bring the camera up close. I also tried to make sure things like the&amp;nbsp; Purah Pad camera and scope still work when you use them since they enter a pseudo first person view.&amp;nbsp;&lt;br&gt;&lt;br&gt;Installation&lt;br&gt;- TKMM: Drag and drop this .zip into TKMM and enable the mod.&lt;br&gt;- Emulators (Eden / Citron / Yuzu forks / Ryujinx): Extract the "Disable Near-Camera Player Fade" folder&amp;nbsp; &amp;nbsp; into your TotK mod directory and enable it.&lt;br&gt;- TotK Recomp: Extract the "Disable Near-Camera Player Fade" folder into&lt;br&gt;&amp;lt;TotK Recomp&amp;gt;/mods/.&lt;br&gt;&lt;br&gt;Note: Do not place the .ips file in the same exefs/ folder as 1.2.1.pchtxt</description>
+      <media:content url="https://files.gamebanana.com/mods/disable_near-camera_player_fade.7z" type="application/x-7z-compressed"/>
+      <category>Camera</category>
+      <category>Other/Misc</category>
+    </item>
+    <item>
+      <title>Guaranteed Amiibo Fabrics</title>
+      <author>PPokeman</author>
+      <link>https://gamebanana.com/mods/766265</link>
+      <comments>https://gamebanana.com/mods/766265#PostsListModule</comments>
+      <guid isPermaLink="false">0327640cb9d8b9c0fe708ddacf2f7a1fd1e012b7</guid>
+      <pubDate>Tue, 29 Dec 2026 23:46:01 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b344585bd81d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b344586d1ac6.jpg"/&gt;&lt;br&gt;&lt;h2&gt;Guaranteed Amiibo Fabrics&lt;/h2&gt;&lt;h1&gt;Collect all 24 amiibo-exclusive paraglider fabrics without the tedious grinding.&lt;br&gt;&lt;br&gt;&lt;/h1&gt;&lt;h3&gt;Features&lt;/h3&gt;&lt;h1&gt;&lt;ul&gt;&lt;li&gt;Increases the rare treasure chest rate from 20% to 100%.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;Guarantees eligible amiibo fabric drops by prioritizing fabrics over other rare rewards.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;Preserves normal material drops and daily scanning limits.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;Does not modify combat mechanics, enemies, or equipment stats.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h1&gt;&lt;h3&gt;Compatibility&lt;/h3&gt;&lt;h1&gt;&lt;ul&gt;&lt;li&gt;Developed for Tears of the Kingdom v1.2.1.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;Native TKMM support (.tkcl).&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;Other game versions have not been tested.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h1&gt;&lt;h3&gt;Notes&lt;/h3&gt;&lt;h1&gt;Once a fabric has been obtained, its corresponding amiibo may no longer spawn a treasure chest. Disable this mod after collecting all fabrics to restore normal rewards.&lt;/h1&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/guaranteed_amiibo_fabrics_v100.zip" type="application/zip"/>
+      <category>Gameplay</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>Time Traveller Full set (Standalone)</title>
+      <author>diegoforfun</author>
+      <link>https://gamebanana.com/mods/766050</link>
+      <comments>https://gamebanana.com/mods/766050#PostsListModule</comments>
+      <guid isPermaLink="false">fb061c70950bdd856c813d7869862eca430a0a01</guid>
+      <pubDate>Tue, 29 Dec 2026 17:33:10 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33f0b6960fb.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee3948282.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee3864d1a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee38e42ee.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee37a85c4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee388f47b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee37a484d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee37ef17b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee389e435.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee392a057.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee38847ff.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee38b55c4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee394169b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee38b6617.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee395330d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee3979b82.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee398cd7d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee39910f6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b33ee39b1e27.jpg"/&gt;&lt;br&gt;This mod brings the young man clothes who traveled back in time to TOTK &lt;span class="GreenColor"&gt;v1.4.3 &lt;/span&gt;.&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Full set, Jacket, trousers, boots and hair (it has full physics, for front side and ponytail)&lt;/li&gt;&lt;li&gt;Good quality model ported from DB Legends plus custom hair from TOTK&lt;/li&gt;&lt;li&gt;Original rig/weights paint from the game adapted to BOTW and TOTK.&lt;/li&gt;&lt;li&gt;HQ texture baked by myself&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;h1&gt;Also works for &lt;span class="RedColor"&gt;&lt;i&gt;totk recomp&lt;/i&gt;&lt;/span&gt;.&lt;/h1&gt;&lt;br&gt;&lt;h1&gt;&lt;b&gt;You can find the clothes at Beedle's shop, on Dueling Peaks Stable&lt;/b&gt;.&lt;/h1&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/time_traveller_fullset_standalone.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/tkcl_time_traveller_fullset.rar" type="application/vnd.rar"/>
+      <category>Armor set</category>
+      <category>Models</category>
+    </item>
+    <item>
+      <title>Master Sabers</title>
+      <author>Deano309</author>
+      <link>https://gamebanana.com/mods/674068</link>
+      <comments>https://gamebanana.com/mods/674068#PostsListModule</comments>
+      <guid isPermaLink="false">93d512a8d49dd3b0c64aaffaefe924b5219a7922</guid>
+      <pubDate>Mon, 28 Dec 2026 19:10:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e2a252.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e3c961.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e4b883.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e1e0d7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e0abe5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e21868.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e2a360.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e2e163.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e3f037.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e43fa4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e50f94.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5fd6e5ea8f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69f5ffcd24651.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a0a5055a8a3d.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Update&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed bone rotation in Stellan Gio's Saber&lt;br&gt;&lt;em&gt;Suggestion&lt;/em&gt;: Added additional icon background style options (Clear/Rounded)&lt;br&gt;&lt;em&gt;Improvement&lt;/em&gt;: Added wave animation to shields&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;i&gt;This was requested months ago and I have only just got around to finishing it and I thought that I would post it here too (Just in time for Star Wars Day!!!).&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;A strange visitor to the land has these items for purchase at Riverside Stable Well for 500 Rupees each!&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;What is this?&lt;/b&gt;&lt;br&gt;This is a collection of &lt;b&gt;&lt;span class="GreenColor"&gt;50&lt;/span&gt;&lt;/b&gt;* Lightsabers and 2 Shields.&lt;br&gt;&lt;br&gt;&lt;b&gt;Saber features:&lt;/b&gt;&lt;br&gt;Since Sabers can burn, they all do &lt;span class="GreenColor"&gt;fire damage&lt;/span&gt; unless stated otherwise.&lt;br&gt;All Sabers do&lt;span class="GreenColor"&gt; 30 base damage&lt;/span&gt; (This is increased when awakened/near gloom enemies/bosses - Does not show in menu).&lt;br&gt;All weapons have &lt;span class="GreenColor"&gt;350 durability&lt;/span&gt;.&lt;br&gt;&lt;span class="GreenColor"&gt;Animated blades&lt;/span&gt; when sheathing/unsheathing the weapon.&lt;br&gt;All &lt;span class="GreenColor"&gt;custom short range projectiles&lt;/span&gt; (On RB/Throw) do ~24 Damage &amp;amp; also causes knockback to enemies (Also doubles damage when near gloom enemies/bosses EXCEPT for Electric Projectiles).&lt;br&gt;Jedi Sabers have an aura when "Awakened" (Others do not).&lt;br&gt;Phantom fuses (Blade does not hide when fused).&lt;br&gt;Has &lt;span class="GreenColor"&gt;custom Saber sounds&lt;/span&gt;/SLink2 for sheathing/unsheathing/attacking.&lt;br&gt;All Sabers are able to be added to compendium.&lt;br&gt;Shields have 150 Defence and 200 Durability.&lt;br&gt;&lt;br&gt;&lt;b&gt;Specific weapon details:&lt;/b&gt;&lt;br&gt;&lt;b&gt;Luke Skywalker&lt;/b&gt; - Fire-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Yoda&lt;/b&gt; - Electric damage and Electric-Light Projectile.&lt;br&gt;&lt;b&gt;Kylo Ren&lt;/b&gt; - Gloom Projectile.&lt;br&gt;&lt;b&gt;Darth Maul&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;Obi-Wan Kenobi&lt;/b&gt; - Ice-Light Projectile.&lt;br&gt;&lt;b&gt;Darth Malgus&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;Harlon&lt;/b&gt; - Water Projectile.&lt;br&gt;&lt;b&gt;Count Dooku&lt;/b&gt; - Gloom Projectile.&lt;br&gt;&lt;b&gt;Qui-Gon Jinn&lt;/b&gt; - Ice-Light Projectile.&lt;br&gt;&lt;b&gt;Inquisitor&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;Darksaber&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;Rey Skywalker&lt;/b&gt; - Fire-Light Projectile.&lt;br&gt;&lt;b&gt;Mace Windu&lt;/b&gt; - Fire-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Cal Kestis&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;Ancient Sith&lt;/b&gt; - Gloom Projectile.&lt;br&gt;&lt;b&gt;Gungi&lt;/b&gt; - Electric damage and Electric-Satori Projectile.&lt;br&gt;&lt;b&gt;Ahsoka Tano&lt;/b&gt; - Fire-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Darth Vader &lt;/b&gt;- Gloom Projectile.&lt;br&gt;&lt;b&gt;Exar Kun&lt;/b&gt; - Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Temple Guard&lt;/b&gt; - Fire-Light Projectile.&lt;br&gt;&lt;b&gt;Ronin&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;Rahm Kota&lt;/b&gt; - Electric-Light Projectile.&lt;br&gt;&lt;b&gt;Orgus Din&lt;/b&gt; - Electric-Light Projectile.&lt;br&gt;&lt;b&gt;Kyle Katarn&lt;/b&gt; - Fire-Light Projectile.&lt;br&gt;&lt;b&gt;Darth Sidious&lt;/b&gt; - Gloom Projectile.&lt;br&gt;&lt;b&gt;Arcann&lt;/b&gt; - Electric Projectile.&lt;br&gt;&lt;b&gt;Darth Revan&lt;/b&gt; (Purple) - Fire Projectile.&lt;br&gt;&lt;b&gt;Darth Revan&lt;/b&gt; (Red) - Fire Projectile.&lt;br&gt;&lt;b&gt;Ezra Bridger&lt;/b&gt; - Ice-Light Projectile.&lt;br&gt;&lt;b&gt;Lord Starkiller&lt;/b&gt; - Fire Projectile.&lt;br&gt;&lt;b&gt;&lt;span class="GreenColor"&gt;*Added in v1.0.2:&lt;/span&gt;&lt;/b&gt;&lt;br&gt;&lt;b&gt;Anakin Skywalker&lt;/b&gt; - Electric-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Stellan Gios&lt;/b&gt; - Ice-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Din Grogu&lt;/b&gt; - Electric-Light Projectile.&lt;br&gt;&lt;b&gt;Plo Koon&lt;/b&gt; - Fire-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Ancient Jedi Saber&lt;/b&gt; - Ice-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Royal Elegance&lt;/b&gt; - Fire-Light Projectile.&lt;br&gt;&lt;b&gt;Uneti Root &lt;/b&gt;- Electric projectile.&lt;br&gt;&lt;b&gt;Kanan Jarrus&lt;/b&gt; - Electric-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Qu-Rahn&lt;/b&gt; - Ice-Light Projectile.&lt;br&gt;&lt;b&gt;High Republic Jedi &lt;/b&gt;- Ice-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Droid Lightsaber&lt;/b&gt; - Elec-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Lana Beniko&lt;/b&gt; - Fireball Projectile.&lt;br&gt;&lt;b&gt;Tavion Axmis &lt;/b&gt;- Fireball Projectile.&lt;br&gt;&lt;b&gt;Wampa Tooth&lt;/b&gt; - Gloom Projectile.&lt;br&gt;&lt;b&gt;Desann&lt;/b&gt; - Gloom Projectile.&lt;br&gt;&lt;b&gt;Medieval&lt;/b&gt; - Fire-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Ziost Guardian&lt;/b&gt; - Ice-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Old Forgotten Lightsaber&lt;/b&gt; - Electric Projectile.&lt;br&gt;&lt;b&gt;Elegant Lightsaber&lt;/b&gt; - Ice-Blue Shot Projectile.&lt;br&gt;&lt;b&gt;Crossguard Knight&lt;/b&gt; - Ice-Light Projectile.&lt;br&gt;&lt;br&gt;&lt;i&gt;All weapons have additional perks, (too many to list here) try them and see which they have!&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;This contains a custom SLink2 file.&lt;/b&gt;&lt;b class="SelectedElement"&gt;&lt;br&gt;If you use another mod which edits the sound files, then this mod needs to be placed &lt;u&gt;higher&lt;/u&gt; in your TKMM mod list to ensure that they sound correctly.&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;NOTE&lt;/b&gt;: Adding lots of weapons may cause game instability due to default heapsize, if you have any issues then I suggest also installing&amp;nbsp;&lt;a class="Name" href="https://gamebanana.com/mods/515897"&gt;RSDB HeapSize Increase&lt;/a&gt;.&lt;br&gt;&lt;br&gt;Since the look of the weapon itself is the primary reason for the mod, I have decided to NOT hide any part of it when fused. (Suggest "&lt;a class="Name" href="https://gamebanana.com/mods/449762"&gt;Invisible Fuses&lt;/a&gt;" to maintain the look of the blade).&lt;br&gt;&lt;i&gt;&lt;br&gt;TKMM required for installation &amp;amp; only tested on TotK 1.2.1.&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/master_sabers_100_standalone_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/master_sabers_101_standalone_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/master_sabers_102_standalone_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/master_sabers_103_standalone_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/master_sabers_104_standalone_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/master_sabers_105.zip" type="application/zip"/>
+      <category>Weapons &amp; Shields</category>
+      <category>Models</category>
+    </item>
+    <item>
+      <title>Custom Compendium Entry Crash Fix</title>
+      <author>Echocolat</author>
+      <link>https://gamebanana.com/mods/764461</link>
+      <comments>https://gamebanana.com/mods/764461#PostsListModule</comments>
+      <guid isPermaLink="false">02193e3ebc83a06009e58089841ec3052fe7197b</guid>
+      <pubDate>Sun, 27 Dec 2026 11:29:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b30f5d33f67c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b30f6809b93e.jpg"/&gt;&lt;br&gt;This mod works on versions 1.1.0 to 1.5.0 of the game.&lt;br&gt;&lt;br&gt;This mod fixes the game crash that happens just before the credits roll when more than 509 Hyrule Compendium entries are in the game files, meant for mod creators and end-users alike.&lt;br&gt;&lt;br&gt;&lt;h1&gt;How to install&lt;/h1&gt;If you use &lt;a href="https://tkmm.org/" target="_blank"&gt;TKMM&lt;/a&gt;, install the mod within it.&lt;br&gt;&lt;br&gt;Otherwise:&lt;br&gt;&lt;br&gt;&lt;h3&gt;On Yuzu forks:&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Download &lt;code&gt;custom_compendium_entry_crash_fix_v10.rar&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;In Yuzu, right click on the game and click Open mod folder.&lt;/li&gt;&lt;li&gt;Extract the .zip file inside the mod folder.&lt;/li&gt;&lt;li&gt;Right click the game again and click Properties, to check if the mod is properly enabled.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;h3&gt;On Ryujinx forks:&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Download &lt;code&gt;custom_compendium_entry_crash_fix_v10.rar&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;In Ryujinx, right click on the game and click Open mod data location.&lt;/li&gt;&lt;li&gt;Extract the .zip file inside the mod folder.&lt;/li&gt;&lt;li&gt;Right click the game again and click Manage Mods, to check if the mod is properly enabled.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;h3&gt;On Switch hardware:&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Download &lt;code&gt;custom_compendium_entry_crash_fix_v10.rar&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;Extract the IPS file from the &lt;code&gt;exefs&lt;/code&gt; folder in the archive, create a folder (name it like you want) inside &lt;code&gt;atmosphere\exefs_patches&lt;/code&gt;, and paste the IPS file inside.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;br&gt;&lt;h1&gt;Compatibility&lt;/h1&gt;This mod should be compatible with any other mod, since it's a simple address patch.&lt;br&gt;&lt;br&gt;&lt;h1&gt;Save files&lt;/h1&gt;This mod doesn't affect save files.&lt;br&gt;&lt;br&gt;&lt;h1&gt;Known issues (v1.0)&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;None&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/custom_compendium_entry_crash_fix_v10.rar" type="application/vnd.rar"/>
+      <category>Misc</category>
+      <category>AI &amp; Events</category>
+    </item>
+    <item>
+      <title>True Damage Display v2</title>
+      <author>Echocolat</author>
+      <link>https://gamebanana.com/mods/568686</link>
+      <comments>https://gamebanana.com/mods/568686#PostsListModule</comments>
+      <guid isPermaLink="false">d9a1b66adeaf9363b19021a2eabd5d786a816bb0</guid>
+      <pubDate>Sun, 27 Dec 2026 10:38:01 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6784d9fd5d6ee.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6784d9fd645ad.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; &lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed boomerang throws crashing the game on 1.4.3&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added 1.5.0 support&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Playing on the recomp for the first time will now display a warning message&lt;br&gt;&lt;hr&gt;&lt;br&gt;This mod doesn't support any TotK Recomp, even if it may work in game, do not report issues you encounter while playing on the recomp.&lt;br&gt;&lt;br&gt;This mod works on versions 1.1.0 to 1.5.0 of the game.&lt;br&gt;&lt;br&gt;&lt;a href="https://ko-fi.com/echocolat" target="_blank"&gt;Ko-fi if you really want to support my work &amp;lt;3&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;h1&gt;Introduction&lt;/h1&gt;In Tears of the Kingdom, the shown damage for unfused spears and two handed weapons is different than their base damage. The formula to get the shown damage from true damage for two handed weapons is the following:&amp;nbsp;&lt;code&gt;Shown_Damage = floor(True_Damage * 0.95)&lt;/code&gt;&amp;nbsp;, and for spears it is:&amp;nbsp;&lt;code&gt;Shown_Damage = ceil(True_Damage * 1.326856)&lt;/code&gt;&amp;nbsp;. In short, unfused spears look about 33% more powerful than what they actually are, and unfused two handed weapons look about 5% weaker than what they actually are. However, these multipliers also apply to the additional damage your weapon gets. They affect Fuse Damage, Attack Up modifier Damage, and eventually Zonaite-Powered damage. The formula to get the true additional damage for two handed weapons is the following:&amp;nbsp;&lt;code&gt;Add_Damage = floor( (Fuse_Damage + Mod_Damage + Zonaite_Damage) *&amp;nbsp;1.052632)&lt;/code&gt;&amp;nbsp;, and for spears it is:&amp;nbsp;&lt;code&gt;Add_Damage = ceil( (Fuse_Damage + Mod_Damage + Zonaite_Damage) *&amp;nbsp;0.7536613)&lt;/code&gt;&amp;nbsp;. For multiple months these multipliers couldn't be found in the game files. But thanks to extensive research from myself and members of the datamining server we finally found them in the executable.&amp;nbsp;&lt;b&gt;&lt;span class="RedColor"&gt;This mod aims for the visibility of these multipliers so that players are aware of the true damage their weapons do&lt;/span&gt;&lt;/b&gt;.&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;b&gt;What's changed&lt;/b&gt;&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;Concerning the above, all the game acts as if the unfused UI damage multipliers (creating inflated fake numbers on UI damage) for Spears and Two handed weapons were not a thing.&lt;/li&gt;&lt;li&gt;The fuse damage of the spears and two handed weapons (when used as a fuse material) has been readjusted to reflect their true damage.&lt;/li&gt;&lt;li&gt;The game shows the real fuse damage which means that a fuse material will deal less damage when attached to a spear (about 75.4% of one handed weapons), and a little more damage when attached to a two handed weapon (about 105.2% of one handed weapons). Attack Up modifiers and Zonai Damage Up weapon trait values have been adjusted so that spears get less advantage over it and two handed weapons get a little more advantage over it, which makes sense because +10 on a spear is way stronger than +10 on a two handed weapon. In the same way, Durability Up modifiers and Fuse Durability have been adjusted so that spears get more advantage over it and two handed weapons get a little less advantage over it, which makes sense because +10 durability on a two handed weapon is way stronger than +10 on a spear.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;h1&gt;Compatibility issues&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;Do not use this mod alongside Challenge Mode, since Challenge Mode already includes True Damage Display v2&lt;/li&gt;&lt;li&gt;The mod only works partially with modded custom weapons.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;h1&gt;How to install&lt;/h1&gt;Download the mod file, and install it with &lt;a href="https://tkmm.org/" target="_blank"&gt;TKMM&lt;/a&gt;.</description>
+      <media:content url="https://files.gamebanana.com/mods/true_damage_display_v22_4b161.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/true_damage_displayed_v2_1de5d.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/true_damage_displayed_v2.zip" type="application/zip"/>
+      <category>UI</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Campfire Healing</title>
+      <author>eudaemon</author>
+      <link>https://gamebanana.com/mods/763756</link>
+      <comments>https://gamebanana.com/mods/763756#PostsListModule</comments>
+      <guid isPermaLink="false">d9d5314979759aa69f9158dede24d2ccb2a43e55</guid>
+      <pubDate>Sat, 26 Dec 2026 07:28:29 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2f6c6a442c5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2f6c67ccf95.jpg"/&gt;&lt;br&gt;Fully heals your hearts (including gloom) when resting at a campfire.&lt;br&gt;&lt;br&gt;Tested on 1.4.3 (Probably would work on other versions via tkmm, untested)</description>
+      <media:content url="https://files.gamebanana.com/mods/campfirehealing.7z" type="application/x-7z-compressed"/>
+      <category>Cutscenes</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>Infinite Dragon Parts</title>
+      <author>eudaemon</author>
+      <link>https://gamebanana.com/mods/763449</link>
+      <comments>https://gamebanana.com/mods/763449#PostsListModule</comments>
+      <guid isPermaLink="false">fba332ba4af8aa04fe480d248591cfd13fa01558</guid>
+      <pubDate>Fri, 25 Dec 2026 18:41:20 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2ed5bea459d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2eb81ee48f7.jpg"/&gt;&lt;br&gt;Removes the 10-minute dragon part harvesting cooldown in Tears of the Kingdom (v1.4.3) so you can farm dragon parts back-to-back without waiting.&lt;br&gt;&lt;br&gt;What It Does:&lt;br&gt;- Zeroes the shared dragon cooldown timer via an ExeFS .pchtxt patch.&lt;br&gt;- Tested on Ryujinx and TOTK recomp, both on 1.4.3.&lt;br&gt;&lt;br&gt;Install:&lt;br&gt;- Install TKCL with TKMM&lt;br&gt;&lt;br&gt;Notes:&lt;br&gt;- Doesn't include the Dragon Spike Shards.&lt;br&gt;- Back up your save before testing new mod merges.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/infdragonparts.7z" type="application/x-7z-compressed"/>
+      <category>Drops</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>No Despawn Zonai Builds</title>
+      <author>eudaemon</author>
+      <link>https://gamebanana.com/mods/761393</link>
+      <comments>https://gamebanana.com/mods/761393#PostsListModule</comments>
+      <guid isPermaLink="false">718548ba69e3457183d283841312345aae85a121</guid>
+      <pubDate>Fri, 25 Dec 2026 11:22:14 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2a91fb2719a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2e500393c89.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Added Options&lt;br&gt;&lt;em&gt;Overhaul&lt;/em&gt;: Added multiple options with big battery as default&lt;br&gt;&lt;hr&gt;&lt;br&gt;Stops your Zonai vehicles, flying platforms, and turrets from despawning when you walk away, so you don't have to glue dragon parts to every build.&lt;br&gt;&lt;br&gt;Protected Parts&lt;br&gt;Any contraption with at least one of these parts attached will stay loaded up to 2,000 meters away:&lt;br&gt;&lt;br&gt;- Stabilizer&lt;br&gt;- Portable Pot&lt;br&gt;- Small Battery&lt;br&gt;- Big Battery&lt;br&gt;- Hover Stone&lt;br&gt;- Construct Head&lt;br&gt;&lt;br&gt;Loose parts, capsules, and stray items still despawn normally so your game won't lag.&lt;br&gt;&lt;br&gt;Notes&lt;br&gt;- Loading screens, shrines, reloading a save, and the game's ~21-part Ultrahand limit will still clear builds as usual.&lt;br&gt;&lt;br&gt;Install&lt;br&gt;1. Drag the .tkcl file into TKMM.&lt;br&gt;2. Enable it and click Merge.&lt;br&gt;&lt;br&gt;Tested on the recomp and ryujinx(1.4.3). Use at your own risk.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/no-despawn-zonai.7z" type="application/x-7z-compressed"/>
+      <media:content url="https://files.gamebanana.com/mods/no-despawn-zonai-v002.7z" type="application/x-7z-compressed"/>
+      <media:content url="https://files.gamebanana.com/mods/no-despawn-zonai-v003_2aeae.7z" type="application/x-7z-compressed"/>
+      <category>Gameplay</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>Dream Home Limit++</title>
+      <author>Mindstormman</author>
+      <link>https://gamebanana.com/mods/711571</link>
+      <comments>https://gamebanana.com/mods/711571#PostsListModule</comments>
+      <guid isPermaLink="false">cd2dd55f4dc1112ab7aa1f9044d50d55d1546a37</guid>
+      <pubDate>Wed, 23 Dec 2026 23:49:31 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6a93a1753cda5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a9392a388cb5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a99aed1536c5.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; DHL++ 2.1.0&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed mod not functioning on hardware&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed mod not functioning on Citron&lt;br&gt;&lt;hr&gt;&lt;br&gt;Tired of only having 15 rooms available while building your house? Well look no further! This mod will DRASTICALLY increase the rooms available to you, allowing you to build beautiful 128 room houses!&lt;br&gt;&lt;br&gt;Now included is the ability to add up to 99 of each room type! (Not including weapon racks, stables, or picture rooms)&lt;br&gt;&lt;br&gt;As a side effect, this mod also raises the Ultrahand attach limit to 31, to allow you to properly construct your house. &lt;br&gt;&lt;br&gt;Room and Ultrahand limits can be set in their respective `config.ini` files in the merged output.&lt;br&gt;&lt;br&gt;This mod is packaged with the WiiXLaunch host in the exefs, and contains the mod files in the romfs. If you are using another WiiXLaunch mod, download the "Host Not Included" version.&lt;br&gt;&lt;br&gt;For support, join the &lt;a href="https://discord.gg/NepJSgCMsr" target="_blank"&gt;Bladesaw Studios Discord server&lt;/a&gt;.</description>
+      <media:content url="https://files.gamebanana.com/mods/dream_home_limit_121tkcl_3d4b5.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/dream_home_limit_20_tkcl.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/dream_home_limit_20_no_host__tkcl.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/dream_home_limit_210_tkcl.zip" type="application/zip"/>
+      <category>Gameplay</category>
+      <category>Gameplay</category>
+    </item>
+    <item>
+      <title>Long Hair Themed Pack</title>
+      <author>diegoforfun</author>
+      <link>https://gamebanana.com/mods/762288</link>
+      <comments>https://gamebanana.com/mods/762288#PostsListModule</comments>
+      <guid isPermaLink="false">c1ddf7f1d6d9a101c5173446a3cb90177e75a77d</guid>
+      <pubDate>Wed, 23 Dec 2026 22:57:06 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50d86c11e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50dd53870.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50dd879ec.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50ddb7b1b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50dd8bb5e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50ddbc94c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50ddc98ce.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50ddc9868.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50ddd00f3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50dde9dd5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de02f77.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de066f1.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de057e5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de14ae0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de18f58.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de2c287.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de398a2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de3e8ca.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de3eb82.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de4da27.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de56d68.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de5ce36.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50de5de5c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50dec6948.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50ded308c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50df10770.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2c50df1edfd.jpg"/&gt;&lt;br&gt;TOTK Version of my &lt;a href="https://gamebanana.com/mods/724747"&gt;TOTK Long Hair Themed&lt;/a&gt; pack from BOTW.&amp;nbsp; Including 5 new standalone hair models&amp;nbsp;(It &lt;u&gt;&lt;span class="RedColor"&gt;does not &lt;/span&gt;&lt;/u&gt;include the default totk long hair for obvious reasons) for TOTK&amp;nbsp;&lt;b&gt;v1.4.3&lt;/b&gt;:&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;Glider Hair (Maskless)&lt;/li&gt;&lt;li&gt;Glider Hair (Mullet Version)&lt;/li&gt;&lt;li&gt;Glider Hair (Mullet Version and Wrapped Pony at the top)&lt;/li&gt;&lt;li&gt;TOTK Custom Long Hair (Default hair + Ancient Hero mixed)&lt;/li&gt;&lt;li&gt;TOTK Custom Long Hair (Default hair mullet version + Ancient Hero mixed)&lt;/li&gt;&lt;li&gt;&amp;nbsp;Working Physics&amp;nbsp;&lt;/li&gt;&lt;li&gt;UI&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;You can find the hair pieces at Beedle's shop, on Dueling Peaks Stable.&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;b&gt;It also works for &lt;span class="GreenColor"&gt;totk recomp.&lt;/span&gt;&amp;nbsp;&lt;/b&gt;&lt;/h1&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/diego4fun_long_hair_themed_pack.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/tkmm_diego4fun_long_hair_themed_pack.rar" type="application/vnd.rar"/>
+      <category>Armor set</category>
+      <category>Models</category>
+    </item>
+    <item>
+      <title>Balanced Batteries (Zonai Devices Last Longer)</title>
+      <author>eudaemon</author>
+      <link>https://gamebanana.com/mods/761326</link>
+      <comments>https://gamebanana.com/mods/761326#PostsListModule</comments>
+      <guid isPermaLink="false">2e6546efdaae3eb877368873e2780ad4c4d9e7e8</guid>
+      <pubDate>Wed, 23 Dec 2026 06:58:04 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2b704da492b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2a74a1b63c3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b2a74a261520.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Added options&lt;br&gt;&lt;em&gt;Overhaul&lt;/em&gt;: Added new options&lt;br&gt;&lt;hr&gt;&lt;br&gt;Tweaks the small and big Zonai battery values down so they aren't ridiculously high (~5.4M in the original mod). Just a quick balance patch—drops right into TKMM. Put it above the original mod.&lt;br&gt;&lt;br&gt;Added several options to choose from.&lt;br&gt;&lt;br&gt;Tested on 1.4.3 Recomp. Only modifies the small and big battery &lt;code dir="ltr"&gt;.pack.zs&lt;/code&gt; files in &lt;code dir="ltr"&gt;romfs/Pack/Actor/&lt;/code&gt;.&lt;br&gt;&lt;br&gt;Credits: Based on &lt;a href="https://gamebanana.com/mods/443760"&gt;&lt;i&gt;Zonai Devices Last Longer Mod&lt;/i&gt;&amp;nbsp;&lt;/a&gt;by &lt;a href="https://gamebanana.com/members/1637912"&gt;HylianLZ&lt;/a&gt;.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/batteries-duration.7z" type="application/x-7z-compressed"/>
+      <media:content url="https://files.gamebanana.com/mods/balanced-batteries-v002.7z" type="application/x-7z-compressed"/>
+      <category>Gameplay</category>
+      <category>Gameplay</category>
+    </item>
+  </channel>
+</rss>
