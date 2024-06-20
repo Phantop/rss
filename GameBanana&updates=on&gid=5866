@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GameBanana - The Legend of Zelda: Breath of the Wild (WiiU)</title>
+    <description>GameBanana - The Legend of Zelda: Breath of the Wild (WiiU)</description>
+    <link>https://gamebanana.com/games/5866</link>
+    <atom:link rel="alternate" type="text/html" href="https://gamebanana.com/games/5866"/>
+    <atom:link rel="self" type="application/atom+xml" href="http://"/>
+    <image>
+      <url>https://images.gamebanana.com/static/img/favicon/favicon.ico</url>
+      <title>GameBanana - The Legend of Zelda: Breath of the Wild (WiiU)</title>
+      <link>https://gamebanana.com/games/5866</link>
+    </image>
+    <item>
+      <title>Reactive HUD</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/754266</link>
+      <comments>https://gamebanana.com/mods/754266#PostsListModule</comments>
+      <guid isPermaLink="false">26020062f66a81fc35b3883dca4e5d3d26c7efb3</guid>
+      <pubDate>Mon, 14 Dec 2026 22:25:40 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1afd6709d74.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1afd67a4e03.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; version 4&lt;br&gt;&lt;p&gt;Added settings&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;strong&gt;Reactive HUD&lt;/strong&gt; shows hearts after damage or healing, weather and temperature when conditions change, and equipment icons and D-pad hints when used. Each element stays visible for six seconds, fading out during the final second. Keep HUD Mode set to &lt;strong&gt;Normal&lt;/strong&gt;.&lt;br&gt;&lt;br&gt;&lt;ol&gt;&#13;
+&lt;li&gt;Download and extract the ZIP for each mod you want to use.&lt;/li&gt;&#13;
+&lt;li&gt;Copy each extracted &lt;code&gt;BreathOfTheWild_...&lt;/code&gt; folder into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder. Each mod folder should contain its own &lt;code&gt;rules.txt&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;li&gt;In Cemu, open &lt;strong&gt;Options → Graphic Packs → The Legend of Zelda: Breath of the Wild → Mods&lt;/strong&gt; and enable the packs you want.&lt;/li&gt;&#13;
+&lt;li&gt;Launch the game. If it was already running when you copied the files, restart it once so Cemu can load them.&lt;/li&gt;&#13;
+&lt;/ol&gt;&#13;
+These packs are for &lt;strong&gt;Breath of the Wild on Wii U, version 1.5.0 (v208)&lt;/strong&gt;. You can use each pack independently or enable all three together. UKMM is optional.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/reactive_hud_80370.zip" type="application/zip"/>
+      <category>UI</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Diamond Hair for Linkle</title>
+      <author>CinderBlock</author>
+      <link>https://gamebanana.com/mods/751873</link>
+      <comments>https://gamebanana.com/mods/751873#PostsListModule</comments>
+      <guid isPermaLink="false">386ad5f78cd0b7ae0cd0d78720635a76834ab15d</guid>
+      <pubDate>Mon, 14 Dec 2026 05:06:58 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b153a76ea0b4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b153a8198617.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Fixed Normals&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: Replaced the hair normals, which had been left untouched, causing minor texture inconsistencies.&lt;br&gt;&lt;hr&gt;&lt;br&gt;The hair Linkle has when wearing the diamond circlet is simply my favorite, and i often found myself switching to it while exploring, even when another armor piece would benefit me more.&lt;br&gt;&lt;br&gt; A while back i attempted to turn this hairstyle into the default one of Linkle, much like what &lt;a href="https://gamebanana.com/members/2164950"&gt;Benna96&lt;/a&gt; did, with the Logical Braids mod. Unfortunately i encountered a hiccup, and decided to abandon the idea.&lt;br&gt;&lt;br&gt; This mod was made in an hour and i not in any way shape or form an attempt at delivering the request of &lt;a href="https://gamebanana.com/members/2611645"&gt;Daemonwii&lt;/a&gt;, it is simply a taste of what a full mod could be like in the future.&lt;br&gt;&lt;br&gt; Have fun! And consider taking a look at &lt;a href="https://gamebanana.com/members/2611645"&gt;Daemonwii&lt;/a&gt;'s Request in case you wish to tackle this challenge yourself.&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;a href="https://gamebanana.com/requests/100520"&gt;&gt;&gt;&gt;REQUEST&lt;&lt;&lt;&lt;/a&gt;&lt;/h1&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/diamondhairforlinkle_11.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/diamondhairforlinkle.bnp" type="application/octet-stream"/>
+      <category>Linkle</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Durability Tooltip UI</title>
+      <author>ajsea1sy</author>
+      <link>https://gamebanana.com/mods/704317</link>
+      <comments>https://gamebanana.com/mods/704317#PostsListModule</comments>
+      <guid isPermaLink="false">9636498e76a66a6a0e2b8c6ab831f005cbb8c80f</guid>
+      <pubDate>Sun, 13 Dec 2026 14:06:49 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7fd7f36c871.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7f82aeb9e10.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7f82ae8b397.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a7f82aed39d4.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; 1.0.4&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: Changed inconsistencies with the name, all instances of "Durability UI" should appear as "Durability Tooltip UI"&lt;br&gt;&lt;em&gt;Adjustment&lt;/em&gt;: .asm patch properly named&lt;br&gt;&lt;em&gt;Optimization&lt;/em&gt;: Made brackets conditional (r10), via flags 1 = yes or 0 = no&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed Durability-Only config option appearing as "#]", it will now appear as "#"&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: Fixed a rare edge-case crashing in the inventory or the tooltip dissapearing completely by making sure game knows where the tooltip text ends.&lt;br&gt;&lt;hr&gt;&lt;br&gt;This is a heavily modified and improved version of &lt;a href="https://gamebanana.com/mods/49876"&gt;dragbe's Durability UI&lt;/a&gt;, with &lt;a class="MemberLink" href="https://gamebanana.com/members/2712563" data-id="member_2712563"&gt;Grherihar&lt;/a&gt;'s changes aswell. Support them too!&lt;br&gt;&lt;br&gt;A simple patch that gives you a little more precise stats on your weapon's well-being. But only in the Equipment Quick menu.</description>
+      <media:content url="https://files.gamebanana.com/mods/durability_tooltip_ui_103_.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/durability_tooltip_ui_104.zip" type="application/zip"/>
+      <category>Inventory</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Collector's Map - Functional Map and Minimap Icons</title>
+      <author>Sithishade</author>
+      <link>https://gamebanana.com/mods/756126</link>
+      <comments>https://gamebanana.com/mods/756126#PostsListModule</comments>
+      <guid isPermaLink="false">4eb6335ae44befc4c4bac47265b0c9373a711e96</guid>
+      <pubDate>Sun, 13 Dec 2026 03:49:58 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e01f988f90.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e020625ba4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e022a3a4d4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e022edfacb.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e0236b2a9e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1e02370af3d.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; place name fix&lt;br&gt;&lt;em&gt;Bugfix&lt;/em&gt;: When set to show "???", named place icons will now display their actual names after they've been located.&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;font color="#5ad1e6"&gt;&lt;b&gt;Collect everything you haven't found, right on the map and minimap.&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;Collector's Map adds icons to the map and minimap for the completionists out there (hi!): undiscovered shrines and towers, Korok seeds, notable chests, Medal of Honor bosses, and more. The icons behave like vanilla: you can hover over one to see what it is, and most of them disappear or fade once you've found them.&lt;br&gt;&lt;br&gt;Every category can be turned on and off separately. An optional Ubisoft-style mode will hide each region's icons until you've activated its tower.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Available icons&lt;/font&gt;&lt;/h1&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Undiscovered shrines, DLC shrines, towers and tech labs&lt;/b&gt; - Once you find them, the vanilla icon appears so you can still teleport.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Korok seeds&lt;/b&gt; - Unfound seeds (plus the ones you've found, optionally).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Notable chests&lt;/b&gt; - Any chest containing armor, DLC gear, unique weapons, or rare treasure. Optionally, the icon can display what's in the chest on hover.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Hinox, Taluses and Molduga&lt;/b&gt; - For the Medals of Honor. They disappear when defeated.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Lynels&lt;/b&gt; - Always present when turned on, for farming purposes.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Goddess statues&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Named places&lt;/b&gt; - Unvisited ones (plus visited ones, optionally). If a place already has an icon in vanilla, the custom icon disappears once you've found it.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Great Fairy Fountains&lt;/b&gt; - Missing ones (plus found ones, optionally).&lt;/li&gt;&lt;li&gt;&lt;b&gt;Memory locations&lt;/b&gt; - Only the ones you haven't found yet.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Bombable walls&lt;/b&gt; - In testing at least, these icons only disappear once you've looted whatever's behind them.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Master Mode support&lt;/b&gt; - Master Mode chests and the Master Mode-only Lynel.&lt;/li&gt;&lt;/ul&gt;&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Options&lt;/font&gt;&lt;/h1&gt;You can configure the Collector's Map in Cemu's Graphic Packs window, under &lt;i&gt;Breath of the Wild &gt; Mods &gt; Collector's Map&lt;/i&gt;.&lt;br&gt;&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Requirements&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Cemu&lt;/b&gt;&lt;br&gt;&lt;b&gt;UKMM&lt;/b&gt;&lt;br&gt;&lt;b&gt;Breath of the Wild&lt;/b&gt; - US version, update v208 (you should have the DLC, to support DLC shrines and Master Mode)&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Install&lt;/font&gt;&lt;/h1&gt;The mod comes in two parts, and you need to install both for it to work. One's a Cemu graphic pack and one's a UKMM mod.&lt;br&gt;&lt;br&gt;&lt;b&gt;1.&lt;/b&gt; In UKMM, install the &lt;i&gt;UKMM Collectors Map - Art&lt;/i&gt; zip and build.&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; Unzip the &lt;i&gt;CEMU Collectors Map Patches&lt;/i&gt; folder, and place the &lt;i&gt;Collectors Map - Functional Map and Minimap Icons&lt;/i&gt; folder inside into Cemu's &lt;i&gt;graphicPacks&lt;/i&gt; folder (usually in %appdata%\Cemu\graphicPacks).&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; In Cemu's graphic packs window, enable it under &lt;i&gt;Breath of the Wild &gt; Mods&lt;/i&gt; and configure whatever options you want.&lt;br&gt;&lt;br&gt;&lt;font color="#ff9a3c"&gt;&lt;b&gt;Install the art through UKMM only.&lt;/b&gt;&lt;/font&gt; It edits Bootup.pack, which many other mods also edit. UKMM merges each mod's changes into one Bootup.pack; copying the files in by hand replaces the whole archive and wipes out the other mods' changes.&lt;br&gt;&lt;br&gt;&lt;b&gt;To uninstall:&lt;/b&gt; disable the Art mod in UKMM and apply, then disable the graphic pack in Cemu and delete its folder.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Compatibility&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Works with&lt;/b&gt; &lt;a href="https://gamebanana.com/mods/33468"&gt;HD Map and Icons&lt;/a&gt; (put Collector's Map above it in UKMM) and &lt;a href="https://gamebanana.com/mods/756086" target="_blank"&gt;4K HD Fonts + Stretch Fix&lt;/a&gt;. (I definitely recommend both!)&lt;br&gt;&lt;br&gt;&lt;b&gt;May conflict with&lt;/b&gt; other mods that change the map icons or patch the game's map code.&lt;br&gt;&lt;br&gt;If an icon doesn't show, doesn't disappear, or shows in the wrong place, please post a screenshot in the comments!</description>
+      <media:content url="https://files.gamebanana.com/mods/cemu_collectors_map_-_patches.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ukmm_collector_s_map_-_art.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/cemu_collectors_map_-_patches_25ef3.zip" type="application/zip"/>
+      <category>Maps</category>
+      <category>Maps</category>
+    </item>
+    <item>
+      <title>4K HD Fonts + Stretch Fix</title>
+      <author>Sithishade</author>
+      <link>https://gamebanana.com/mods/756086</link>
+      <comments>https://gamebanana.com/mods/756086#PostsListModule</comments>
+      <guid isPermaLink="false">a5ab2b278c130a1fbb5704e4088530fdf607559b</guid>
+      <pubDate>Sun, 13 Dec 2026 01:18:08 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df20dbd2c2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24c0b896.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24c21644.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24c6ced9.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1df24cec8ac.jpg"/&gt;&lt;br&gt;&lt;font color="#5ad1e6"&gt;&lt;b&gt;Sharper fonts for Breath of the Wild, even at 4K, with no stretching!&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;Breath of the Wild stores its fonts as images, and those images are sized for 1280x720 output. At higher resolutions, Cemu has to scale those low-res images up, so text across the game becomes soft and blurry. This mod replaces the font images with higher-resolution versions, so that text is as clear as possible.&lt;br&gt;&lt;br&gt;It is built on top of paeyn's &lt;a href="https://gamebanana.com/mods/331274" target="_blank"&gt;BOTW HD Fonts&lt;/a&gt;. This release upscales most of the fonts to 3x for sharpness at 4K, includes button prompts, and fixes the stretching for every font.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;What's in the download&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;4K HD Fonts + Stretch Fix&lt;/b&gt; - A UKMM package containing the new fonts and the stretch fix.&lt;br&gt;&lt;br&gt;&lt;b&gt;UI Text Capture Resolution&lt;/b&gt; - A Cemu graphic pack that fixes more text, including map labels, button guides, quick-swap names, and dialog boxes.&lt;br&gt;&lt;br&gt;(BotW creates some UI elements off-screen at 720p and then scales them up into the UI. The sharper fonts don't fix these cases, because the text is blurred again by the scaling. This pack forces the game to draw those images at your output resolution instead.)&lt;br&gt;&lt;br&gt;&lt;b&gt;Font list&lt;/b&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Normal&lt;/b&gt; - 3x. Headers. Seen in NPC dialogue, the inventory, the map, and loading screens.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Caption&lt;/b&gt; - 3x. Small text. Seen in the inventory and quest menus, plus the title screen.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ancient&lt;/b&gt; - 3x. Sheikah script, used around the map and in the Hyrule Compendium.&lt;/li&gt;&lt;li&gt;&lt;b&gt;External&lt;/b&gt; - 3x. Button prompts.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Special&lt;/b&gt; - 2x. Large title lettering, such as location names when you enter an area.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NormalS&lt;/b&gt; - 2x. Small text in the HUD, menus, and map.&lt;/li&gt;&lt;/ul&gt;&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;The stretch fix&lt;/font&gt;&lt;/h1&gt;With bigger fonts installed, some of the game's text boxes start stretching or squishing their text sideways. The cause is a text-scaling setting in the game's layout files.&lt;br&gt;&lt;br&gt;Under the hood, every text box in BotW's UI is a text pane in a layout file. Many of those panes have a custom user-data entry called &lt;b&gt;TextScaleOn&lt;/b&gt;, composed of two numbers. It appears that the game uses those two numbers to fit text into boxes. The first number is measured against the font's original glyph size, so when you make the glyphs 2x or 3x larger, the fitment math comes out wrong by 2x or 3x also. Thus, the text gets drawn stretched or squished.&lt;br&gt;&lt;br&gt;The fix, then, is pretty simple: for every pane that uses &lt;b&gt;TextScaleOn&lt;/b&gt;, divide that first number by each font's upscale factor, and the text comes out normal!&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Requirements&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Cemu&lt;/b&gt;&lt;br&gt;&lt;b&gt;UKMM&lt;/b&gt;&lt;br&gt;&lt;b&gt;Breath of the Wild&lt;/b&gt; - US version, update v208&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Install&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;1.&lt;/b&gt; If you already use BOTW HD Fonts or another font mod, disable it in UKMM first.&lt;br&gt;&lt;b&gt;2.&lt;/b&gt; In UKMM, install the &lt;i&gt;4K HD Fonts + Stretch Fix&lt;/i&gt; package and apply.&lt;br&gt;&lt;b&gt;3.&lt;/b&gt; Copy the &lt;i&gt;UI Text Capture Resolution&lt;/i&gt; folder into Cemu's &lt;i&gt;graphicPacks&lt;/i&gt; folder.&lt;br&gt;&lt;b&gt;4.&lt;/b&gt; In Cemu's graphic packs window, enable it under &lt;i&gt;Breath of the Wild &gt; Mods&lt;/i&gt;.&lt;br&gt;&lt;b&gt;5.&lt;/b&gt; Pick the preset that matches the Resolution you chose in the &lt;i&gt;Graphics&lt;/i&gt; pack: 1.5x for 1080p, 2x for 1440p, 3x for 4K, 4x for 5K.&lt;br&gt;&lt;br&gt;&lt;font color="#ff9a3c"&gt;&lt;b&gt;Install the fonts through UKMM only.&lt;/b&gt;&lt;/font&gt; The stretch fix edits Bootup.pack. Many other mods also edit that archive. UKMM will merge each mod's changes into one Bootup.pack; copying the files in by hand replaces the whole archive and wipes out the other mods' changes.&lt;br&gt;&lt;br&gt;&lt;b&gt;To uninstall:&lt;/b&gt; disable the package in UKMM and apply, then disable the graphic pack in Cemu. Delete the UI Text Capture Resolution folder also.&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Compatibility&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;Conflicts with&lt;/b&gt; other font mods and with button-UI mods that replace the same layouts. Use one or the other.&lt;br&gt;&lt;br&gt;If you still see stretched text anywhere, please post a screenshot in the comments!&lt;hr&gt;&lt;h1&gt;&lt;font color="#5ad1e6"&gt;Credits&lt;/font&gt;&lt;/h1&gt;&lt;b&gt;paeyn&lt;/b&gt; - Made &lt;a href="https://gamebanana.com/mods/331274" target="_blank"&gt;BOTW HD Fonts&lt;/a&gt;, which this is built on.&lt;br&gt;&lt;b&gt;Torphedo, bi_soy_sauce&lt;/b&gt; - Helped paeyn find the original font files for BOTW HD Fonts.&lt;br&gt;&lt;b&gt;Self Deletus&lt;/b&gt; - Created the vector Sheikah alphabet used for the Ancient font.&lt;br&gt;&lt;b&gt;N8endo&lt;/b&gt; - Made HD Icons and Maps, which this mod pairs well with, and who inspired both me and paeyn.&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/4k_hd_fonts_stretch_fix.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/ui_text_capture_resolution.zip" type="application/zip"/>
+      <category>Font</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Restored Gerudo Sirwal for Linkle</title>
+      <author>CinderBlock</author>
+      <link>https://gamebanana.com/mods/751798</link>
+      <comments>https://gamebanana.com/mods/751798#PostsListModule</comments>
+      <guid isPermaLink="false">69c06ddb643d71d436988edadc8b78165b1d196e</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:36 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b15070565fc8.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b15071092f99.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1507774a80a.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Icons!&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Icons for the Heel and Slippers (HD or SD)&lt;br&gt;&lt;hr&gt;&lt;br&gt;&amp;nbsp;As per request of&lt;a href="https://gamebanana.com/members/1437551"&gt; Borkiee&lt;/a&gt;, i have herby present to you, hours of sleep deprived work!&lt;br&gt;&lt;br&gt;&lt;h3&gt;&lt;i&gt;&amp;nbsp;what can i say, the idea was good....&lt;/i&gt;&lt;/h3&gt;&lt;br&gt;&amp;nbsp;This mod restores the original pants of the Gerudo Outfit as well as adding the red cloth from the upper part of the set.&amp;nbsp; As always this mod comes with &lt;a href="//https://gamebanana.com/mods/420394"&gt;Logical Braids&lt;/a&gt; support and with options for footwear.&lt;br&gt;&lt;br&gt;&amp;nbsp;This mod also has icons to accompany it now, which means that it is now complete&lt;br&gt;&lt;br&gt;&amp;nbsp;Enjoy!&lt;br&gt;&lt;br&gt;&lt;a href="//https://gamebanana.com/members/1437551"&gt;Borkiee's&lt;/a&gt; request: &lt;span class="GreenColor"&gt;&lt;b&gt;&lt;a href="https://gamebanana.com/requests/100482"&gt;&amp;gt;&amp;gt;&amp;gt;&amp;gt;&amp;gt;&amp;gt;&amp;gt;&amp;nbsp;Linkle: Gerudo Sirwal Restored &amp;lt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;&lt;/a&gt;&lt;/b&gt;&lt;/span&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/restoredgerudosirwalforlinkle_11.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/restoredgerudosirwalforlinkle.bnp" type="application/octet-stream"/>
+      <category>Linkle</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Weapon Slots and Modifiers</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/754574</link>
+      <comments>https://gamebanana.com/mods/754574#PostsListModule</comments>
+      <guid isPermaLink="false">0636867285b30488701d52c764fce8e679a673e4</guid>
+      <pubDate>Fri, 11 Dec 2026 10:57:34 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1bd6adc225d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1bd6ae6a7d0.jpg"/&gt;&lt;br&gt;Set separate inventory limits for weapons, bows, and shields, with up to 80 slots per category. Equipment modifiers are saved in expanded slots. Requires &lt;strong&gt;Breath of the Wild Wii U v1.5.0 (v208)&lt;/strong&gt; on Cemu.&lt;br&gt;&lt;br&gt;&#13;
+&lt;h3&gt;Installation&lt;/h3&gt;&#13;
+&lt;ul&gt;&#13;
+&lt;li&gt;&lt;strong&gt;Cemu only:&lt;/strong&gt; Extract &lt;code&gt;Weapon_Slots_and_Modifiers.zip&lt;/code&gt; into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder. This version is for setups without another mod that replaces &lt;code&gt;Bootup.pack&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;strong&gt;UKMM:&lt;/strong&gt; Import &lt;code&gt;Weapon_Slots_UKMM.zip&lt;/code&gt; and deploy. Then extract &lt;code&gt;Weapon_Slots_Cemu.zip&lt;/code&gt; into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder.&lt;/li&gt;&#13;
+&lt;li&gt;&lt;strong&gt;BCML:&lt;/strong&gt; Install &lt;code&gt;Weapon_Slots_BCML.bnp&lt;/code&gt; and merge your mods. Then extract &lt;code&gt;Weapon_Slots_Cemu.zip&lt;/code&gt; into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder.&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+Enable &lt;strong&gt;Weapon Slots and Modifiers&lt;/strong&gt; in Cemu, choose your limits, and restart the game. If upgrading through UKMM or BCML, update both the mod manager package and the Cemu graphic pack.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/weapon_slots_and_modifiers_v111.zip" type="application/zip"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>Stamina Combat</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/754252</link>
+      <comments>https://gamebanana.com/mods/754252#PostsListModule</comments>
+      <guid isPermaLink="false">807f80896181352d7d9bfc78056aa87093f71795</guid>
+      <pubDate>Thu, 10 Dec 2026 19:08:22 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1af86cb2876.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1af86ce99ce.jpg"/&gt;&lt;br&gt;&lt;ul&gt;&#13;
+&lt;li&gt;&lt;strong&gt;Stamina Combat&lt;/strong&gt; — Attacks, jumps, dodges, and blocked hits cost stamina. Holding your shield up pauses recovery, and a hit that drains the last of your stamina breaks your guard.&lt;br&gt;&lt;ol&gt;&#13;
+&lt;li&gt;Download and extract the ZIP for each mod you want to use.&lt;/li&gt;&#13;
+&lt;li&gt;Copy each extracted &lt;code&gt;BreathOfTheWild_...&lt;/code&gt; folder into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder. Each mod folder should contain its own &lt;code&gt;rules.txt&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;li&gt;In Cemu, open &lt;strong&gt;Options → Graphic Packs → The Legend of Zelda: Breath of the Wild → Mods&lt;/strong&gt; and enable the packs you want.&lt;/li&gt;&#13;
+&lt;li&gt;Launch the game. If it was already running when you copied the files, restart it once so Cemu can load them.&lt;/li&gt;&#13;
+&lt;/ol&gt;&#13;
+These packs are for &lt;strong&gt;Breath of the Wild on Wii U, version 1.5.0 (v208)&lt;/strong&gt;. You can use each pack independently or enable all three together. UKMM is optional.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&#13;
+&lt;/ul&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/stamina_combat_b554c.zip" type="application/zip"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>R3 Target Lock</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/754249</link>
+      <comments>https://gamebanana.com/mods/754249#PostsListModule</comments>
+      <guid isPermaLink="false">df04af080db93a9da341112521e0d0766b2c35b2</guid>
+      <pubDate>Thu, 10 Dec 2026 19:06:15 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1af820d7c06.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1af8242cb08.jpg"/&gt;&lt;br&gt;&lt;ul&gt;&#13;
+&lt;li&gt;&lt;strong&gt;R3 Target Lock&lt;/strong&gt; — Press R3 to lock onto a target and press it again to release. LT still controls the shield, and holding B while pressing LT opens the scope.&lt;br&gt;&lt;ol&gt;&#13;
+&lt;li&gt;Download and extract the ZIP for each mod you want to use.&lt;/li&gt;&#13;
+&lt;li&gt;Copy each extracted &lt;code&gt;BreathOfTheWild_...&lt;/code&gt; folder into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder. Each mod folder should contain its own &lt;code&gt;rules.txt&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;li&gt;In Cemu, open &lt;strong&gt;Options → Graphic Packs → The Legend of Zelda: Breath of the Wild → Mods&lt;/strong&gt; and enable the packs you want.&lt;/li&gt;&#13;
+&lt;li&gt;Launch the game. If it was already running when you copied the files, restart it once so Cemu can load them.&lt;/li&gt;&#13;
+&lt;/ol&gt;&#13;
+These packs are for &lt;strong&gt;Breath of the Wild on Wii U, version 1.5.0 (v208)&lt;/strong&gt;. You can use each pack independently or enable all three together. UKMM is optional.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&#13;
+&lt;/ul&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/r3_target_lock.zip" type="application/zip"/>
+      <category>Camera</category>
+      <category>Camera</category>
+    </item>
+    <item>
+      <title>Over-the-Shoulder Camera (Auto Switch)</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/744062</link>
+      <comments>https://gamebanana.com/mods/744062#PostsListModule</comments>
+      <guid isPermaLink="false">94239f9f6b99fd3d81bfaf91992e54bdc9dec7e6</guid>
+      <pubDate>Thu, 10 Dec 2026 18:55:08 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b02b14fece0f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b02b15008cc0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b02b2c086c08.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; version 2&lt;br&gt;&lt;p&gt;Fixed mod and new settings&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;ul&gt;&#13;
+&lt;li&gt;&lt;strong&gt;Shoulder Camera&lt;/strong&gt; — Customizable camera distance, height, and shoulder position, with smoother shoulder switching and wider framing when locked onto nearby enemies.&lt;br&gt;&lt;ol&gt;&#13;
+&lt;li&gt;Download and extract the ZIP for each mod you want to use.&lt;/li&gt;&#13;
+&lt;li&gt;Copy each extracted &lt;code&gt;BreathOfTheWild_...&lt;/code&gt; folder into Cemu’s &lt;code&gt;graphicPacks&lt;/code&gt; folder. Each mod folder should contain its own &lt;code&gt;rules.txt&lt;/code&gt;.&lt;/li&gt;&#13;
+&lt;li&gt;In Cemu, open &lt;strong&gt;Options → Graphic Packs → The Legend of Zelda: Breath of the Wild → Mods&lt;/strong&gt; and enable the packs you want.&lt;/li&gt;&#13;
+&lt;li&gt;Launch the game. If it was already running when you copied the files, restart it once so Cemu can load them.&lt;/li&gt;&#13;
+&lt;/ol&gt;&#13;
+These packs are for &lt;strong&gt;Breath of the Wild on Wii U, version 1.5.0 (v208)&lt;/strong&gt;. You can use each pack independently or enable all three together. UKMM is optional.&lt;br&gt;&lt;br&gt;&lt;/li&gt;&#13;
+&lt;/ul&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/shoulder_camera_53d79.zip" type="application/zip"/>
+      <category>Camera</category>
+      <category>Camera</category>
+    </item>
+    <item>
+      <title>Item Pickup Multiplier (2x / 3x / 4x / 8x)</title>
+      <author>K4t</author>
+      <link>https://gamebanana.com/mods/754159</link>
+      <comments>https://gamebanana.com/mods/754159#PostsListModule</comments>
+      <guid isPermaLink="false">200cd93afbfa78da17fcc0c258112b67a3d3ca9f</guid>
+      <pubDate>Thu, 10 Dec 2026 16:24:33 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1acbbadbedf.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1acc1da054b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1acc1d133ff.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1acc1d0edeb.jpg"/&gt;&lt;br&gt;Hey everyone! I got this idea from **Savage Wind** (which has a built-in item multiplier option) and really wanted to have something similar on Cemu, so I decided to try replicating it as a Graphic Pack for the Wii U version. Sorry in advance if a similar mod already exists — I honestly didn't check before making this!&lt;br&gt;&lt;br&gt;&lt;h2&gt;&amp;nbsp;What it does&lt;/h2&gt;&lt;br&gt;* Multiplies picked up **Materials** and **Arrows** with selectable presets: **2x, 3x, 4x, or 8x**.&lt;br&gt;&lt;br&gt;* **Safe filter:** Weapons, bows, shields, armor, food/elixirs, key items (Korok Seeds, Spirit Orbs, etc.), and rupees are completely untouched.&lt;br&gt;&lt;br&gt;* Respects the **999** item cap to avoid save issues.&lt;br&gt;&lt;br&gt;* Because it's a pure Cemu Graphic Pack, it won't conflict with your UKMM/BCML mods.&lt;br&gt;&lt;br&gt;*(Funny side note: if you drop a material from your inventory and pick it back up, it will also trigger the multiplier. I decided to leave it like that since it's pretty handy, just a heads-up!)*&lt;br&gt;&lt;br&gt;&lt;b&gt;Compatibility&lt;/b&gt;&lt;br&gt;&lt;br&gt;* **Cemu** (Wii U)&lt;br&gt;&lt;br&gt;* **BotW v1.5.0 (v208)** — works on **USA, EUR, and JPN** versions.&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;b&gt;How to install&lt;/b&gt;&lt;/h1&gt;&lt;br&gt;1. Download and extract the `BreathOfTheWild_ItemMultiplier` folder into your `Cemu/graphicPacks/` folder *(place it outside of `downloadedGraphicPacks` so it doesn't get overwritten)*.&lt;br&gt;&lt;br&gt;2. Open Cemu and go to **Options → Graphic Packs**.&lt;br&gt;&lt;br&gt;3. Expand **The Legend of Zelda: Breath of the Wild → Mods → Item Pickup Multiplier**, check the box, and pick your preferred multiplier.&lt;br&gt;&lt;br&gt;&lt;b&gt;Note on AI &amp;amp; Testing&lt;/b&gt;&lt;br&gt;&lt;br&gt;Just to be fully transparent, I was assisted by AI to analyze the code and write the PowerPC assembly patch for this Graphic Pack. I tested it myself on Cemu and haven't run into any crashes or bugs so far, but if you notice any issues, please let me know in the comments!&lt;br&gt;&lt;br&gt;(I also want to clarify that this is my first time making a mod of this kind, and also my first time publishing a mod on GameBanana!)</description>
+      <media:content url="https://files.gamebanana.com/mods/breathofthewild_itemmultiplier.zip" type="application/zip"/>
+      <category>Cemu Mods</category>
+      <category>Cemu Mods</category>
+    </item>
+    <item>
+      <title>Horse Tuning – Max Speed and Stamina</title>
+      <author>galaxy373792</author>
+      <link>https://gamebanana.com/mods/753906</link>
+      <comments>https://gamebanana.com/mods/753906#PostsListModule</comments>
+      <guid isPermaLink="false">30b13d6b658d45e93c99cb227c747c899fa2df5a</guid>
+      <pubDate>Thu, 10 Dec 2026 02:30:36 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1a0d989c00f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1a0d98a2f61.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1a0d98b6f3e.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Choose your horse for its looks, not its stats.&lt;/strong&gt;&lt;br&gt;&lt;br&gt;I made this mod after finding an adorable pink-and-white horse that I really liked, only to discover that it had terrible stats.&lt;br&gt;&lt;br&gt;This mod upgrades all 23 standard horse profiles to:&lt;br&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;5-star speed&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;li&gt;5-star stamina&lt;br&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;Original coat colors, strength, and temperament remain unchanged. Special horses are unaffected.&lt;br&gt;&lt;br&gt;The upgraded stats are also reflected in the stable menu, and the mod works with existing registered horses.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Installation&lt;/strong&gt;&lt;br&gt;&lt;br&gt;Download and install using UKMM.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Compatibility&lt;/strong&gt;&lt;br&gt;&lt;br&gt;Designed for BOTW (Wii U / Cemu). The original single-horse modification has been successfully tested in-game. The expanded version and UKMM package have not been fully playtested.&lt;br&gt;&lt;br&gt;Provided as-is, with no planned updates.&lt;br&gt;&lt;br&gt;Enjoy your horsepower!&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/horse_tuning.zip" type="application/zip"/>
+      <category>Horse</category>
+      <category>Mounts</category>
+    </item>
+    <item>
+      <title>Lefty Link &amp; Linkle</title>
+      <author>Molybdenuw</author>
+      <link>https://gamebanana.com/mods/744049</link>
+      <comments>https://gamebanana.com/mods/744049#PostsListModule</comments>
+      <guid isPermaLink="false">4da36bc4024e147284181847e946b1315d1cd241</guid>
+      <pubDate>Wed, 09 Dec 2026 13:49:18 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b029fc607a4c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b029fc60b9f3.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; fix v3&lt;br&gt;&lt;p&gt;Sheikah Slate fixed, and sword straps mirrored&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;Left-Handed Legacy — Link &amp; Linkle&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&#13;
+For most of the series, Link was a lefty. This mod brings that tradition back to Breath of the Wild: both Link and Linkle now wield their weapons in the left hand and carry the shield on the right, just like in the classic Zelda games.&lt;br&gt;&lt;br&gt;&#13;
+&lt;strong&gt;Features&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&#13;
+&lt;ul dir="ltr"&gt;&#13;
+&lt;li&gt;Weapons held and swung with the left hand&lt;/li&gt;&#13;
+&lt;li&gt;Shield carried on the right arm&lt;/li&gt;&#13;
+&lt;li&gt;[Mirrored combat animations / sheathing / bow handling]&lt;/li&gt;&#13;
+&lt;li&gt;Works for both Link and Linkle&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;strong&gt;Requirements&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&#13;
+&lt;ul dir="ltr"&gt;&#13;
+&lt;li&gt;BotW for Wii U, update 1.5.0 (v208), on Cemu&lt;/li&gt;&#13;
+&lt;li&gt;For Linkle: The Linkle Mod 3.0 and Girly Animation Pack&lt;/li&gt;&#13;
+&lt;li&gt;Install with UKMM or BCML&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;strong&gt;Known issues&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&#13;
+&lt;ul dir="ltr"&gt;&#13;
+&lt;li&gt;[Some animations or cutscenes may still show right-handed poses]&lt;/li&gt;&#13;
+&lt;/ul&gt;&#13;
+&lt;em&gt;Wield the sword the way heroes did in the old days.&lt;/em&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;Found a bug?&lt;/strong&gt;&lt;br&gt;&#13;
+Please let me know in the comments! Screenshots and a short description of what happened (and which mods you're using) help a lot.</description>
+      <media:content url="https://files.gamebanana.com/mods/leftylink_complete.zip" type="application/zip"/>
+      <category>Player</category>
+      <category>Player</category>
+    </item>
+    <item>
+      <title>NPC Weapons</title>
+      <author>Little Zelda guy</author>
+      <link>https://gamebanana.com/mods/549432</link>
+      <comments>https://gamebanana.com/mods/549432#PostsListModule</comments>
+      <guid isPermaLink="false">08cba69ce7d2e0ae62402a6a51172ef721c5e77b</guid>
+      <pubDate>Tue, 08 Dec 2026 13:35:09 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6712af5743749.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6712afa85d641.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6712afa877d77.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6712afa87b3bf.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6712afa87869d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6712afa875b70.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6712afa8bf6f8.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Forgotten Sword&lt;br&gt;&lt;em&gt;Change&lt;/em&gt;: Added the Forgotten Sword (Find it on top of the eight heroine sword in Gerudo highlands)&lt;br&gt;&lt;hr&gt;&lt;br&gt;Various items and weapons from NPC around Hyrule can now be used as weapons by Link, made by &lt;a href="https://gamebanana.com/members/3744025"&gt;Little Zelda guy&lt;/a&gt;!&lt;br&gt;&lt;br&gt;Check the video to see the weapon's locations!&lt;br&gt;&lt;br&gt;The Old Man's Lantern's original creator is &lt;a href="https://gamebanana.com/members/1704241"&gt;banan039&lt;/a&gt;.</description>
+      <media:content url="https://files.gamebanana.com/mods/npcweapons.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/npc_weapons.bnp" type="application/octet-stream"/>
+      <category>Weapons</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Shader Swords</title>
+      <author>Little Zelda guy</author>
+      <link>https://gamebanana.com/mods/753000</link>
+      <comments>https://gamebanana.com/mods/753000#PostsListModule</comments>
+      <guid isPermaLink="false">351d293b7e3b2211eb165a30c0857f4cca792312</guid>
+      <pubDate>Tue, 08 Dec 2026 12:11:49 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f23b4f8ce.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f245ae132.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f2502cf7b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f28c275e3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f297126e5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f2a28e1e7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f2af3423a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f2c117dfc.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b17f38087bd5.jpg"/&gt;&lt;br&gt;This mod adds 8 new swords that use unique in-game shaders.&lt;br&gt;&lt;br&gt;&lt;span class="RedColor"&gt;Swords and Locations:&lt;/span&gt;&lt;br&gt;&lt;br&gt;Cryonis sword- Near Cryonis Shrine&lt;br&gt;&lt;br&gt;Ghost Sword- Temple of Time&lt;br&gt;&lt;br&gt;Invisible sword- Hateno ancient tech lab&lt;br&gt;&lt;br&gt;Ice sword- Hebra plunge&lt;br&gt;&lt;br&gt;Glowing stone sword- Darb pond in Death mountain&lt;br&gt;&lt;br&gt;Dragon scale Sword- In a big chunk of ground near Akkala Wilds/In the little cliff overlooking the labyrinth&lt;br&gt;&lt;br&gt;Satori sword- At the top of Satori mountain&lt;br&gt;&lt;br&gt;Malice sword- Near some malice puddles in Castle Town&lt;br&gt;&lt;br&gt;&lt;span class="RedColor"&gt;Have Fun!!!&lt;/span&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/shader_swords.bnp" type="application/octet-stream"/>
+      <category>Weapons</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Proper Soldier's Greaves For Linkle</title>
+      <author>CinderBlock</author>
+      <link>https://gamebanana.com/mods/749531</link>
+      <comments>https://gamebanana.com/mods/749531#PostsListModule</comments>
+      <guid isPermaLink="false">0d54b8dc5a68a470cdc87b1ec4ba8e5797538184</guid>
+      <pubDate>Sun, 06 Dec 2026 10:32:46 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0fb191d5c5f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0fb1a77557b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0fb1c648b8a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1537962a169.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0fb1d78ca87.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Icons and Full Compatiblity&lt;br&gt;&lt;p&gt;This mod is now complete, have fun!&lt;/p&gt;&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added Compatibility with Royal Knight Armor for Linkle (Logical Braids with no right Pauldron)&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Added Icons (HD, WiiU quality as options)&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;h1&gt;&lt;i&gt;&amp;nbsp;"3.0 Linkle's soldier greaves always seemed awkward to me due to her lower armor. What kind of soldier would dash into battle with shorts? What's next? Riding bears into battle? Nonsense! A real Soldier would wear the proper protection, and then ride a bear."&lt;/i&gt;&lt;/h1&gt;&lt;br&gt;&amp;nbsp;That was what i said almost a year ago, when i made a public request for someone to make Linkle wear pants and perhaps a bit of armor with her greaves. Sadly, it didn't happen, and i moved on with my life.&lt;br&gt;&lt;br&gt;&amp;nbsp;But, recently, the idea began reappearing within the confines of my mind. pressuring me to bring it into reality. And so, i learned how export and import models to Botw, and did it myself.&lt;br&gt;&lt;br&gt;&amp;nbsp;And now, almost a year later, Linkle can finally wear pants with her iron boots.&lt;br&gt;&lt;br&gt;&amp;nbsp;As per my own request, this mod is compatible with &lt;a href="https://gamebanana.com/mods/420394"&gt;Logical Braids&lt;/a&gt;, as well as any mods that change only the textures of the Soldier's Set, as the textures remain the exact same in my mod.&lt;br&gt;&lt;br&gt;&amp;nbsp;A good example would be the &lt;a href="https://gamebanana.com/mods/407301"&gt;Royal Knight Armor for Linkle 3.0&lt;/a&gt;, which was the mod that made me have the idea in the first place. (Thank you very much &lt;a href="https://gamebanana.com/members/1629785"&gt;Kyrious&lt;/a&gt;, i only created this mod because i loved yours, and wanted to take it a step further.)&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;This mod is now complete&lt;/span&gt;, as it has full dye, &lt;a href="https://gamebanana.com/mods/420394"&gt;logical braids&lt;/a&gt; and&amp;nbsp;&lt;a href="https://gamebanana.com/mods/407301"&gt;Royal Knight Armor for Linkle 3.0&lt;/a&gt;&amp;nbsp;compatibility.&amp;nbsp;&lt;br&gt;&lt;br&gt;Just download the mod, choose the model and icons you want and have fun!&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;span class="RedColor"&gt;WARNING:&lt;/span&gt;&lt;/h1&gt;&amp;nbsp;If you want to play with linkle's default hair and no right pauldron, you have to download&amp;nbsp;&lt;a href="https://gamebanana.com/mods/407301"&gt;Royal Knight Armor for Linkle 3.0&lt;/a&gt;, as this mod only provides the &lt;a href="https://gamebanana.com/mods/420394"&gt;Logical Braids&lt;/a&gt; version of it.&lt;br&gt;&lt;br&gt;&amp;nbsp;I did not make the original model and textures, and it would be incredibly wrong of me to provide them without the Author's permission.&amp;nbsp;</description>
+      <media:content url="https://files.gamebanana.com/mods/propersoldiersgreavesforlinkle_11.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/propersoldiersgreavesforlinkle_10.bnp" type="application/octet-stream"/>
+      <category>Linkle</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>Legend of Samus: BotW</title>
+      <author>Samus_Aran</author>
+      <link>https://gamebanana.com/mods/571123</link>
+      <comments>https://gamebanana.com/mods/571123#PostsListModule</comments>
+      <guid isPermaLink="false">63fd9a526dc8f5cf0a075f59fbe5119fb96ef338</guid>
+      <pubDate>Mon, 30 Nov 2026 12:17:00 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/67a2e86225596.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/688752947d81f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b559462331a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6deec146d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6e0f18c89.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/679875c026681.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6f32e4fb0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6f35b8eb9.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6f3f2c9de.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/679875c0e297a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6f3b60be3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/689af7d666ee6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6e403379b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/67b65b6dde32e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b01f5f5288c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6f209fefd.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0b75b468c2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/67bf52a321a2d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/67ac721d1c753.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/689afa8a3b7d7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0f99950501.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0b59272679.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0b5a41d9c8.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0b5b21a9a3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0f8bd8d9f3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b559e5993a4.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0f92d31f28.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b6a076ddc25.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0f9cfa12df.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0b5801e78b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0fa2b475cc.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b762e7eba11.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68af6f2e044dd.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/67d429e1cea4d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b7632141d33.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b93006b26d3.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b93088dcb29.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b9300e75721.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/688753a8bc19c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68a0fa7ec61b7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/692720c49e51f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/68b19107aa20f.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Armgun Colors and Menu Icons&lt;br&gt;&lt;p&gt;I changed the armgun textures to be unique for each one. Now each gun has different colored accent lights. &lt;br&gt;&lt;br&gt;The menu icons for the armguns and armor pieces have all been updated to 3D models similar to the ones found in Legend of Samus: TotK.&lt;br&gt;&lt;br&gt;This update only includes a UKMM version and not a BCML version. I would have to set up BCML again to repackage it. If someone wants that, just let me know in the comments and I'll make one. I left the previous bnp version in the archives.&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/3xtbZJItcKM" frameborder="0" allowfullscreen=""&gt;&lt;/iframe&gt;&lt;br&gt;&lt;br&gt;&lt;i&gt;*The video above does not show the latest updates, like icons, descriptions, or armor mixing, but still showcases the main features.&amp;nbsp;&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;h1&gt;&lt;span class="GreenColor"&gt;Hello Metroid fans :)&lt;/span&gt;&lt;/h1&gt;Ever wanted to explore the world of Hyrule as Samus Aran? Now you can!&lt;br&gt;&lt;br&gt;&lt;u&gt;&lt;i&gt;&lt;span class="GreenColor"&gt;&lt;span class="RedColor"&gt;INCLUDES&lt;/span&gt;&lt;/span&gt;&lt;/i&gt;&lt;/u&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;All Armors are made to look like different Suits from the series.&lt;/li&gt;&lt;li&gt;Armor colors are designed to be lore accurate, but also allow for mixing and matching.&lt;/li&gt;&lt;li&gt;All armors now have effects that will upgrade with the armors.&lt;/li&gt;&lt;li&gt;All bows &amp;amp; arrows are made to look and act like Armguns &amp;amp; beams with sounds and effects.&lt;/li&gt;&lt;li&gt;5 Beam types and Missiles instead of arrows. Optional arrow crafting and bundle multipliers.&lt;/li&gt;&lt;li&gt;Power Bombs, Scan Visor, Grapple Beam, Samus' Gunship, and even a Metroid paraglider.&lt;/li&gt;&lt;li&gt;New hand-made icons and descriptions for everything listed above and more.&lt;/li&gt;&lt;li&gt;Beautiful main menu artwork hand-made to look like Samus in the style of BOTW art.&lt;/li&gt;&lt;li&gt;Complete menu and dialogue overhaul.&lt;/li&gt;&lt;li&gt;Sound effects and music from the Metroid series.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Many more little details.&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;br&gt;&lt;u&gt;&lt;span class="RedColor"&gt;&lt;i&gt;INSTALLATION&lt;/i&gt;&lt;/span&gt;&lt;/u&gt;&lt;br&gt;&lt;ol&gt;&lt;li&gt;Click on the yellow links below to start your downloads.&lt;/li&gt;&lt;li&gt;Drag all your downloaded zip/bnp files into UKMM (do not unzip files).&lt;/li&gt;&lt;li&gt;Reorder your mods to match the order you see below.&lt;/li&gt;&lt;li&gt;Activate UKMM in your graphics packs in CEMU.&lt;/li&gt;&lt;li&gt;Play game.&lt;br&gt;&lt;/li&gt;&lt;/ol&gt;&lt;br&gt;&lt;br&gt;&lt;u&gt;&lt;i&gt;&lt;span class="GreenColor"&gt;&lt;span class="RedColor"&gt;RECCOMMENDED MODS AND LOAD ORDER&lt;/span&gt;&lt;/span&gt;&lt;/i&gt;&lt;/u&gt;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; Other mods I recommend:&lt;/span&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/dl/957663"&gt;Improved Invisible Sheikah Slate&lt;/a&gt;&amp;nbsp;(Opional)&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/dl/958211"&gt;Invisible Sheathed Weapons&lt;/a&gt;&amp;nbsp;(Opional)&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/dl/666973"&gt;Summerset Voicepack&lt;/a&gt;&amp;nbsp;(Opional)&lt;/li&gt;&lt;li class="SelectedElement"&gt;&lt;span class="GreenColor"&gt;&lt;a href="https://gamebanana.com/dl/466677"&gt;Samus Mod&lt;/a&gt; (REQUIRED)&lt;br&gt;&lt;br&gt;My Mod:&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://gamebanana.com/dl/1725045"&gt;The Legend of Samus Breath of the Wild&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;&lt;br&gt;&lt;u&gt;&lt;i&gt;&lt;span class="GreenColor"&gt;&lt;span class="RedColor"&gt;DETAILS OF FEATURES&lt;/span&gt;&lt;/span&gt;&lt;/i&gt;&lt;/u&gt;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Logo &lt;/span&gt;- Changes the title screen to show Samus instead. I used original game art and ran them through filters in GIMP to make them blend with the BOTW art style.&amp;nbsp;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Armgun &lt;/span&gt;-&amp;nbsp;Replaces every bow model in the game with Samus' Armgun and makes them shoot in a straight line. Affects enemy bows and Includes icons and descriptions too.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Beams &lt;/span&gt;- Changes the arrows to have cool new effects and descriptions.&amp;nbsp;Includes 5 different beam types and Hyper Missiles! Affects enemy arrows too.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Power Bomb&lt;/span&gt;- Replaces both bombs to look like the Power Bomb in the classic series.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Scan Visor&lt;/span&gt; - Changes the Camera to instead look like the Scan Visor. (Now in High resolution!)&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Grapple Beam&lt;/span&gt; - Changes the Magnesis name and icon to the Grapple Beam.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Upgrades&lt;/span&gt; - Changes Heart and Stamina tanks into Energy Tanks and Missile Expansions. The health bar (heart shape) has been replaced with square energy bars.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Mobility&lt;/span&gt; - Increases jump height by about 3 times and (optionally )removes stamina consumption from sprinting. All other stamina related actions remain the same.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Armor &lt;/span&gt;- All armors have been replaced with various outfits from the metroid series. The best part is that every armor set can be upgraded and recolored, even the ones that normally aren't. Colors have also been designed to allow for mixing and matching. Lastly, all inventory icons and descriptions have been updated for each armor/color/upgrade. Original armor models are from Samus Mod.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Gunship &lt;/span&gt;- Master Cycle Zero has been replaced with Samus' Gunship. This is part of the Samus mod.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Metroid &lt;/span&gt;- The paraglider has been replaced with a baby metroid. This is part of the Samus mod.&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Icons and Descriptions&lt;/span&gt; - All icons and descriptions have been edited for every armor/color/upgrade, every armgun, most sheikah tools, the paraglider, and some menu icons. All made with GIMP. No AI.&lt;br&gt;&lt;br&gt;&lt;i&gt;*No AI was involved in this entire project. All icons and artwork are hand made with GIMP.&amp;nbsp; Just to give you an idea, there are over 3000 edited files in this modpack. Check out my &lt;a href="https://patreon.com/TheOnlyQuarry" target="_blank"&gt;Patreon&lt;/a&gt; for more of my content.&lt;/i&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/legend_of_samus_breath_of_the_wild_v37g.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/logo_icons_03d33.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/legend_of_samus_breath_of_the_wild_v36b.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/legendofsamusbreathofthewildv36.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/legend_of_samus_breath_of_the_wild_v36_-_files.zip" type="application/zip"/>
+      <category>Mod Packs</category>
+      <category>Mod Packs</category>
+    </item>
+    <item>
+      <title>master cycle overdrive</title>
+      <author>poopv1</author>
+      <link>https://gamebanana.com/mods/748279</link>
+      <comments>https://gamebanana.com/mods/748279#PostsListModule</comments>
+      <guid isPermaLink="false">7737b9857f5aaa1946f88569054965f8bc4fb252</guid>
+      <pubDate>Mon, 30 Nov 2026 02:51:00 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0ce3752a1fd.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0ce38d83c14.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0ce39861691.jpg"/&gt;&lt;br&gt;Turns the Master Cycle Zero into a dirt bike you can tune while you ride.&lt;br&gt;&lt;br&gt;FEATURES&lt;br&gt;&lt;br&gt;- Top speed up to 12x (708 km/h limit) with much harder acceleration&lt;br&gt;&lt;br&gt;- Wall riding: hold accelerate on a steep surface and the bike sticks to it&lt;br&gt;&lt;br&gt;- Water riding: the bike floats and keeps driving instead of vanishing&lt;br&gt;&lt;br&gt;- Boost in the air and on water, so long jumps keep their speed&lt;br&gt;&lt;br&gt;- A real brake on ZL that slams the front wheel down&lt;br&gt;&lt;br&gt;- Wheelies, backflips and front flips; flipping over or landing hard no longer throws you off&lt;br&gt;&lt;br&gt;- Firmer suspension and a loud, deep engine that stays loud in the air&lt;br&gt;&lt;br&gt;- The bike no longer disappears when you walk away from it&lt;br&gt;&lt;br&gt;LIVE TUNER (optional, included)&lt;br&gt;&lt;br&gt;A small panel that sits on top of the game and changes the bike while you play: top speed, acceleration, wheelie limit, wall grip, boost, suspension firmness, bike size (0.5x to 3x, the camera backs off to match) and camera distance.&lt;br&gt;&lt;br&gt;Stock / Fast / Wild presets, plus an INSANE MODE button (20x speed limit, 8x acceleration). F8 hides or shows it. Source code is included.&lt;br&gt;&lt;br&gt;OPTIONAL EXTRAS (need UKMM)&lt;br&gt;&lt;br&gt;- On-screen button guide shows "Brake" on ZL (US English)&lt;br&gt;&lt;br&gt;- A big wooden jump ramp in the Gerudo Desert&lt;br&gt;&lt;br&gt;REQUIREMENTS&lt;br&gt;&lt;br&gt;- Cemu 2.x&lt;br&gt;&lt;br&gt;- Breath of the Wild update 1.5.0 (v208)&lt;br&gt;&lt;br&gt;- The Champions' Ballad DLC&lt;br&gt;&lt;br&gt;- Wii U version only (not Switch)&lt;br&gt;&lt;br&gt;INSTALL&lt;br&gt;&lt;br&gt;1. In Cemu: File &gt; Open Cemu folder, then open the graphicPacks folder.&lt;br&gt;&lt;br&gt;2. Copy the MasterCycleOverdrive folder from the zip into it.&lt;br&gt;&lt;br&gt;3. In Cemu: Options &gt; Graphic packs &gt; Breath of the Wild &gt; Mods, tick "Master Cycle Overdrive".&lt;br&gt;&lt;br&gt;4. Pick your options and start the game. Options only change when the game is restarted.&lt;br&gt;&lt;br&gt;For the tuner: start the game first, then run tuner/MasterCycleTuner.exe.&lt;br&gt;&lt;br&gt;KNOWN ISSUES&lt;br&gt;&lt;br&gt;- ZL still resets the camera as well as braking&lt;br&gt;&lt;br&gt;- At the highest speeds the game can't always load the world fast enough&lt;br&gt;&lt;br&gt;- Bike size is visual only; Link does not scale with it&lt;br&gt;&lt;br&gt;- Tested on the US version with Cemu 2.6&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/mastercycleoverdrive-v10.zip" type="application/zip"/>
+      <category>Motorcycle</category>
+      <category>Mounts</category>
+    </item>
+    <item>
+      <title>Invisible Bow of Light</title>
+      <author>Crayzcrafts</author>
+      <link>https://gamebanana.com/mods/747047</link>
+      <comments>https://gamebanana.com/mods/747047#PostsListModule</comments>
+      <guid isPermaLink="false">9f4ff46c5f0c99cd77da4d85e7aa3bdecdbe2c60</guid>
+      <pubDate>Sun, 29 Nov 2026 18:00:24 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0b0c62d19de.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0b0c754d3ee.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c69c24a5ef.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c69c27982f.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; Sacred Power&lt;br&gt;&lt;em&gt;Addition&lt;/em&gt;: Made it a seprate item&lt;br&gt;&lt;em&gt;Change&lt;/em&gt;: Found Near Outskirt Stable&lt;br&gt;&lt;hr&gt;&lt;br&gt;A simple Mod that makes the Bow of Light invisible and a separate item. Mainly if you want Zelda to use her power.  V 1.0 Need&lt;a href="https://gamebanana.com/mods/505278"&gt; This Mod&lt;/a&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/invisiblebowoflight.bnp" type="application/octet-stream"/>
+      <media:content url="https://files.gamebanana.com/mods/sacredpower.bnp" type="application/octet-stream"/>
+      <category>Bows</category>
+      <category>Skins</category>
+    </item>
+    <item>
+      <title>World of Warcraft Weapons</title>
+      <author>Little Zelda guy</author>
+      <link>https://gamebanana.com/mods/747731</link>
+      <comments>https://gamebanana.com/mods/747731#PostsListModule</comments>
+      <guid isPermaLink="false">db722e1752302eb18b5172c9245be8752f2fa528</guid>
+      <pubDate>Sun, 29 Nov 2026 14:49:32 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3a6407d38.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3a82186f0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3a9d533dc.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3ab1cb8a7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3acc939eb.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3ae464445.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3af9f292e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3b0f9ab5d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3b27e2df2.jpg"/&gt;&lt;br&gt;A request made by ZKCRMD7. It brings some weapons from WoW into botw.&lt;br&gt;&lt;span class="RedColor"&gt;Location&lt;span class="RedColor"&gt;s&lt;/span&gt;&lt;/span&gt;&lt;span class="RedColor"&gt;:&lt;/span&gt;&lt;br&gt;&lt;br&gt;Warden's edge: Sage Temple Ruins.&lt;br&gt;&lt;br&gt;Gloomshear: Typhlo Ruins.&lt;br&gt;&lt;br&gt;Tidefang: Faron Ruins.&lt;br&gt;&lt;br&gt;Celestial Blade: Hebra Great Skeleton.&lt;br&gt;&lt;br&gt;Models Created by CG Lads:&amp;nbsp;&lt;a href="https://sketchfab.com/3d-models/word-of-warcraft-swords-f1fb3af886394dec8a369ac0eec2caef" target="_blank"&gt;https://sketchfab.com/3d-models/word-of-warcraft-swords-f1fb3af886394dec8a369ac0eec2caef&lt;/a&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/world_of_warcraft_weapons.bnp" type="application/octet-stream"/>
+      <category>Weapons</category>
+      <category>Skins</category>
+    </item>
+  </channel>
+</rss>
