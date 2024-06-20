@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GameBanana - Super Mario Bros. Wonder</title>
+    <description>GameBanana - Super Mario Bros. Wonder</description>
+    <link>https://gamebanana.com/games/18604</link>
+    <atom:link rel="alternate" type="text/html" href="https://gamebanana.com/games/18604"/>
+    <atom:link rel="self" type="application/atom+xml" href="http://"/>
+    <image>
+      <url>https://images.gamebanana.com/static/img/favicon/favicon.ico</url>
+      <title>GameBanana - Super Mario Bros. Wonder</title>
+      <link>https://gamebanana.com/games/18604</link>
+    </image>
+    <item>
+      <title>a not special desert</title>
+      <author>Choclolate</author>
+      <link>https://gamebanana.com/mods/753706</link>
+      <comments>https://gamebanana.com/mods/753706#PostsListModule</comments>
+      <guid isPermaLink="false">1d7284faa2b3c48e53c9c9dccbcdc2913264d4f1</guid>
+      <pubDate>Wed, 09 Dec 2026 19:20:06 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b19a90c2571e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b19a90c27e3c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b19a90c29634.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b19a90c547da.jpg"/&gt;&lt;br&gt;well,&lt;span class="GreenColor"&gt; there's nothing to say there&lt;/span&gt;&lt;br&gt;&lt;br&gt;made with&lt;span class="GreenColor"&gt; Fushigi&lt;/span&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/a_not_special_desert.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>Wonder Challange Balloon</title>
+      <author>Choclolate</author>
+      <link>https://gamebanana.com/mods/751665</link>
+      <comments>https://gamebanana.com/mods/751665#PostsListModule</comments>
+      <guid isPermaLink="false">dfbd45db36f5ba53b757eccf578a08ddbead9b1a</guid>
+      <pubDate>Sun, 06 Dec 2026 01:32:34 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b14bb097c90e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b14bb1768a5e.jpg"/&gt;&lt;br&gt;Well, this mod is like a difficult balloon level,&lt;span class="RedColor"&gt; one bounce and almost in the start...&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Made with Fushigi&lt;/span&gt;&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/wonder_challange_balloon.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>panel of another balloon</title>
+      <author>Choclolate</author>
+      <link>https://gamebanana.com/mods/751616</link>
+      <comments>https://gamebanana.com/mods/751616#PostsListModule</comments>
+      <guid isPermaLink="false">cf6698b474b93f4e0adf0d0378397aaeebd77a53</guid>
+      <pubDate>Sat, 05 Dec 2026 23:54:48 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b14a2a255eab.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b14a2ac20a79.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1b0e777d983.jpg"/&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Well, remember another balloon, right?&lt;/span&gt; Well, i made the panel of that mod here</description>
+      <media:content url="https://files.gamebanana.com/mods/another_panel_2fce5.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/another_panel-update.zip" type="application/zip"/>
+      <category>Stand</category>
+      <category>Stand</category>
+    </item>
+    <item>
+      <title>Super Mario Bros. Wonder - Live Title Screen</title>
+      <author>.minired</author>
+      <link>https://gamebanana.com/mods/749975</link>
+      <comments>https://gamebanana.com/mods/749975#PostsListModule</comments>
+      <guid isPermaLink="false">602f4ebecb703c6feafb9d4af341a54f38043a12</guid>
+      <pubDate>Thu, 03 Dec 2026 02:02:50 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b10cdc4eb1ca.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b10cda7254a4.jpg"/&gt;&lt;br&gt;Hi guys! I decided to release this mod cause I thought it was pretty neat it was possible in the first place, using this template you can add a live Wonder title screen to your mod! I say live because instead of the normal Wonder title screen UI, it has an actual level in the background! All of this is possible with romfs editing as well! exefs is only needed to fix a small badge related bug on console.&lt;br&gt;&lt;br&gt;Everything you need for this to work is included in the release zip, though the only files I see people really editing is the BancMapUnit file and maybe some stage related stuff if you want to get real unique. To edit it in Fushigi (Super Mario Bros. Wonder Level Editor), rename Title.bcett.byml.zs to a normal level like for example Course001_Main.bcett.byml.zs (thats what I used). You have to rename it so Fushigi can read it, then when you are done just save it in Fushigi and then rename it back to Title.bcett.byml.zs. For the StageParam I just used normal Course001 references since thats what the level is as a base, but if you want to get creative you can make your own references and stuff.&lt;br&gt;If anyone has further questions they can reach out to me on the WonderLand discord server, have fun!&lt;br&gt;&lt;br&gt;Note as of now only version 1.0.0 of Wonder is supported, I will release compatibility updates when I can.&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/wonder_-_living_title.zip" type="application/zip"/>
+      <category>Title Screen/Title Logo</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Mario's Midnight Wonder</title>
+      <author>Getlucky12341</author>
+      <link>https://gamebanana.com/mods/747808</link>
+      <comments>https://gamebanana.com/mods/747808#PostsListModule</comments>
+      <guid isPermaLink="false">c2935b5d3e20ef371aa1849f8b3212d51fc6fa57</guid>
+      <pubDate>Sun, 29 Nov 2026 16:01:44 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3d831362a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3d86de9b5.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0c3d8a17655.jpg"/&gt;&lt;br&gt;Mario's Midnight Wonder is a 1-World mod for Super Mario Bros. Wonder created by Getlucky12. It was made for Version 1.0 of the game, and was tested used the Eden Emulator, but the levels also load on Ryujinx.&lt;br&gt;&lt;br&gt;There are 25 Wonder Seeds to collect in World 1, and a bonus credits level with 3 Wonder Seeds that can be unlocked via the secret exit in 1-2, however you need a drill suit to unlock it. Once you find the Drill Suit go back to 1-2.&lt;br&gt;&lt;br&gt;Some levels also have badges hidden in chests, if a level has a Star on the World Map, it means that level has a badge hidden inside a chest.&lt;br&gt;&lt;br&gt;Standees have been changed as well, each standee is now a picture of someone, they could be someone who helped on the mod or just someone random. You can purchase them from the Poplin Shop, along with other items such as badges and an extra Wonder Seed. Don't worry, you won't have to worry about getting duplicates.&lt;br&gt;&lt;br&gt;-=-&lt;br&gt;&lt;br&gt;If you plan on playing this mod for content, I'd love for you to tell me so I can watch it, I'm most active on Twitter and Bluesky and my username is Getlucky12341.&lt;br&gt;&lt;br&gt;You can also tag me on Youtube, my username is @Getlucky12 (Make sure you don't tag my old channel handle).&lt;br&gt;&lt;br&gt;Youtube got rid of "Sort by recently uploaded", which makes it more difficult for me to find smaller channels that play my mods, so tagging me on Youtube @Getlucky12 helps me see it.&lt;br&gt;&lt;br&gt;-=-&lt;br&gt;&lt;br&gt;Mod Creator: Getlucky12341&lt;br&gt;&lt;br&gt;World Map Path Edits: Jerby&lt;br&gt;&lt;br&gt;Music: Skymidi, Luminator, Lunarbunten&lt;br&gt;&lt;br&gt;Talking Flower Voices: Luminator, Arrowstotle, Mayro, RidersDX, Pacifist, The Dan Area, Demeech, Reecee, Chumba, Vinny Vinesauce, Rimea, Jelicrz, Roxie, Jerby, Getlucky12&lt;br&gt;&lt;br&gt;-=-&lt;br&gt;&lt;br&gt;Finally, you might notice that some text is kinda broken, some default messages cut off the last letter/character, and other cut off after the first word. This is one of those things where if I fixed one text box, another default text box would break, and I didn't want to edit every text box in the game until the problem fixed itself. But don't worry, any broken text is just default text that's not important.&lt;br&gt;&lt;br&gt;NO AI WAS USED IN THE MAKING OF THIS MOD&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/mario_s_midnight_wonder_by_getlucky12_version_12_.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>globoinks over differents sand</title>
+      <author>Choclolate</author>
+      <link>https://gamebanana.com/mods/747387</link>
+      <comments>https://gamebanana.com/mods/747387#PostsListModule</comments>
+      <guid isPermaLink="false">19af38e866aec6b3829a31deb24c75ff50d2b181</guid>
+      <pubDate>Sun, 29 Nov 2026 02:29:23 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0b8c937228a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0b8caf0606f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b0b8cdb7633b.jpg"/&gt;&lt;br&gt;&lt;b&gt;I made this mod because i was bored.&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Well, and because there's not much custom balloon levels, so i made one!&lt;/span&gt;&lt;br&gt;&lt;br&gt;Made with fushigi.</description>
+      <media:content url="https://files.gamebanana.com/mods/globoinks_over_different_sand.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>Another balloon</title>
+      <author>Choclolate</author>
+      <link>https://gamebanana.com/mods/743887</link>
+      <comments>https://gamebanana.com/mods/743887#PostsListModule</comments>
+      <guid isPermaLink="false">07a631ae1ec56b6199e64227d003c2e385d7334d</guid>
+      <pubDate>Sun, 22 Nov 2026 00:10:30 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6b023023e0d6c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1386d24a220.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b14208388603.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b14aff495f77.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6b1b10a4c7bbc.jpg"/&gt;&lt;br&gt;&lt;span class="GreenColor"&gt;Changes the balloon texture of characters, more are going to change soon&lt;/span&gt;&lt;br&gt;&lt;br&gt;this is my first mod btw i don't known how to modding &lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/another_balloon.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/another_balloon_fire.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/another_balloon-update.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/another_balloon-update2.zip" type="application/zip"/>
+      <media:content url="https://files.gamebanana.com/mods/another_balloon-update2_transforms.zip" type="application/zip"/>
+      <category>Peach</category>
+      <category>Characters</category>
+    </item>
+    <item>
+      <title>Rosalina Backport to Switch 1 Edition</title>
+      <author>MemetendoYT</author>
+      <link>https://gamebanana.com/mods/742250</link>
+      <comments>https://gamebanana.com/mods/742250#PostsListModule</comments>
+      <guid isPermaLink="false">d496e90e0a0dc3b76857bd19e235c0ca5dbb383c</guid>
+      <pubDate>Wed, 18 Nov 2026 16:59:41 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd3268bed9d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd31ed282b7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd320e5cfc6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd323fb8d8a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd323fc2c13.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd323fd7e8b.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6afd323fb0eb2.jpg"/&gt;&lt;br&gt;This mod replaces Daisy with Rosalina in Switch 1 edition of Super Mario Bros. Wonder, using assets from the Nintendo Switch 2 edition of the game.&lt;br&gt;&lt;br&gt;Currently the mod only supports v1.0.0!&lt;br&gt;&lt;br&gt;This mod is not a perfect port. Some things like certain effects and Luma are missing.</description>
+      <media:content url="https://files.gamebanana.com/mods/smbw_rosalina.zip" type="application/zip"/>
+      <category>Daisy</category>
+      <category>Characters</category>
+    </item>
+    <item>
+      <title>No Prince Florian</title>
+      <author>KeatonTheBot</author>
+      <link>https://gamebanana.com/mods/476525</link>
+      <comments>https://gamebanana.com/mods/476525#PostsListModule</comments>
+      <guid isPermaLink="false">88740db0e66baf0cc280bc5150e0f0b6af78ea2d</guid>
+      <pubDate>Wed, 19 Aug 2026 15:25:26 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/653edb8cf1829.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/653edb910b3b2.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; 1.2.1 Update&lt;br&gt;&lt;em&gt;Change&lt;/em&gt;: Added 1.2.1 support&lt;br&gt;&lt;hr&gt;&lt;br&gt;This mod prevents Prince Florian from popping out when you stand still during a level. Made this in response to a bounty: &lt;a href="https://gamebanana.com/requests/54654"&gt;https://gamebanana.com/requests/54654&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;i class="SelectedElement"&gt;&lt;b&gt;1.0.0-1.2.1&lt;/b&gt; support.&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Please note&lt;/b&gt;: For those on official hardware, you need to convert the .pchtxt file to .ips using ipswitch. &lt;a href="https://github.com/3096/ipswitch/blob/master/example/README.md" target="_blank"&gt;https://github.com/3096/ipswitch/blob/master/example/README.md&lt;/a&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/no_prince_florian.zip" type="application/zip"/>
+      <category>Other/Misc</category>
+      <category>Other/Misc</category>
+    </item>
+    <item>
+      <title>New Rosalina UI for Woman of Wonder</title>
+      <author>StarK1llerXx</author>
+      <link>https://gamebanana.com/mods/695402</link>
+      <comments>https://gamebanana.com/mods/695402#PostsListModule</comments>
+      <guid isPermaLink="false">db4702626806ec95a30967264754d1ebdf3ded08</guid>
+      <pubDate>Sat, 18 Jul 2026 18:32:02 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6a5bc68a98c16.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a5bc6943a731.jpg"/&gt;&lt;br&gt;Ever since the new Nintendo Switch 2 update for Super Mario Wonder, I've been wanting a new update for the Woman of Wonder mod. Sadly, the creator has decided to quit on the mod. So, I decided to do it myself! I'm taking absolutely NO credit or ownership of the Woman of Wonder mod all credits to @Dyster. I have not edited the life icon. Also, the outline for the render is a little thin. I'll update those things soon, but for now: Enjoy!</description>
+      <media:content url="https://files.gamebanana.com/mods/rosalina_new_ui.zip" type="application/zip"/>
+      <category>Toad</category>
+      <category>Characters</category>
+    </item>
+    <item>
+      <title>32:9 Super Ultrawide (For v1.2.1)</title>
+      <author>KillswitchR6</author>
+      <link>https://gamebanana.com/mods/690034</link>
+      <comments>https://gamebanana.com/mods/690034#PostsListModule</comments>
+      <guid isPermaLink="false">244e7f9c535c128a7a2710a180c2b5409fb52fc4</guid>
+      <pubDate>Mon, 29 Jun 2026 04:32:40 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/6a41f4dcdd87c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/6a41f4e24921b.jpg"/&gt;&lt;br&gt;There was no 32:9 patch compatible with v1.2.1 of the game so I did some magic and boom 32:9 is now back! (Ported from mod link below)&lt;br&gt;&lt;br&gt;Credit:&amp;nbsp;https://gamebanana.com/mods/474766&lt;br&gt;&lt;br&gt;Note: The port's UI is not 32:9. I may fix that in a update later in the future.&lt;br&gt;&lt;br&gt;Requirement:&lt;br&gt;SET ASPECT RATIO TO "Stretch to Window" IN YOUR EMULATOR!&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/329_super_ultrawide_6968b.zip" type="application/zip"/>
+      <category>Other/Misc</category>
+      <category>Other/Misc</category>
+    </item>
+    <item>
+      <title>Luigi Physics Mod</title>
+      <author>LUIGIGamer_pinha</author>
+      <link>https://gamebanana.com/mods/675859</link>
+      <comments>https://gamebanana.com/mods/675859#PostsListModule</comments>
+      <guid isPermaLink="false">9f7f7d9f518e01312e8a6bc58cb03b8dcf643ff0</guid>
+      <pubDate>Sat, 09 May 2026 16:07:23 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69ff5d76c7d0f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69ff5d7ec75aa.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69ff5d89897f3.jpg"/&gt;&lt;br&gt;This mod modifies Luigi's physics in Super Mario Bros. Wonder, giving the gameplay a fresh feel.&lt;br&gt;&lt;br&gt;CHANGES INCLUDED:&lt;br&gt;&lt;br&gt;1: Higher jumps&lt;br&gt;&lt;br&gt;2: Increased speed, but takes longer to get going&lt;br&gt;&lt;br&gt;3: Slips on the ground&lt;br&gt;&lt;br&gt;4: Spinning in the air makes him float more, but you'll lose a little control in the air.&lt;br&gt;&lt;br&gt;5: Wall jumps are higher&lt;br&gt;&lt;br&gt;6: Lower air speed&lt;br&gt;&lt;br&gt;7: Modifies the physics of some badges&lt;br&gt;&lt;br&gt;8: The Bubble Flower shoots bubbles in a more vertical position&lt;br&gt;&lt;br&gt;9: Fireballs bounce off the ground, but travel slowly&lt;br&gt;&lt;br&gt;Tip: This mod is designed to work best with the High Jump or Parachute Cap badges, as they make the best use of Luigi's physics.&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/luigi_physics_11_.rar" type="application/vnd.rar"/>
+      <media:content url="https://files.gamebanana.com/mods/luigi_physics_12_.rar" type="application/vnd.rar"/>
+      <category>Luigi</category>
+      <category>Characters</category>
+    </item>
+    <item>
+      <title>WonderLand Flip-Flop Jam</title>
+      <author>MemetendoYT</author>
+      <link>https://gamebanana.com/mods/670921</link>
+      <comments>https://gamebanana.com/mods/670921#PostsListModule</comments>
+      <guid isPermaLink="false">72fa90680d6d4d28d7b5fbd11b990896ccd702a2</guid>
+      <pubDate>Sun, 19 Apr 2026 19:01:27 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69e51cb3b99ca.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69e51cb3b778f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69e51cb3b91f9.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69e51cb3d2c7d.jpg"/&gt;&lt;br&gt;This mod is the result of a level design competition that was held in the WonderLand Discord Server. There are 7 different levels that interpret a "flip-flop" concept in unique and creative ways. We hope you enjoy!</description>
+      <media:content url="https://files.gamebanana.com/mods/wonderland_flip-flop_jam_0437f.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>SMBW: Calculator</title>
+      <author>MemetendoYT</author>
+      <link>https://gamebanana.com/mods/668830</link>
+      <comments>https://gamebanana.com/mods/668830#PostsListModule</comments>
+      <guid isPermaLink="false">89983ee8cc3770631e342ee7b7140dc7802d07e2</guid>
+      <pubDate>Sun, 12 Apr 2026 16:00:36 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69db34b346111.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69db347919b3a.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69db347964292.jpg"/&gt;&lt;br&gt;I made a 5-bit calculator in Super Mario Bros. Wonder, replaces 1-1 - "Welcome to the Flower Kingdom"</description>
+      <media:content url="https://files.gamebanana.com/mods/calculator_beaf9.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>Negative Emojis</title>
+      <author>Blue_Berryyy</author>
+      <link>https://gamebanana.com/mods/664631</link>
+      <comments>https://gamebanana.com/mods/664631#PostsListModule</comments>
+      <guid isPermaLink="false">93af8789ed366c083c251fea7593c4e0ae0cbe57</guid>
+      <pubDate>Sun, 29 Mar 2026 15:57:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69c94aeb8bd80.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69c94905573cd.jpg"/&gt;&lt;br&gt;Have you ever wanted to express your sadness in Super Mario Bros. Wonder?&lt;br&gt;&lt;br&gt;This mod replaces the original emojis with sadder ones.&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/negative_emojis.rar" type="application/vnd.rar"/>
+      <category>UI</category>
+      <category>UI</category>
+    </item>
+    <item>
+      <title>Jump! Run! Wall Jump!</title>
+      <author>NellieWoof</author>
+      <link>https://gamebanana.com/mods/478158</link>
+      <comments>https://gamebanana.com/mods/478158#PostsListModule</comments>
+      <guid isPermaLink="false">046aee7811c1abaabb5ee188f1ae5af8901a7ee0</guid>
+      <pubDate>Fri, 27 Mar 2026 18:16:05 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/654c24473a9f0.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/654c244bd6d5f.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/654c24505b9b2.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/654c246b77456.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/654c24732c3d6.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/654c247c773fa.jpg"/&gt;&lt;br&gt;&lt;strong&gt;Update:&lt;/strong&gt; 1.2.0 support&lt;br&gt;&lt;p&gt;1.2.0 changed the name of some files and also their contents so i had to change those in order to support 1.2.0 (the files for 1.1.0 1.0.2 1.0.1 and 1.0.0 are still present so the mod still works on those versions)&lt;/p&gt;&lt;br&gt;&lt;hr&gt;&lt;br&gt;With the level editor making it's initial release, i decided to make a short level based on the colored block mechanic that appeared in 2 levels. This level goes over the original one in World 2.&lt;br&gt;&lt;br&gt;edit : original video has been deleted by Nintendo of Japan, here's an &lt;a href="https://seed126.bitchute.com/lRWvyBs9H8ld/kaAAE0EtMtw0.mp4" target="_blank"&gt;alternative link&lt;/a&gt; &lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/jump_run_wall_jump_e6a15.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>Timed On/Off Switching Signal Tag</title>
+      <author>FrozenMuncher</author>
+      <link>https://gamebanana.com/mods/661398</link>
+      <comments>https://gamebanana.com/mods/661398#PostsListModule</comments>
+      <guid isPermaLink="false">dc11406cbe49f64942f542eff28ee40a6c46d170</guid>
+      <pubDate>Wed, 18 Mar 2026 17:18:13 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69badd9e3a613.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69baddd04c98a.jpg"/&gt;&lt;br&gt;A signal tag that switches a signal on and off periodically. It has multiple settings to expand its use-cases.&lt;br&gt;&lt;br&gt;These are the settings and what they do:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;code&gt;&lt;b&gt;MapFrameOn&lt;/b&gt;&lt;/code&gt;: Number of frames the signal stays on&lt;/li&gt;&lt;li&gt;&lt;code&gt;&lt;b&gt;MapFrameOff&lt;/b&gt;&lt;/code&gt;: Number of frames the signal stays off&lt;/li&gt;&lt;li&gt;&lt;code&gt;&lt;b&gt;RepeatNum&lt;/b&gt;&lt;/code&gt;: Number of times the signal gets turned on or off (note that both turning on and turning off are counted here, meaning a value of 1 means it only turns on, while a value of 2 means it turns on once and then off once). A value of 0 means it switches indefinitely.&lt;/li&gt;&lt;li class="SelectedElement"&gt;&lt;code&gt;&lt;b&gt;IsStartSignalOn&lt;/b&gt;&lt;/code&gt;: The actor starts with the signal being on&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;b&gt;&lt;u&gt;Usage&lt;/u&gt;&lt;/b&gt;&lt;br&gt;To add this actor into your mod, copy the &lt;code&gt;.pack.zs&lt;/code&gt; file into your mod's &lt;code&gt;romfs/Pack/Actor/&lt;/code&gt; folder and add the yaml entries you find in &lt;code&gt;ActorInfo.txt&lt;/code&gt; and &lt;code&gt;GameActorInfo.txt&lt;/code&gt; to their respective files inside &lt;code&gt;romfs/RSDB/&lt;/code&gt;.</description>
+      <media:content url="https://files.gamebanana.com/mods/timedonoffsignaltag.zip" type="application/zip"/>
+      <category>Custom Actors</category>
+      <category>Custom Actors</category>
+    </item>
+    <item>
+      <title>Custom Level: NSMBW: 7-1 Remake</title>
+      <author>MemetendoYT</author>
+      <link>https://gamebanana.com/mods/660745</link>
+      <comments>https://gamebanana.com/mods/660745#PostsListModule</comments>
+      <guid isPermaLink="false">ff9c8cf44a12cb248a59f7e0e3cfa03eea09ed97</guid>
+      <pubDate>Mon, 16 Mar 2026 16:23:36 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69b82d93e7dbd.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69b82ca127fa7.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69b82e6c71494.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69b82e6c7565c.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69b82e6c8f40f.jpg"/&gt;&lt;br&gt;Remake of NSMBW: 7-1 in Wonder</description>
+      <media:content url="https://files.gamebanana.com/mods/nsmbw_7-1_3e581.zip" type="application/zip"/>
+      <category>Worlds/Levels</category>
+      <category>Worlds/Levels</category>
+    </item>
+    <item>
+      <title>Solid Flip/Turn Block with Item Function!</title>
+      <author>BlackLuma_NNA</author>
+      <link>https://gamebanana.com/mods/660120</link>
+      <comments>https://gamebanana.com/mods/660120#PostsListModule</comments>
+      <guid isPermaLink="false">feb587bb7f673b99f58a559f0bdd25016fe05c46</guid>
+      <pubDate>Sat, 14 Mar 2026 22:54:58 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69bc56c31327e.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69b5e39177714.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69b5e39187821.jpg"/&gt;&lt;br&gt;This is apart of my New Super Mario Bros. Wonder mod and I thought I'd share a few things from it to the public before the game releases!&lt;br&gt;Also comes with bindable version&lt;br&gt;Please give credit if you use it, thank you!&lt;br&gt;Link to the NewSMBW page: &lt;a href="https://gamebanana.com/wips/98454" class="SelectedElement"&gt;https://gamebanana.com/wips/98454&lt;/a&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/solid_flip_turn_block_w_item_function.zip" type="application/zip"/>
+      <category>Custom Actors</category>
+      <category>Custom Actors</category>
+    </item>
+    <item>
+      <title>SMB.W Custom Level - Marimba Madness</title>
+      <author>Sample_text7706</author>
+      <link>https://gamebanana.com/mods/657925</link>
+      <comments>https://gamebanana.com/mods/657925#PostsListModule</comments>
+      <guid isPermaLink="false">4e41429368db665ea5282927452e413e10422894</guid>
+      <pubDate>Fri, 06 Mar 2026 04:41:07 +0000</pubDate>
+      <description>&lt;img src="https://images.gamebanana.com/img/ss/mods/69aa4c8d8620d.jpg"/&gt;&lt;img src="https://images.gamebanana.com/img/ss/mods/69aa4c96c3306.jpg"/&gt;&lt;br&gt;1-2 of my little level series&lt;br&gt;&lt;br&gt;</description>
+      <media:content url="https://files.gamebanana.com/mods/smbw_mod.rar" type="application/vnd.rar"/>
+      <category>Mario</category>
+      <category>Characters</category>
+    </item>
+  </channel>
+</rss>
