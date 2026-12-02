@@ -1,5 +1,5 @@
 diff --git i/bridges/AO3Bridge.php w/bridges/AO3Bridge.php
-index 5cc208d8..009e701f 100644
+index 5cc208d8..7210a406 100644
 --- i/bridges/AO3Bridge.php
 +++ w/bridges/AO3Bridge.php
 @@ -80,6 +80,12 @@ class AO3Bridge extends BridgeAbstract
@@ -15,6 +15,15 @@ index 5cc208d8..009e701f 100644
          ];
          $urls = [$url];
          foreach ($mirrors as $mirror) {
+@@ -94,7 +100,7 @@ class AO3Bridge extends BridgeAbstract
+         foreach ($urls as $url) {
+             try {
+                 return getContents($url, $headers);
+-            } catch (HttpException $e) {
++            } catch (Exception $e) {
+                 $lastException = $e;
+             }
+         }
 @@ -131,7 +137,7 @@ class AO3Bridge extends BridgeAbstract
          $response = $this->getContentsWithFallback($url, $headers);
  

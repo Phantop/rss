@@ -34,7 +34,7 @@ index d16f1d89..dfaf4486 100644
 +                'bridge' => 'ao3',
 +                'handler' => fn($p) => [
 +                    'context' => 'List',
-+                    'range' => 'all',
++                    // 'range' => 'all',
 +                    'url' => 'https://archiveofourown.org' . substr($p, 4)
 +                ]
 +            ],
