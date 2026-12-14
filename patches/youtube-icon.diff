@@ -1,11 +1,13 @@
-diff --git i/bridges/YouTubeFeedExpanderBridge.php w/bridges/YouTubeFeedExpanderBridge.php
-index a19c0782..5a90b1a3 100644
---- i/bridges/YouTubeFeedExpanderBridge.php
-+++ w/bridges/YouTubeFeedExpanderBridge.php
-@@ -40,6 +40,21 @@ class YouTubeFeedExpanderBridge extends FeedExpander
+diff --git c/bridges/YouTubeFeedExpanderBridge.php i/bridges/YouTubeFeedExpanderBridge.php
+index 76e9f295..d5885218 100644
+--- c/bridges/YouTubeFeedExpanderBridge.php
++++ i/bridges/YouTubeFeedExpanderBridge.php
+@@ -38,6 +38,26 @@ class YouTubeFeedExpanderBridge extends FeedExpander
+         ]
+     ]];
  
-     public function getIcon()
-     {
++    public function getIcon(): void
++    {
 +        $cacheKey = 'icon_' . $this->getInput('channel');
 +        $icon = $this->loadCacheValue($cacheKey);
 +        if ($icon) {
@@ -21,18 +23,21 @@ index a19c0782..5a90b1a3 100644
 +            }
 +        }
 +
-         return parent::getIcon();
-     }
- 
-diff --git i/tests/YouTubeFeedExpanderBridgeTest.php w/tests/YouTubeFeedExpanderBridgeTest.php
-index 4f688721..3952d4d6 100644
---- i/tests/YouTubeFeedExpanderBridgeTest.php
-+++ w/tests/YouTubeFeedExpanderBridgeTest.php
++        return parent::getIcon();
++    }
++
+     public function collectData(): void
+     {
+         $url = 'https://www.youtube.com/feeds/videos.xml?channel_id=' . $this->getInput('channel');
+diff --git c/tests/YouTubeFeedExpanderBridgeTest.php i/tests/YouTubeFeedExpanderBridgeTest.php
+index 77ad79b5..df21c3bb 100644
+--- c/tests/YouTubeFeedExpanderBridgeTest.php
++++ i/tests/YouTubeFeedExpanderBridgeTest.php
 @@ -79,6 +79,16 @@ class YouTubeFeedExpanderBridgeTest extends TestCase
          $this->assertSame('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ', $result['uri']);
      }
  
-+    public function testGetIconCache()
++    public function testGetIconCache(): void
 +    {
 +        $cache = new \ArrayCache();
 +        $bridge = new \YouTubeFeedExpanderBridge($cache, new \NullLogger());
@@ -42,6 +47,6 @@ index 4f688721..3952d4d6 100644
 +        $this->assertSame('https://example.com/icon.jpg', $bridge->getIcon());
 +    }
 +
-     public function testGetIconFallback()
+     public function testGetIconFallback(): void
      {
          $bridge = new \YouTubeFeedExpanderBridge(new \ArrayCache(), new \NullLogger());
