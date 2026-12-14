@@ -1,7 +1,7 @@
-diff --git i/formats/MrssFormat.php w/formats/MrssFormat.php
-index 4066ec73..f6321113 100644
---- i/formats/MrssFormat.php
-+++ w/formats/MrssFormat.php
+diff --git c/formats/MrssFormat.php i/formats/MrssFormat.php
+index a3328cfa..7436f9f8 100644
+--- c/formats/MrssFormat.php
++++ i/formats/MrssFormat.php
 @@ -113,6 +113,7 @@ class MrssFormat extends FormatAbstract
              $itemTimestamp = $item->getTimestamp();
              $itemTitle = $item->getTitle();
@@ -23,10 +23,10 @@ index 4066ec73..f6321113 100644
              $entryGuid = $document->createElement('guid');
              $entryGuid->setAttribute('isPermaLink', $isPermaLink);
              $entry->appendChild($entryGuid);
-diff --git i/lib/FeedItem.php w/lib/FeedItem.php
-index 5fb9240e..ff243e52 100644
---- i/lib/FeedItem.php
-+++ w/lib/FeedItem.php
+diff --git c/lib/FeedItem.php i/lib/FeedItem.php
+index 0f7bcfb2..ab051b33 100644
+--- c/lib/FeedItem.php
++++ i/lib/FeedItem.php
 @@ -3,6 +3,7 @@
  class FeedItem
  {
@@ -58,7 +58,7 @@ index 5fb9240e..ff243e52 100644
          return $this->uri;
      }
  
--    public function setURI($uri)
+-    public function setURI($uri): void
 +    private function validateURI($uri): ?string
      {
 -        $this->uri = null;
@@ -83,7 +83,7 @@ index 5fb9240e..ff243e52 100644
 +        return $uri;
      }
  
-+    public function setURI($uri)
++    public function setURI($uri): void
 +    {
 +        $this->uri = $this->validateURI($uri);
 +    }
@@ -93,7 +93,7 @@ index 5fb9240e..ff243e52 100644
 +        return $this->comments;
 +    }
 +
-+    public function setComments($uri)
++    public function setComments($uri): void
 +    {
 +        $this->comments = $this->validateURI($uri);
 +     }
@@ -101,7 +101,7 @@ index 5fb9240e..ff243e52 100644
      public function getTitle(): ?string
      {
          return $this->title;
-@@ -253,6 +272,7 @@ class FeedItem
+@@ -252,6 +271,7 @@ class FeedItem
          return array_merge(
              [
                  'uri' => $this->uri,
