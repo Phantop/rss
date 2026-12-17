@@ -28,11 +28,10 @@ index 9d015839..afd3b0f6 100644
          ];
      }
  
-diff --git c/lib/network.php i/lib/network.php
-index d19f8771..2d8c31b8 100644
---- c/lib/network.php
-+++ i/lib/network.php
-@@ -4,7 +4,7 @@ declare(strict_types=1);
+diff --git a/lib/network.php b/lib/network.php
+--- a/lib/network.php
++++ b/lib/network.php
+@@ -4,7 +4,7 @@
  
  function fetch_dns_record(string $host): array
  {
@@ -41,17 +40,17 @@ index d19f8771..2d8c31b8 100644
  
      if ($record === false) {
          throw new \Exception(sprintf('Failed to fetch dns record: %s', $host));
-@@ -16,29 +16,30 @@ function fetch_dns_record(string $host): array
+@@ -16,29 +16,30 @@
      return $record;
  }
  
--class Ipv4Address
-+abstract class IpAddress
+-class Ipv4Address implements \Stringable
++abstract class IpAddress implements \Stringable
  {
      private string $ip;
  
 -    private function __construct()
-+    protected const FILTER_FLAG = null;
++    protected const FILTER_FLAG = 0;
 +    protected const LABEL = 'ip';
 +
 +    protected function __construct(string $ip)
@@ -62,7 +61,7 @@ index d19f8771..2d8c31b8 100644
 -    public static function fromString(string $ip): self
 +    public static function fromString(string $ip): IpAddress
      {
-         if (! static::validate($ip)) {
+         if (!static::validate($ip)) {
 -            throw new Exception('Not a valid ipv4 address: ' . $ip);
 +            throw new Exception(sprintf('Not a valid %s address: %s', static::LABEL, $ip));
          }
@@ -81,7 +80,7 @@ index d19f8771..2d8c31b8 100644
      }
  
      public function isPublic(): bool
-@@ -62,3 +63,15 @@ class Ipv4Address
+@@ -69,3 +70,15 @@
          return $this->ip;
      }
  }

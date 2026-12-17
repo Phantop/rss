@@ -12,11 +12,11 @@ index c5058fd3..9155b046 100644
 +    }
  }
 diff --git i/lib/RssBridge.php w/lib/RssBridge.php
-index 6f6971ad..e25d7532 100644
+index dd406cef..68ba5d4f 100644
 --- i/lib/RssBridge.php
 +++ w/lib/RssBridge.php
-@@ -10,8 +10,107 @@ final class RssBridge
-         $this->container = $container;
+@@ -7,8 +7,107 @@ final readonly class RssBridge
+     ) {
      }
  
 +    private static function rewrite(Request $request): Request
@@ -122,4 +122,4 @@ index 6f6971ad..e25d7532 100644
 +        $request = $this::rewrite($request);
          $action = $request->get('action', 'Frontpage');
          $actionName = strtolower($action) . 'Action';
-         $actionName = implode('', array_map('ucfirst', explode('-', $actionName)));
+         $actionName = implode('', array_map(ucfirst(...), explode('-', $actionName)));

@@ -1,7 +1,7 @@
-diff --git i/config.default.ini.php w/config.default.ini.php
-index 9f766b1f..7e87370b 100644
---- i/config.default.ini.php
-+++ w/config.default.ini.php
+diff --git c/config.default.ini.php i/config.default.ini.php
+index de5b560e..f424af42 100644
+--- c/config.default.ini.php
++++ i/config.default.ini.php
 @@ -43,10 +43,10 @@ max_file_size = 10000000
  [http]
  
@@ -22,7 +22,7 @@ index 9f766b1f..7e87370b 100644
 -follow = false;
 +follow = true;
  
- ; 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16
+ ; 10.0.0.0/8, 100.64.0.0/10, 172.16.0.0/12, 192.168.0.0/16
 -allow_private_addresses = false
 +allow_private_addresses = true
  
