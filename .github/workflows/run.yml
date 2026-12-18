@@ -21,7 +21,7 @@ jobs:
       - name: Bump submodules
         run: |
           git config --global --add safe.directory /__w/rss/rss
-          git submodule update --init --remote
+          git submodule update --init # --remote
       - name: Run stuff
         run: |
           cd rss-bridge
