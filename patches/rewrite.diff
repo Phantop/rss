@@ -58,7 +58,7 @@ index dd406cef..68ba5d4f 100644
 +                ]
 +            ],
 +            '/patreon/' => [
-+                'bridge' => 'kemono',
++                'bridge' => 'pawchive',
 +                'handler' => fn($p) => ['user' => substr($p, 9)]
 +            ],
 +            '/profile/' => [
