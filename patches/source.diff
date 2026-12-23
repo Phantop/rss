@@ -1,8 +1,8 @@
 diff --git i/actions/FrontpageAction.php w/actions/FrontpageAction.php
-index 9f06394b..c1918156 100644
+index 2688388f..b0cf4c1e 100644
 --- i/actions/FrontpageAction.php
 +++ w/actions/FrontpageAction.php
-@@ -135,12 +135,17 @@ final class FrontpageAction implements ActionInterface
+@@ -129,14 +129,17 @@ final readonly class FrontpageAction implements ActionInterface
  
          if (Configuration::getConfig('admin', 'donations') && $bridge->getDonationURI()) {
              $card .= sprintf(
@@ -13,7 +13,9 @@ index 9f06394b..c1918156 100644
                  $bridge->getDonationURI()
              );
          } else {
--            $card .= html_tag('p', $bridge->getMaintainer(), ['class' => 'maintainer']) . "\n";
+-            $card .= html_tag('p', $bridge->getMaintainer(), [
+-                'class' => 'maintainer',
+-            ]) . "\n";
 +            $card .= sprintf(
 +                '<p class="maintainer"><a href="%s">%s</a></p>',
 +                $bridge->getSourceURI(),
@@ -23,10 +25,10 @@ index 9f06394b..c1918156 100644
          $card .= "</section>\n\n";
  
 diff --git i/lib/BridgeAbstract.php w/lib/BridgeAbstract.php
-index eafed03d..d034f1df 100644
+index 116d1929..326bbcaf 100644
 --- i/lib/BridgeAbstract.php
 +++ w/lib/BridgeAbstract.php
-@@ -69,6 +69,11 @@ abstract class BridgeAbstract
+@@ -75,6 +75,11 @@ abstract class BridgeAbstract
          return static::URI ?? 'https://github.com/RSS-Bridge/rss-bridge/';
      }
  
@@ -39,7 +41,7 @@ index eafed03d..d034f1df 100644
      {
          return static::DONATION_URI;
 diff --git i/lib/utils.php w/lib/utils.php
-index 098faa57..8813a8ab 100644
+index bcd61f7e..1ea272ea 100644
 --- i/lib/utils.php
 +++ w/lib/utils.php
 @@ -64,7 +64,7 @@ function create_sane_exception_message(\Throwable $e): string

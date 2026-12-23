@@ -215,12 +215,12 @@ class ScribbleHubMobileBridge extends FeedExpander
         }
     }
 
-    public function getIcon()
+    public function getIcon(): string
     {
         return self::URI . 'favicon.ico';
     }
 
-    public function getName()
+    public function getName(): string
     {
         $name = parent::getName() . " $this->queriedContext";
         switch ($this->queriedContext) {
@@ -237,7 +237,7 @@ class ScribbleHubMobileBridge extends FeedExpander
         return $name;
     }
 
-    public function getURI()
+    public function getURI(): string
     {
         $uri = parent::getURI();
         switch ($this->queriedContext) {

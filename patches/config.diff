@@ -23,8 +23,7 @@ index de5b560e..f424af42 100644
 +follow = true;
  
  ; 10.0.0.0/8, 100.64.0.0/10, 172.16.0.0/12, 192.168.0.0/16
--allow_private_addresses = false
-+allow_private_addresses = true
+ allow_private_addresses = false
  
  ; 0.0.0.0/8, 169.254.0.0/16, 127.0.0.0/8, 240.0.0.0/4
  allow_reserved_addresses = false

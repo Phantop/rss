@@ -1,18 +1,12 @@
-diff --git c/formats/MrssFormat.php i/formats/MrssFormat.php
-index d5216648..a68ba231 100644
---- c/formats/MrssFormat.php
-+++ i/formats/MrssFormat.php
-@@ -113,6 +113,7 @@ class MrssFormat extends FormatAbstract
-             $itemTimestamp = $item->getTimestamp();
-             $itemTitle = $item->getTitle();
+diff --git i/formats/MrssFormat.php w/formats/MrssFormat.php
+index 7457995a..a954d12e 100644
+--- i/formats/MrssFormat.php
++++ w/formats/MrssFormat.php
+@@ -117,2 +117,3 @@ class MrssFormat extends FormatAbstract
              $itemUri = $item->getURI();
 +            $itemComments = $item->getComments();
              $itemContent = $item->getContent() ?? '';
-             $itemUid = $item->getUid();
-             $isPermaLink = 'false';
-@@ -160,6 +161,12 @@ class MrssFormat extends FormatAbstract
-                 $entryLink->appendChild($document->createTextNode($itemUri));
-             }
+@@ -170,2 +171,8 @@ class MrssFormat extends FormatAbstract
  
 +            if (!empty($itemComments)) {
 +                $entryComments = $document->createElement('comments');
@@ -21,40 +15,25 @@ index d5216648..a68ba231 100644
 +            }
 +
              $entryGuid = $document->createElement('guid');
-             $entryGuid->setAttribute('isPermaLink', $isPermaLink);
-             $entry->appendChild($entryGuid);
-diff --git c/lib/FeedItem.php i/lib/FeedItem.php
-index 9cda1a55..8694ad4c 100644
---- c/lib/FeedItem.php
-+++ i/lib/FeedItem.php
-@@ -3,6 +3,7 @@
- class FeedItem
- {
-     protected ?string $uri = null;
+diff --git i/lib/FeedItem.php w/lib/FeedItem.php
+index 71d36a86..c0f27487 100644
+--- i/lib/FeedItem.php
++++ w/lib/FeedItem.php
+@@ -6,2 +6,4 @@ class FeedItem
+ 
 +    protected ?string $comments = null;
++
      protected ?string $title = null;
-     protected ?int $timestamp = null;
-     protected ?string $author = null;
-@@ -30,6 +31,7 @@ class FeedItem
-         match ($name) {
-             'uri' => $this->setURI($value),
+@@ -40,2 +42,3 @@ class FeedItem
              'title' => $this->setTitle($value),
 +            'comments' => $this->setComments($value),
              'timestamp' => $this->setTimestamp($value),
-             'author' => $this->setAuthor($value),
-             'content' => $this->setContent($value),
-@@ -47,6 +49,8 @@ class FeedItem
-                 return $this->getURI();
-             case 'title':
+@@ -57,2 +60,4 @@ class FeedItem
                  return $this->getTitle();
 +            case 'comments':
 +                return $this->getComments();
              case 'timestamp':
-                 return $this->getTimestamp();
-             case 'author':
-@@ -72,10 +76,8 @@ class FeedItem
-         return $this->uri;
-     }
+@@ -82,6 +87,4 @@ class FeedItem
  
 -    public function setURI($uri): void
 +    private function validateURI($uri): ?string
@@ -62,18 +41,11 @@ index 9cda1a55..8694ad4c 100644
 -        $this->uri = null;
 -
          if ($uri instanceof simple_html_dom_node) {
-             if ($uri->hasAttribute('href')) { // Anchor
-                 $uri = $uri->href;
-@@ -84,16 +86,31 @@ class FeedItem
-             }
-         }
-         if (!is_string($uri)) {
+@@ -95,2 +98,2 @@ class FeedItem
 -            return;
 +            return null;
          }
-         $uri = trim($uri);
-         // Intentionally doing a weak url validation here because FILTER_VALIDATE_URL is too strict
-         if (!preg_match('#^https?://#i', $uri)) {
+@@ -100,6 +103,21 @@ class FeedItem
 -            return;
 +            return $uri;
          }
@@ -97,13 +69,7 @@ index 9cda1a55..8694ad4c 100644
 +     }
 +
      public function getTitle(): ?string
-     {
-         return $this->title;
-@@ -235,6 +252,7 @@ class FeedItem
-         return array_merge(
-             [
+@@ -248,2 +266,3 @@ class FeedItem
                  'uri' => $this->uri,
 +                'comments' => $this->comments,
                  'title' => $this->title,
-                 'timestamp' => $this->timestamp,
-                 'author' => $this->author,
